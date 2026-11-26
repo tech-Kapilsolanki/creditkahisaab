@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-02-saalana-bill-divide-12",
+ "title": "\"12 se divide karo\" wali salah galat hai",
+ "pillar": "BUDGET",
+ "series": "Myth ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-26-saalana-bill-divide-12",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-02T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "Daily carousel"
+  }
+ ],
+ "category": "BUDGET",
+ "tags": [
+  "Myth"
+ ],
+ "why": "Top content kehta hai: 'Saalana kharche ko 12 se divide karo (sinking fund).' Hum jodte hain: late shuru kiya toh ÷12 nahi chalta, monthly premium pe 2-4% loading lag sakti hai, aur card pe daal ke 3 mahine mein chukaya toh ~₹2,600 extra.",
+ "viral": "'Myth' wala angle ('sab kehte hain ÷12, galat!') bahas shuru karta hai. Insurance aur school fees har parivaar ka dard hai, aur renewal se pehle kaam aane wala post save hota hai.",
+ "sources": [
+  {
+   "title": "Star Health Family Health Optima prospectus (instalment loading)",
+   "url": "https://d28c6jni2fmamz.cloudfront.net/Prospectus_Family_Health_Optima_Insurance_Plan_V_10_79f547c311.pdf"
+  },
+  {
+   "title": "SBI Card MITC (interest 3.75%/mahina tak, GST, foreign currency markup)",
+   "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+  }
+ ],
+ "look": "pastel",
+ "hook_type": "myth"
+}

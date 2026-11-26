@@ -1,0 +1,54 @@
+{
+ "id": "2026-12-03-trip-chhote-kharche",
+ "title": "Trip ka ₹5,000 sirf coffee-juice mein gaya",
+ "pillar": "BUDGET",
+ "series": "Kitne hain?",
+ "style": "tweetcard",
+ "source": "carousel-kits/2026-12-03-trip-chhote-kharche",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-03T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "chat"
+  }
+ ],
+ "category": "BUDGET",
+ "tags": [
+  "Travel"
+ ],
+ "why": "Aapki apni trip ki photos hain (coffee, juice, nariyal, ice cream). Top content 'budget tips' deta hai, hum ek asli trip ka chhota-chhota hisaab dikhate hain: ~₹5,000, yaani ek extra raat ka hotel.",
+ "viral": "'Aapka sabse bada chhota kharcha kya hai?' sawaal ka jawab har koi de sakta hai. Khaane-peene ki photos zyada der dekhi jaati hain. Har slide pe ek number hai, isliye swipe karne ka mann karta hai.",
+ "sources": [
+  {
+   "title": "THB→INR rate (~₹2.85, Nov 2026)",
+   "url": "https://www.revolut.com/currency-converter/convert-thb-to-inr-exchange-rate/"
+  },
+  {
+   "title": "Note: daam EXAMPLE hain; Kapil asli daam bata de toh badal denge",
+   "url": ""
+  },
+  {
+   "title": "SBI Card MITC (interest 3.75%/mahina tak, GST, foreign currency markup)",
+   "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+  }
+ ],
+ "look": "tweetcard",
+ "hook_type": "loss"
+}

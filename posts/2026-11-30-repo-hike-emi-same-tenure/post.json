@@ -1,0 +1,59 @@
+{
+ "id": "2026-11-30-repo-hike-emi-same-tenure",
+ "title": "EMI nahi badhi? Asli jhatka ₹3.97 lakh ka",
+ "pillar": "LOANS",
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-23-repo-hike-emi-same-tenure",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-11-30T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "Daily carousel"
+  }
+ ],
+ "category": "LOAN",
+ "tags": [
+  "Fine Print",
+  "Quiz"
+ ],
+ "why": "RBI ne 7 Oct 2026 ko repo rate 5.50% kiya. Top content kehta hai: 'EMI ₹600-800 badhegi.' Hum jodte hain: kai banks EMI same rakh ke tenure lamba kar dete hain, jisse ₹3.97 lakh interest lagta hai, jabki EMI badhane pe ₹1.50 lakh. Aur ye bhi ki choice aapki hai (RBI rule).",
+ "viral": "Home loan wale har ghar mein hain. 'A ya B, mehenga kaun?' quiz se comments aate hain. Jo maan ke baithe hain ki 'EMI nahi badhi toh sab theek', unke liye ye shocking hai, aur aise post share hote hain.",
+ "sources": [
+  {
+   "title": "RBI circular 18 Aug 2023: floating rate reset, EMI/tenure ki choice",
+   "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12529&Mode=0"
+  },
+  {
+   "title": "RBI FAQ: reset of floating interest rate",
+   "url": "https://rbi.org.in/commonman/Upload/English/FAQs/PDFs/FAQRFIR10012025.pdf"
+  },
+  {
+   "title": "RBI pre-payment charges directions 2025",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12878"
+  },
+  {
+   "title": "Business Today: repo hike 7 Oct 2026",
+   "url": "https://www.businesstoday.in/personal-finance/story/rbi-hikes-repo-rate-by-25-bps-how-will-loans-emis-deposits-sips-investments-be-impacted-560001-2026-10-07"
+  }
+ ],
+ "look": "document",
+ "hook_type": "contradiction"
+}

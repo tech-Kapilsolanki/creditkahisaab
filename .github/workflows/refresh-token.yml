@@ -1,0 +1,27 @@
+name: Refresh Instagram token (monthly)
+
+# Instagram long-lived tokens last 60 days. This renews it on the 1st of every month.
+# Needs one extra secret GH_ADMIN_TOKEN: a fine-grained GitHub token for THIS repo
+# with "Secrets: Read and write". Without it the run only reminds you.
+
+on:
+  schedule:
+    - cron: "0 4 1 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Refresh and store
+        env:
+          TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_ADMIN_TOKEN }}
+        run: |
+          set -e
+          NEW=$(curl -s "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=$TOKEN" | python3 -c "import sys,json;print(json.load(sys.stdin).get('access_token',''))")
+          if [ -z "$NEW" ]; then echo "::error::Token refresh failed. Naya token Meta dashboard se banao aur IG_ACCESS_TOKEN secret update karo."; exit 1; fi
+          if [ -z "$GH_TOKEN" ]; then echo "::warning::GH_ADMIN_TOKEN nahi hai, naya token save nahi hua. Ise add karo ya har 50 din mein token khud badlo."; exit 1; fi
+          echo "::add-mask::$NEW"
+          gh secret set IG_ACCESS_TOKEN --repo "$GITHUB_REPOSITORY" --body "$NEW"
+          echo "Token refreshed"

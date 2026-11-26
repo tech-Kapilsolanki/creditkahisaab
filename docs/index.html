@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Hisaab Studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a calm newsroom desk for one creator: what is going out, when, and what needs a yes.
+   IDEA: the editor's planning board; each post is a printed proof pinned to a day.
+   PICTURE: the week as a row of day columns with cover thumbnails pinned to them.
+   COLOUR and TYPE: brand navy #0b1a3f, brand yellow #ffd23f for the one action, green for live, red for failed; Poppins headings, Inter body.
+   LAYOUT: top bar, day board, then drafts waiting for approval; detail opens as a side sheet. */
+:root{color-scheme:light dark;
+ --bg:light-dark(#f4f6fb,#0a1330);--panel:light-dark(#fff,#111d44);--ink:light-dark(#0b1a3f,#eef2ff);
+ --mute:light-dark(#5b6684,#9aa6c8);--line:light-dark(#dfe4f0,#24335f);--navy:#0b1a3f;--yel:#ffd23f;
+ --grn:#22b573;--red:#e5484d;--blue:#3b6fe0}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;margin:0;line-height:1.15}
+button,input,textarea,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:10px;padding:10px 14px;min-height:44px;background:var(--line);font-weight:600}
+button.pri{background:var(--yel);color:#1a1400}button.ok{background:var(--grn);color:#fff}button.bad{background:transparent;color:var(--red);border:1px solid var(--red)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+input,textarea{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;width:100%}
+header{background:var(--navy);color:#fff;padding:14px max(4vw,16px);display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+header h1{font-size:22px}header h1 b{color:var(--yel)}
+header .sp{flex:1}header button{background:#1d2c5e;color:#fff}
+nav{display:flex;gap:6px;padding:10px max(4vw,16px);overflow-x:auto;background:var(--panel);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav a{flex:none;padding:8px 14px;border-radius:999px;color:var(--mute);text-decoration:none;font-weight:600}
+nav a.on{background:var(--navy);color:#fff}
+nav a .n{display:inline-block;min-width:22px;padding:0 6px;margin-left:6px;border-radius:999px;background:var(--yel);color:#1a1400;font-size:12px;text-align:center}
+main{padding:18px max(4vw,16px) 60px;max-width:1320px;margin:auto}
+.msg{padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);margin-bottom:14px}
+.msg.warn{border-color:#e9a400}.msg.err{border-color:var(--red)}
+.board{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.day{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:190px;display:flex;flex-direction:column;gap:8px}
+.day.today{border-color:var(--yel);box-shadow:0 0 0 2px var(--yel) inset}
+.day h3{font-size:14px;display:flex;justify-content:space-between;color:var(--mute)}.day h3 b{color:var(--ink)}
+.empty{color:var(--mute);font-size:13px;margin:auto 0;text-align:center}
+.pin{display:grid;grid-template-columns:52px 1fr;gap:8px;align-items:center;background:var(--bg);border-radius:10px;padding:6px;cursor:pointer;border:1px solid transparent}
+.pin:hover{border-color:var(--blue)}
+.pin img{width:52px;height:65px;object-fit:cover;border-radius:6px;background:var(--line)}
+.pin .t{font-size:13px;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pin .m{font-size:12px;color:var(--mute);display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+.pin.ghost{border:1px dashed var(--line);background:transparent;opacity:.85}
+a{color:var(--blue)}
+.pin .mv{display:flex;gap:4px;margin-top:4px}.pin .mv button{min-height:28px;padding:2px 8px;font-size:12px}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
+.s-draft{background:#e9edf7;color:#3a4566}.s-approved{background:#fff2bf;color:#6b5200}.s-published{background:#d4f5e4;color:#0c6b3e}
+.s-failed,.s-missed{background:#ffe0e0;color:#a1181c}.s-skipped{background:var(--line);color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--line);cursor:pointer}
+.card .b{padding:12px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:15px}.card .meta{font-size:13px;color:var(--mute)}
+.card .act{display:flex;gap:6px;margin-top:auto;padding-top:6px}.card .act button{flex:1}
+.feed{display:flex;flex-direction:column;gap:8px}
+.row{display:grid;grid-template-columns:160px 140px 1fr;gap:12px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.row .w{color:var(--mute);white-space:nowrap}.row .k{font-weight:600}
+.sheet{position:fixed;inset:0;background:#0008;display:none;z-index:20}
+.sheet.open{display:block}
+.sheet .in{position:absolute;right:0;top:0;bottom:0;width:min(640px,100%);background:var(--panel);overflow-y:auto;padding:18px;display:flex;flex-direction:column;gap:14px}
+.slides{flex:none;display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.slides img{flex:none;width:min(260px,70%);aspect-ratio:4/5;object-fit:cover;border-radius:10px;scroll-snap-align:start;background:var(--line)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+label{font-size:13px;font-weight:600;color:var(--mute);display:flex;flex-direction:column;gap:4px}
+textarea{min-height:220px;resize:vertical;line-height:1.45}
+.btns{display:flex;gap:8px;flex-wrap:wrap}
+.small{font-size:13px;color:var(--mute)}
+.cat{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:700;padding:2px 9px;border-radius:999px;color:#fff;white-space:nowrap}
+.c-CIBIL{background:#1f9d63}.c-CARD{background:#d6334a}.c-LOAN{background:#2f63d8}.c-BUDGET{background:#c98a00}.c-OTHER{background:#6b7590}
+.pin{border-left:4px solid transparent}.pin.k-CIBIL{border-left-color:#1f9d63}.pin.k-CARD{border-left-color:#d6334a}.pin.k-LOAN{border-left-color:#2f63d8}.pin.k-BUDGET{border-left-color:#c98a00}
+.box{flex:none;background:var(--bg);border-radius:12px;padding:12px 14px}.box h3{font-size:14px;margin-bottom:4px}.box p{margin:0}
+.src{margin:0;padding-left:18px}.src li{margin:3px 0;overflow-wrap:anywhere}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.filters button{min-height:36px;padding:6px 12px;border-radius:999px;background:var(--panel);border:1px solid var(--line)}.filters button.on{background:var(--navy);color:#fff}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:14px}.kpi{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px}.kpi b{display:block;font:600 clamp(22px,3vw,30px) Poppins,sans-serif}.kpi span{color:var(--mute);font-size:13px}
+.ctab{width:100%;border-collapse:collapse;background:var(--panel);border-radius:14px;overflow:hidden}.ctab th,.ctab td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}.ctab th:first-child,.ctab td:first-child{text-align:left}.ctab th{font-size:12px;color:var(--mute);font-weight:600}
+.bar{height:8px;border-radius:4px;background:var(--line);margin-top:4px}.bar i{display:block;height:100%;border-radius:4px;background:var(--blue)}
+.rec{border-left:5px solid var(--yel)}
+.scroll{overflow-x:auto;max-width:100%}
+.demo{background:#fff2bf;color:#5a4300;padding:10px max(4vw,16px);font-weight:600;font-size:14px}
+.ms{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.ms .row2{display:flex;justify-content:space-between;gap:10px;font-size:14px;flex-wrap:wrap}.ms b{font-family:Poppins,sans-serif}
+.ms .bar{height:10px}.done{color:var(--grn);font-weight:700}
+.two2{display:grid;grid-template-columns:1fr 1fr;gap:16px}.chart{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;height:260px;position:relative}
+.chart svg{width:100%;height:100%}
+.steps4{display:flex;gap:4px;flex-wrap:wrap}.steps4 button{min-height:34px;padding:4px 10px;font-size:12px;border-radius:999px}.steps4 button.on{background:var(--navy);color:#fff}
+@media(max-width:800px){.two2{grid-template-columns:1fr}}
+.rrow{display:grid;grid-template-columns:110px 1fr auto;gap:12px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px}
+@media(max-width:700px){.rrow{grid-template-columns:1fr}}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;display:none;z-index:30;max-width:90vw}
+@media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:1fr}.row{grid-template-columns:1fr}.two{grid-template-columns:1fr}header h1{font-size:19px}}
+@media(prefers-reduced-motion:no-preference){.sheet .in{animation:sl .18s ease-out}@keyframes sl{from{transform:translateX(30px);opacity:.6}}}
+</style>
+</head>
+<body>
+<header>
+ <h1>Hisaab <b>Studio</b></h1><span class="small" style="color:#b9c4e6">@creditkahisaab ka control room</span>
+ <span class="sp"></span>
+ <button id="reload">Refresh</button><button id="setBtn">Settings</button>
+</header>
+<nav id="tabs">
+ <a href="#queue" data-v="queue">Is hafte ka plan</a>
+ <a href="#drafts" data-v="drafts">Approve karna hai<span class="n" id="nDraft">0</span></a>
+ <a href="#problems" data-v="problems">Dikkat<span class="n" id="nProb">0</span></a>
+ <a href="#done" data-v="done">Post ho gaye</a>
+ <a href="#stats" data-v="stats">Kya chal raha hai</a>
+ <a href="#growth" data-v="growth">Growth & kamaai</a>
+ <a href="#reels" data-v="reels">Reels<span class="n" id="nReel">0</span></a>
+ <a href="#activity" data-v="activity">Scheduled tasks ka kaam</a>
+</nav>
+<main id="main"><div class="msg">Load ho raha hai…</div></main>
+
+<div class="sheet" id="sheet"><div class="in" id="sheetIn"></div></div>
+<div class="sheet" id="setSheet"><div class="in">
+ <h2>Settings</h2>
+ <p class="small">Ye sab sirf isi browser mein save hota hai. Token GitHub pe banao: Settings → Developer settings → Fine-grained token → sirf is repo ke liye, "Contents: Read and write".</p>
+ <label>Repo (owner/naam)<input id="cRepo" placeholder="kapil/creditkahisaab-studio"></label>
+ <label>Branch<input id="cBranch" value="main"></label>
+ <label>GitHub token<input id="cTok" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+ <div class="btns"><button class="pri" id="cSave">Save</button><button id="cClose">Band karo</button></div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d=''){try{return localStorage.getItem('hs_'+k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem('hs_'+k,v)}catch(e){}}};
+const guessRepo=()=>{const h=location.hostname,p=location.pathname.split('/').filter(Boolean);return h.endsWith('.github.io')&&p[0]?h.split('.')[0]+'/'+p[0]:''};
+let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok')};
+let posts=[],feed=[],stats=null,account=null,yt=null,reels=[],catFilter='ALL';
+const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.branch='main';cfg.tok='demo'}
+const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
+const CAT={CIBIL:'CIBIL Score',CARD:'Credit Card',LOAN:'Loan',BUDGET:'Budgeting',OTHER:'Other'};
+const catChip=c=>`<span class="cat c-${esc(c||'OTHER')}">${esc(CAT[c]||c||'Other')}</span>`;
+const tagChips=p=>(p.tags||[]).map(t=>`<span class="chip s-skipped">${esc(t)}</span>`).join(' ');
+const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
+const PILLAR={LOANS:'Mon',CARDS:'Tue',CIBIL:'Wed',BUDGET:'Thu',NEWS:'Fri'};
+
+function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',3500)}
+const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
+const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+async function gh(path,opt={}){
+ if(DEMO){const [p0]=path.replace(/^contents\//,'').split('?');const pth=decodeURIComponent(p0).replace(/\/$/,'');
+  if(opt.method==='PUT'){const b=JSON.parse(opt.body);DEMO.files[pth]=b64d(b.content);return {content:{sha:String(Date.now())}}}
+  if(pth in DEMO.files)return {content:b64e(DEMO.files[pth]),sha:String(DEMO.files[pth].length)};
+  const kids=new Map();Object.keys(DEMO.files).forEach(k=>{if(k.startsWith(pth+'/')){const r=k.slice(pth.length+1).split('/');kids.set(r[0],r.length>1?'dir':'file')}});
+  if(kids.size)return [...kids].map(([name,type])=>({name,type}));const e=new Error('Not Found');e.status=404;throw e}
+ const r=await fetch(`https://api.github.com/repos/${cfg.repo}/${path}`,{...opt,headers:{Accept:'application/vnd.github+json',...(cfg.tok?{Authorization:'Bearer '+cfg.tok}:{}),...(opt.headers||{})}});
+ if(!r.ok){const j=await r.json().catch(()=>({}));const e=new Error(j.message||r.status);e.status=r.status;throw e}
+ return r.json();
+}
+const raw=(id,f)=>DEMO?`demo/${encodeURIComponent(id)}/${f}`:`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/posts/${encodeURIComponent(id)}/${f}`;
+// IST helpers: scheduled_at is stored as ISO with +05:30
+const ist=iso=>{const d=new Date(iso);return new Date(d.getTime()+(330+d.getTimezoneOffset())*60000)};
+const dayKey=iso=>{const d=ist(iso);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const hhmm=iso=>{const d=ist(iso);return String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')};
+const nowIST=()=>ist(new Date().toISOString());
+const todayKey=()=>{const d=nowIST();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const toISO=(date,time)=>`${date}T${time}:00+05:30`;
+const nice=iso=>{if(!iso)return '—';const d=ist(iso);return `${DAYS[d.getDay()]} ${d.getDate()} ${d.toLocaleString('en',{month:'short'})}, ${hhmm(iso)}`};
+
+async function load(){
+ if(!cfg.repo){$('#main').innerHTML='<div class="msg warn">Pehle Settings mein repo ka naam aur token daalo.</div>';openSet();return}
+ $('#main').innerHTML='<div class="msg">Load ho raha hai…</div>';
+ try{
+  const dirs=(await gh(`contents/posts?ref=${cfg.branch}`)).filter(x=>x.type==='dir');
+  posts=(await Promise.all(dirs.map(async d=>{
+   try{const pj=await gh(`contents/posts/${d.name}/post.json?ref=${cfg.branch}`);const p=JSON.parse(b64d(pj.content));p._sha=pj.sha;return p}catch(e){return null}
+  }))).filter(Boolean);
+  feed=[];
+  try{const fs=(await gh(`contents/feed?ref=${cfg.branch}`)).filter(f=>f.name.endsWith('.json')).sort((a,b)=>b.name.localeCompare(a.name)).slice(0,10);
+   for(const f of fs){const j=await gh(`contents/feed/${f.name}?ref=${cfg.branch}`);feed.push(...JSON.parse(b64d(j.content)))}}catch(e){}
+  feed.sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+  try{const j=await gh(`contents/stats/media.json?ref=${cfg.branch}`);stats=JSON.parse(b64d(j.content))}catch(e){stats=null}
+  try{const j=await gh(`contents/stats/account.json?ref=${cfg.branch}`);account=JSON.parse(b64d(j.content))}catch(e){account=null}
+  try{const j=await gh(`contents/stats/youtube.json?ref=${cfg.branch}`);yt=JSON.parse(b64d(j.content));yt._sha=j.sha}catch(e){yt=null}
+  reels=[];try{const fs=(await gh(`contents/reels?ref=${cfg.branch}`)).filter(f=>f.name.endsWith('.json'));
+   reels=(await Promise.all(fs.map(async f=>{const j=await gh(`contents/reels/${f.name}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r._file=f.name;return r}))).sort((a,b)=>String(b.date).localeCompare(String(a.date)))}catch(e){}
+  render();
+ }catch(e){$('#main').innerHTML=`<div class="msg err">Repo load nahi hua: ${esc(e.message)}. Settings mein repo naam/token check karo.</div>`}
+}
+
+function counts(){
+ $('#nDraft').textContent=posts.filter(p=>p.status==='draft').length;
+ $('#nProb').textContent=posts.filter(p=>['failed','missed'].includes(p.status)).length;
+ $('#nReel').textContent=reels.filter(r=>r.status==='script').length;
+}
+const view=()=>(location.hash||'#queue').slice(1);
+function render(){
+ counts();
+ document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===view()));
+ const v=view();
+ if(v==='drafts')return renderGrid(posts.filter(p=>p.status==='draft').sort(by('suggested_at')),'Koi draft nahi. Scheduled tasks naye posts yahan daalenge.',true);
+ if(v==='stats')return renderStats();
+ if(v==='growth')return renderGrowth();
+ if(v==='reels')return renderReels();
+ if(v==='problems')return renderGrid(posts.filter(p=>['failed','missed'].includes(p.status)),'Sab theek hai.');
+ if(v==='done')return renderGrid(posts.filter(p=>['published','skipped'].includes(p.status)).sort(by('published_at')).reverse(),'Abhi tak kuch post nahi hua.');
+ if(v==='activity')return renderFeed();
+ renderBoard();
+}
+const by=k=>(a,b)=>String(a[k]||'9').localeCompare(String(b[k]||'9'));
+
+function chip(p){return `<span class="chip s-${esc(p.status)}">${({draft:'Draft',approved:'Scheduled',published:'Live',failed:'Fail',missed:'Miss',skipped:'Skip'})[p.status]||esc(p.status)}</span>`}
+function renderBoard(){
+ const start=nowIST();start.setHours(0,0,0,0);
+ const days=[...Array(14)].map((_,i)=>{const d=new Date(start);d.setDate(d.getDate()+i);return d});
+ const key=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
+ const sched=posts.filter(p=>p.scheduled_at&&['approved','published','failed','missed'].includes(p.status));
+ const ghosts=posts.filter(p=>p.status==='draft'&&p.suggested_at);
+ const drafts=posts.filter(p=>p.status==='draft').length;
+ const head=`<div class="msg">${sched.filter(p=>p.status==='approved').length} post schedule hain. ${drafts?`<a href="#drafts"><b>${drafts} draft</b></a> aapki "haan" ka intezaar kar rahe hain.`:''} Dotted wale sirf suggestion hain, "haan" ke bina post nahi honge. Publisher har 15 minute mein chalta hai, isliye post apne time se 0-20 minute baad live hota hai.</div>`;
+ const col=d=>{const k=key(d);const list=sched.filter(p=>dayKey(p.scheduled_at)===k).sort((a,b)=>a.scheduled_at.localeCompare(b.scheduled_at));
+  const gh_=ghosts.filter(p=>dayKey(p.suggested_at)===k);
+  return `<div class="day ${k===todayKey()?'today':''}"><h3><b>${DAYS[d.getDay()]} ${d.getDate()}</b><span>${list.length?list.length+' post':''}</span></h3>
+  ${list.length?list.map((p,i)=>`<div class="pin k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.scheduled_at)} ${chip(p)} ${catChip(p.category)}</div>
+   ${p.status==='approved'&&list.length>1?`<div class="mv">${i>0?`<button data-swap="${esc(p.id)}|${esc(list[i-1].id)}" aria-label="Upar">↑ pehle</button>`:''}${i<list.length-1?`<button data-swap="${esc(p.id)}|${esc(list[i+1].id)}" aria-label="Neeche">↓ baad mein</button>`:''}</div>`:''}</div></div>`).join('')+gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):gh_.length?gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):`<div class="empty">Khaali din${PILLAR&&Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])?'<br>Pillar: '+Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])[0]:''}</div>`}</div>`};
+ $('#main').innerHTML=head+`<h2 style="font-size:18px;margin:6px 0 10px">Ye hafta</h2><div class="board">${days.slice(0,7).map(col).join('')}</div>
+  <h2 style="font-size:18px;margin:22px 0 10px">Agla hafta</h2><div class="board">${days.slice(7).map(col).join('')}</div>`;
+}
+function renderGrid(list,empty,filt){
+ const cats=['ALL',...Object.keys(CAT).filter(c=>list.some(p=>(p.category||'OTHER')===c))];
+ if(filt&&catFilter!=='ALL')list=list.filter(p=>(p.category||'OTHER')===catFilter);
+ const bar=filt?`<div class="filters">${cats.map(c=>`<button data-cat="${c}" class="${c===catFilter?'on':''}">${c==='ALL'?'Sab':esc(CAT[c])}</button>`).join('')}</div>`:'';
+ if(!list.length){$('#main').innerHTML=bar+`<div class="msg">${empty}</div>`;return}
+ $('#main').innerHTML=bar+`<div class="grid">${list.map(p=>`<div class="card"><img loading="lazy" alt="Cover: ${esc(p.title)}" src="${raw(p.id,p.slides[0])}" data-id="${esc(p.id)}">
+  <div class="b"><div>${catChip(p.category)} ${chip(p)} ${tagChips(p)}</div><h3>${esc(p.title)}</h3>
+  <div class="meta">${p.status==='draft'?'Suggested: '+nice(p.suggested_at):p.status==='published'?'Live: '+nice(p.published_at):'Time: '+nice(p.scheduled_at)}</div>
+  ${p.viral?`<div class="meta">${esc(p.viral.length>120?p.viral.slice(0,118)+'…':p.viral)}</div>`:''}
+  ${p.error?`<div class="meta" style="color:var(--red)">${esc(p.error)}</div>`:''}
+  <div class="act">${p.permalink?`<a href="${esc(p.permalink)}" target="_blank" rel="noopener"><button>Instagram pe dekho</button></a>`:`<button class="pri" data-id="${esc(p.id)}">${p.status==='draft'?'Dekho & approve':'Kholo'}</button>`}</div></div></div>`).join('')}</div>`;
+}
+const fmt=n=>n==null||isNaN(n)?'—':n>=1e7?+(n/1e7).toFixed(1)+' cr':n>=1e5?+(n/1e5).toFixed(1)+'L':n>=1000?(n/1000).toFixed(1)+'k':String(Math.round(n));
+function renderStats(){
+ if(!stats||!stats.media||!stats.media.length){$('#main').innerHTML='<div class="msg">Abhi data nahi hai. Setup ke baad "Update post stats" Action din mein 2 baar (8:47 aur 20:47) Instagram se views, likes, comments, saves aur shares laayega. Jo posts aapne app se khud daale, wo bhi isme aayenge.</div>';return}
+ const M=stats.media,val=(m,k)=>Number(m.metrics?.[k])||0;
+ const eng=m=>val(m,'saved')+val(m,'shares')+val(m,'comments');
+ const groups=Object.keys(CAT).map(c=>{const l=M.filter(m=>m.category===c);if(!l.length)return null;const avg=k=>l.reduce((a,m)=>a+val(m,k),0)/l.length;
+  return {c,n:l.length,views:avg('views'),likes:avg('likes'),comments:avg('comments'),saved:avg('saved'),shares:avg('shares'),eng:l.reduce((a,m)=>a+eng(m),0)/l.length,guess:l.some(m=>m.category_guessed)}}).filter(Boolean);
+ const maxV=Math.max(1,...groups.map(g=>g.views)),maxE=Math.max(1,...groups.map(g=>g.eng));
+ const ok=groups.filter(g=>g.n>=2),best=[...ok].sort((a,b)=>b.eng-a.eng)[0],bestV=[...ok].sort((a,b)=>b.views-a.views)[0];
+ const tot=k=>M.reduce((a,m)=>a+val(m,k),0);
+ const byStyle=['brand','tweetcard','reel'].map(st=>{const l=M.filter(m=>m.style===st);return l.length?{st,n:l.length,views:l.reduce((a,m)=>a+val(m,'views'),0)/l.length,eng:l.reduce((a,m)=>a+eng(m),0)/l.length}:null}).filter(Boolean);
+ const top=[...M].sort((a,b)=>eng(b)-eng(a)).slice(0,5);
+ const STY={brand:'Brand design',tweetcard:'Photo + tweet card',reel:'Reel'};
+ $('#main').innerHTML=`
+ <div class="kpis"><div class="kpi"><b>${M.length}</b><span>posts (last 50)</span></div><div class="kpi"><b>${fmt(tot('views'))}</b><span>kul views</span></div><div class="kpi"><b>${fmt(tot('comments'))}</b><span>kul comments</span></div><div class="kpi"><b>${fmt(tot('saved')+tot('shares'))}</b><span>saves + shares</span></div></div>
+ <div class="msg rec">${best?`<b>Sabse zyada engagement: ${esc(CAT[best.c])}</b> (sirf wo categories jinke 2+ post hain). Har post pe average ${fmt(best.eng)} saves+shares+comments.${bestV&&bestV.c!==best.c?` Sabse zyada views <b>${esc(CAT[bestV.c])}</b> pe.`:''} Agle hafte ${esc(CAT[best.c])} ke 1-2 post zyada rakhenge.`:'Har category ke kam se kam 2 post aane do, tabhi sahi tulna hogi.'}
+ <br><span class="small">Engagement = saves + shares + comments (Instagram inhi ko sabse zyada maanta hai). Data ${esc(nice(stats.updated_at))} ka hai; Meta ke numbers 48 ghante tak late ho sakte hain.</span></div>
+ <h2 style="font-size:18px;margin:16px 0 10px">Category ke hisaab se (average per post)</h2>
+ <div class="scroll"><table class="ctab"><thead><tr><th>Category</th><th>Posts</th><th>Views</th><th>Likes</th><th>Comments</th><th>Saves</th><th>Shares</th><th>Engagement</th></tr></thead><tbody>
+ ${groups.sort((a,b)=>b.eng-a.eng).map(g=>`<tr><td>${catChip(g.c)}${g.guess?' <span class="small">*</span>':''}</td><td>${g.n}</td><td>${fmt(g.views)}<div class="bar"><i style="width:${(g.views/maxV*100).toFixed(0)}%"></i></div></td><td>${fmt(g.likes)}</td><td>${fmt(g.comments)}</td><td>${fmt(g.saved)}</td><td>${fmt(g.shares)}</td><td><b>${fmt(g.eng)}</b><div class="bar"><i style="width:${(g.eng/maxE*100).toFixed(0)}%;background:var(--yel)"></i></div></td></tr>`).join('')}
+ </tbody></table></div>
+ <p class="small">* Kuch posts app se khud daale gaye the, unki category caption se andaaza lagayi hai.</p>
+ ${byStyle.length>1?`<h2 style="font-size:18px;margin:16px 0 10px">Kaunsa design chal raha hai</h2><div class="scroll"><table class="ctab"><thead><tr><th>Style</th><th>Posts</th><th>Avg views</th><th>Avg engagement</th></tr></thead><tbody>${byStyle.map(x=>`<tr><td>${esc(STY[x.st]||x.st)}</td><td>${x.n}</td><td>${fmt(x.views)}</td><td>${fmt(x.eng)}</td></tr>`).join('')}</tbody></table></div>`:''}
+${hookTable(M,eng,val)}
+ <h2 style="font-size:18px;margin:16px 0 10px">Top 5 posts</h2>
+ <div class="feed">${top.map(m=>`<div class="row"><span>${catChip(m.category)}</span><span class="w">${fmt(val(m,'views'))} views · ${fmt(eng(m))} eng.</span><span>${m.permalink?`<a href="${esc(m.permalink)}" target="_blank" rel="noopener">${esc(m.title||'Post')}</a>`:esc(m.title)}</span></div>`).join('')}</div>`;
+}
+function renderFeed(){
+ if(!feed.length){$('#main').innerHTML='<div class="msg">Abhi koi activity nahi.</div>';return}
+ $('#main').innerHTML=`<div class="feed">${feed.slice(0,80).map(f=>`<div class="row"><span class="w">${esc(nice(f.at))}</span><span class="k">${esc(f.task)}</span>
+  <span>${f.post?`<a href="#" data-id="${esc(f.post)}">${esc(f.title)}</a>`:`<b>${esc(f.title)}</b>`}${f.text?' · '+esc(f.text):''}${f.link?` · <a href="${esc(f.link)}" target="_blank" rel="noopener">link</a>`:''}</span></div>`).join('')}</div>`;
+}
+
+function hookTable(M,eng,val){
+ const byId=Object.fromEntries(posts.map(p=>[p.id,p]));const g={};
+ M.forEach(m=>{const ht=(byId[m.post_id]||{}).hook_type;if(!ht)return;(g[ht]=g[ht]||[]).push(m)});
+ const rows=Object.entries(g).map(([k,l])=>({k,n:l.length,eng:l.reduce((a,m)=>a+eng(m),0)/l.length,views:l.reduce((a,m)=>a+val(m,'views'),0)/l.length})).sort((a,b)=>b.eng-a.eng);
+ if(!rows.length)return '';const mx=Math.max(1,...rows.map(r=>r.eng));
+ return `<h2 style="font-size:18px;margin:16px 0 10px">Hook leaderboard (kaunsa trigger chal raha hai)</h2><div class="scroll"><table class="ctab"><thead><tr><th>Hook type</th><th>Posts</th><th>Avg views</th><th>Avg engagement</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(HOOK[r.k]||r.k)}</td><td>${r.n}</td><td>${fmt(r.views)}</td><td><b>${fmt(r.eng)}</b><div class="bar"><i style="width:${(r.eng/mx*100).toFixed(0)}%;background:var(--yel)"></i></div></td></tr>`).join('')}</tbody></table></div>`;
+}
+function bar(v,t){const pc=Math.min(100,(v||0)/t*100);return `<div class="bar"><i style="width:${pc.toFixed(1)}%;background:${pc>=100?'var(--grn)':'var(--blue)'}"></i></div>`}
+function msRow(label,v,t,unit){const ok=(v||0)>=t;return `<div class="row2"><span>${esc(label)}</span><span>${ok?'<span class="done">Ho gaya ✓</span>':`<b>${fmt(v||0)}</b> / ${fmt(t)} ${esc(unit||'')}`}</span></div>${bar(v,t)}`}
+function renderGrowth(){
+ const H=(account&&account.history)||[],last=H[H.length-1],wk=H.length>7?H[H.length-8]:H[0];
+ const f=last?last.followers:null,d7=last&&wk?last.followers-wk.followers:null;
+ const M=(stats&&stats.media)||[],val=(m,k)=>Number(m.metrics?.[k])||0;
+ const withReach=M.filter(m=>val(m,'reach')>0),spr=withReach.length?withReach.reduce((a,m)=>a+val(m,'shares')/val(m,'reach'),0)/withReach.length*100:null;
+ const y=yt||{};const feb=new Date()>=new Date('2027-02-01');
+ let chart='<div class="msg">Followers ka graph pehle din ke stats ke baad dikhega.</div>';
+ if(H.length>1){const W=600,Hh=200,mn=Math.min(...H.map(h=>h.followers)),mx=Math.max(...H.map(h=>h.followers)),sp=Math.max(1,mx-mn);
+  const pts=H.map((h,i)=>[20+i*(W-40)/(H.length-1),Hh-20-(h.followers-mn)/sp*(Hh-50)]);
+  chart=`<div class="chart"><svg viewBox="0 0 ${W} ${Hh}" preserveAspectRatio="none" role="img" aria-label="Followers trend"><polyline fill="none" stroke="var(--blue)" stroke-width="3" points="${pts.map(p=>p.join(',')).join(' ')}"/>${pts.map((p,i)=>i===pts.length-1?`<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="var(--blue)"/>`:'').join('')}</svg><div class="small" style="position:absolute;left:16px;top:10px">Followers: ${fmt(mn)} → ${fmt(mx)} (${H.length} din)</div></div>`}
+ $('#main').innerHTML=`
+ <div class="kpis"><div class="kpi"><b>${f==null?'—':fmt(f)}</b><span>Instagram followers</span></div><div class="kpi"><b>${d7==null?'—':(d7>=0?'+':'')+fmt(d7)}</b><span>pichhle 7 din</span></div><div class="kpi"><b>${spr==null?'—':spr.toFixed(2)+'%'}</b><span>sends per reach (avg)</span></div><div class="kpi"><b>${y.subs==null?'—':fmt(y.subs)}</b><span>YouTube subscribers</span></div></div>
+ <div class="msg rec"><b>Sends per reach</b> = shares ÷ reach. Instagram naye logon tak post pahunchane ke liye shares ko sabse zyada maanta hai, isliye ye number har hafte badhna chahiye.</div>
+ <div class="two2"><div><h2 style="font-size:18px;margin:6px 0 10px">Followers</h2>${chart}</div>
+ <div><h2 style="font-size:18px;margin:6px 0 10px">Instagram milestones</h2>
+  <div class="ms">${msRow('1,000 followers (bharosa)',f,1000)}</div><div class="ms">${msRow('5,000 followers (media kit + brand pitch)',f,5000)}</div><div class="ms">${msRow('10,000 followers (kamaai shuru karne ka sahi waqt)',f,10000)}</div></div></div>
+ <h2 style="font-size:18px;margin:18px 0 10px">YouTube kamaai (YPP)</h2>
+ <div class="two2"><div>
+  <div class="ms"><b>Level 1: Memberships, Supers, Shopping</b><p class="small" style="margin:4px 0 8px">500 subs + 90 din mein 3 uploads + (3,000 watch hours ya 30 lakh Shorts views)</p>${msRow('Subscribers',y.subs,500)}${msRow('Uploads (90 din)',y.uploads_90d,3)}${msRow('Watch hours (12 mahine)',y.watch_hours_12m,3000,'hrs')}${msRow('Shorts views (90 din)',y.shorts_views_90d,3000000)}</div>
+  <div class="ms"><b>Level 2: Ads ki kamaai</b><p class="small" style="margin:4px 0 8px">${feb?'1 Feb 2027 se':'Abhi'}: 1,000 subs + (${feb?'8,000':'4,000'} watch hours ya ${feb?'2 crore':'1 crore'} Shorts views). ${feb?'':'1 Feb 2027 se 8,000 hrs / 2 crore views.'}</p>${msRow('Subscribers',y.subs,1000)}${msRow('Watch hours (12 mahine)',y.watch_hours_12m,feb?8000:4000,'hrs')}${msRow('Shorts views (90 din)',y.shorts_views_90d,feb?20000000:10000000)}</div></div>
+  <div class="ms"><b>YouTube Studio ke numbers yahan daalo</b><p class="small" style="margin:4px 0 10px">YouTube API jud jaane tak hafte mein ek baar Studio → Earn se dekh ke bharo.</p>
+   <div class="two"><label>Subscribers<input id="ySubs" type="number" value="${y.subs??''}"></label><label>Uploads (90 din)<input id="yUp" type="number" value="${y.uploads_90d??''}"></label></div>
+   <div class="two" style="margin-top:8px"><label>Watch hours (12 mahine)<input id="yWh" type="number" value="${y.watch_hours_12m??''}"></label><label>Shorts views (90 din)<input id="ySv" type="number" value="${y.shorts_views_90d??''}"></label></div>
+   <div class="btns" style="margin-top:10px"><button class="pri" id="ySave">Save</button></div><p class="small">${y.updated?'Aakhri update: '+esc(nice(y.updated)):''}</p></div></div>`;
+ $('#ySave').onclick=async e=>{e.target.disabled=true;const d={subs:+$('#ySubs').value||0,uploads_90d:+$('#yUp').value||0,watch_hours_12m:+$('#yWh').value||0,shorts_views_90d:+$('#ySv').value||0,updated:new Date().toISOString()};
+  try{await gh('contents/stats/youtube.json',{method:'PUT',body:JSON.stringify({message:'panel: youtube numbers',content:b64e(JSON.stringify(d,null,1)),...(yt&&yt._sha?{sha:yt._sha}:{}),branch:cfg.branch})});toast('Save ho gaya');await load()}catch(err){toast('Save nahi hua: '+err.message);e.target.disabled=false}};
+}
+const RST=[['script','Script ready'],['recorded','Record kiya'],['edited','Edit ho gaya'],['posted','Post ho gaya']];
+function renderReels(){
+ const wkAgo=Date.now()-7*864e5,rec=reels.filter(r=>r.recorded_at&&new Date(r.recorded_at)>wkAgo).length,pend=reels.filter(r=>r.status==='script').length;
+ $('#main').innerHTML=`<div class="kpis"><div class="kpi"><b>${rec}/4</b><span>is hafte record hui</span></div><div class="kpi"><b>${pend}</b><span>scripts record ka intezaar</span></div><div class="kpi"><b>${reels.filter(r=>r.status==='edited').length}</b><span>edit ho chuki, post baaki</span></div><div class="kpi"><b>${reels.filter(r=>r.status==='posted').length}</b><span>post ho gayi</span></div></div>
+ <div class="msg rec">Target: hafte mein 4 reels. Ek din mein batch record karo (30-40 min), phir yahan "Record kiya" dabao aur video Claude ko bhejo.</div>
+ ${reels.length?`<div class="feed">${reels.map(r=>`<div class="rrow"><span class="w">${esc(r.date||'')}</span><span>${catChip(r.category)} <b>${esc(r.title)}</b><br><span class="small">Hook: ${esc(r.hook||'—')} · ${esc(r.series||'')}</span></span><span class="steps4">${RST.map(([k,l])=>`<button data-reel="${esc(r._file)}|${k}" class="${r.status===k?'on':''}">${l}</button>`).join('')}</span></div>`).join('')}</div>`:'<div class="msg">Reel scripts yahan aayengi.</div>'}`;
+}
+async function setReel(file,st){
+ try{const j=await gh(`contents/reels/${file}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r.status=st;if(st==='recorded'&&!r.recorded_at)r.recorded_at=new Date().toISOString();
+  await gh(`contents/reels/${file}`,{method:'PUT',body:JSON.stringify({message:`panel: reel ${st}`,content:b64e(JSON.stringify(r,null,1)),sha:j.sha,branch:cfg.branch})});toast('Update ho gaya');await load()}catch(e){toast('Update nahi hua: '+e.message)}
+}
+function openPost(id){
+ const p=posts.find(x=>x.id===id);if(!p)return;
+ const base=p.scheduled_at||p.suggested_at;
+ const d=base?dayKey(base):todayKey(),t=base?hhmm(base):'19:30';
+ $('#sheetIn').innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><div><div>${catChip(p.category)} ${chip(p)} ${tagChips(p)} <span class="small">${esc(p.series||'')} · ${p.slides.length} slides</span></div><h2 style="font-size:22px;margin-top:6px">${esc(p.title)}</h2></div><button id="x" aria-label="Band karo">✕</button></div>
+  <div class="slides">${p.slides.map(s=>`<img alt="" src="${raw(p.id,s)}">`).join('')}</div>
+  ${p.why?`<div class="box"><h3>Kyun banaya</h3><p>${esc(p.why)}</p></div>`:''}
+  ${p.viral?`<div class="box"><h3>Kyun chal sakta hai</h3><p>${esc(p.viral)}</p></div>`:''}
+  ${(p.sources||[]).length?`<div class="box"><h3>Sources (${p.sources.length})</h3><ul class="src">${p.sources.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}</li>`).join('')}</ul></div>`:'<div class="box"><h3>Sources</h3><p class="small">Is post ke saath source nahi jode gaye.</p></div>'}
+  ${p.error?`<div class="msg err">${esc(p.error)}</div>`:''}
+  ${p.status==='published'?`<div class="msg">Live: ${nice(p.published_at)} ${p.permalink?`· <a href="${esc(p.permalink)}" target="_blank" rel="noopener">Instagram pe dekho</a>`:''}</div>`:`
+  <div class="two"><label>Din<input type="date" id="fD" value="${d}"></label><label>Time (IST)<input type="time" id="fT" value="${t}" step="300"></label></div>
+  <div id="warn" class="small"></div>
+  <label>Caption <span id="cc" class="small"></span><textarea id="fC">Load ho raha hai…</textarea></label>
+  <div class="btns">
+   <button class="pri" id="bApprove">${p.status==='approved'?'Time/caption save karo':'Haan, is time pe post karo'}</button>
+   <button id="bNow">Abhi post karo</button>
+   ${p.status==='approved'?'<button id="bDraft">Wapas draft</button>':''}
+   ${p.status!=='skipped'?'<button class="bad" id="bSkip">Skip (post nahi karna)</button>':''}
+  </div>
+  <p class="small">"Haan" dabate hi ye post approved ho jaata hai aur aapka GitHub Action usi time pe Instagram pe daal dega. Uske baad caption ya slides badalni ho toh pehle "Wapas draft" karo.</p>`}
+  <p class="small">Kit: ${esc(p.source||'—')} · Bana: ${esc(nice(p.created_at))}</p>`;
+ $('#sheet').classList.add('open');
+ $('#x').onclick=()=>$('#sheet').classList.remove('open');
+ if(p.status==='published')return;
+ let capSha=null;
+ gh(`contents/posts/${p.id}/caption.txt?ref=${cfg.branch}`).then(j=>{capSha=j.sha;$('#fC').value=b64d(j.content);cnt()}).catch(()=>{$('#fC').value=''});
+ const cnt=()=>{const v=$('#fC').value;$('#cc').textContent=`${v.length}/2200 · ${(v.match(/#/g)||[]).length}/30 hashtags`};
+ $('#fC').oninput=cnt;
+ const check=()=>{const iso=toISO($('#fD').value,$('#fT').value);const same=posts.filter(x=>x.id!==p.id&&x.status==='approved'&&x.scheduled_at&&dayKey(x.scheduled_at)===$('#fD').value);
+  const w=[];if(new Date(iso)<new Date())w.push('Ye time beet chuka hai: approve kiya toh agle 15 min mein post ho jayega.');
+  if(same.length)w.push(`Is din pehle se ${same.length} post scheduled hai (${same.map(x=>hhmm(x.scheduled_at)).join(', ')}). Ek din mein ek post best hai.`);
+  $('#warn').innerHTML=w.map(esc).join('<br>')};
+ $('#fD').onchange=check;$('#fT').onchange=check;check();
+ const saveCap=async()=>{const v=$('#fC').value;if(capSha&&v.trim())await gh(`contents/posts/${p.id}/caption.txt`,{method:'PUT',body:JSON.stringify({message:`caption: ${p.id}`,content:b64e(v),sha:capSha,branch:cfg.branch})})};
+ const act=async(btn,fn,msg)=>{btn.disabled=true;try{await fn();toast(msg);$('#sheet').classList.remove('open');await load()}catch(e){toast('Save nahi hua: '+e.message+(e.status===409?' (kisi aur ne badla, Refresh karo)':''));btn.disabled=false}};
+ $('#bApprove').onclick=e=>act(e.target,async()=>{await saveCap();await savePost(p,{status:'approved',scheduled_at:toISO($('#fD').value,$('#fT').value),error:null},'approved')},'Approved. Tay time pe post ho jayega.');
+ $('#bNow').onclick=e=>act(e.target,async()=>{await saveCap();const n=new Date(Date.now()+60000).toISOString();await savePost(p,{status:'approved',scheduled_at:n,error:null},'approved (now)')},'Approved. Agle 15-20 minute mein live hoga.');
+ if($('#bDraft'))$('#bDraft').onclick=e=>act(e.target,()=>savePost(p,{status:'draft',scheduled_at:null},'back to draft'),'Draft mein wapas.');
+ if($('#bSkip'))$('#bSkip').onclick=e=>act(e.target,()=>savePost(p,{status:'skipped',scheduled_at:null},'skipped'),'Skip kar diya.');
+}
+async function savePost(p,patch,event){
+ if(!cfg.tok)throw new Error('Settings mein token daalo');
+ const fresh=await gh(`contents/posts/${p.id}/post.json?ref=${cfg.branch}`);
+ const cur=JSON.parse(b64d(fresh.content));
+ if(cur.status==='published')throw new Error('Ye post pehle hi live ho chuka hai');
+ Object.assign(cur,patch);(cur.history=cur.history||[]).push({at:new Date().toISOString(),event,by:'panel'});
+ await gh(`contents/posts/${p.id}/post.json`,{method:'PUT',body:JSON.stringify({message:`panel: ${event} ${p.id}`,content:b64e(JSON.stringify(cur,null,1)),sha:fresh.sha,branch:cfg.branch})});
+}
+async function swap(a,b){
+ const A=posts.find(x=>x.id===a),B=posts.find(x=>x.id===b);
+ try{const ta=A.scheduled_at,tb=B.scheduled_at;await savePost(A,{scheduled_at:tb},'reorder');await savePost(B,{scheduled_at:ta},'reorder');toast('Order badal diya.');await load()}catch(e){toast('Order nahi badla: '+e.message)}
+}
+function openSet(){$('#cRepo').value=cfg.repo;$('#cBranch').value=cfg.branch;$('#cTok').value=cfg.tok;$('#setSheet').classList.add('open')}
+$('#setBtn').onclick=openSet;$('#cClose').onclick=()=>$('#setSheet').classList.remove('open');
+$('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim()};
+ store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);$('#setSheet').classList.remove('open');load()};
+$('#reload').onclick=load;
+document.addEventListener('click',e=>{const rb=e.target.closest('[data-reel]');if(rb){const[a,b]=rb.dataset.reel.split('|');setReel(a,b);return}const f=e.target.closest('[data-cat]');if(f){catFilter=f.dataset.cat;render();return}const s=e.target.closest('[data-swap]');if(s){e.stopPropagation();const[a,b]=s.dataset.swap.split('|');swap(a,b);return}
+ const t=e.target.closest('[data-id]');if(t&&!e.target.closest('#sheet')){e.preventDefault();openPost(t.dataset.id)}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#sheet').classList.remove('open');$('#setSheet').classList.remove('open')}});
+$('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('#sheet').classList.remove('open')});
+addEventListener('hashchange',render);
+if(DEMO){const d=document.createElement('div');d.className='demo';d.textContent='Demo: sample data. Yahan jo badloge wo sirf is tab tak rahega. Asli panel GitHub setup ke baad chalega.';document.body.insertBefore(d,$('#tabs'))}
+load();
+}
+</script>
+</body>
+</html>

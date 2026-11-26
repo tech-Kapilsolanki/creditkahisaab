@@ -1,0 +1,58 @@
+{
+ "id": "2026-11-29-cibil-dispute-100-roz",
+ "title": "CIBIL galti 30 din mein theek nahi? Roz ₹100 aapke",
+ "pillar": "CIBIL",
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-25-cibil-dispute-100-roz",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-11-29T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "Daily carousel"
+  }
+ ],
+ "category": "CIBIL",
+ "tags": [
+  "Fine Print"
+ ],
+ "why": "Top content (reels) kehta hai: 'CIBIL galti 30 din mein theek nahi hui toh ₹100 roz milega.' Hum jodte hain: paisa sirf form mein diye account/UPI pe aata hai, reject hone pe bhi deri ka paisa milta hai, kin cases mein nahi milta, aur ₹1,500 ka example.",
+ "viral": "'₹100 roz' wali reels pehle se trend kar rahi hain, matlab log is topic mein interest le rahe hain. Hum wo aadhi baat poori karte hain jo reels nahi batate, isliye post save karne layak hai. 'Report mein galti mili?' sawaal se comments aate hain.",
+ "sources": [
+  {
+   "title": "RBI circular 26 Oct 2023: compensation ₹100/din",
+   "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12554&"
+  },
+  {
+   "title": "RBI Annex: worked examples",
+   "url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/NOTI72FCCD261023_AN.pdf"
+  },
+  {
+   "title": "TransUnion CIBIL: Framework for Compensation FAQ",
+   "url": "https://www.cibil.com/framework-for-compensation"
+  },
+  {
+   "title": "RBI Ombudsman portal",
+   "url": "https://cms.rbi.org.in"
+  }
+ ],
+ "look": "paper",
+ "hook_type": "owed"
+}

@@ -1,0 +1,54 @@
+{
+ "id": "2026-11-27-card-98-percent-interest",
+ "title": "98% bill bhara. Phir bhi ₹2,325 interest?",
+ "pillar": "CARDS",
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-22-card-98-percent-interest",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-11-27T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "Daily carousel"
+  }
+ ],
+ "category": "CARD",
+ "tags": [
+  "Quiz"
+ ],
+ "why": "Top content kehta hai: 'Minimum due mat bharo, debt trap hai.' Hum jodte hain: 98% bill bharne pe bhi interest-free period khatam ho jaata hai, interest poore ₹50,000 pe kharche ki date se lagta hai, aur example mein ₹2,325 banta hai.",
+ "viral": "'Guess karo: A/B/C/D' quiz pe log pehle comment karte hain, phir swipe. Ye baat zyadatar logon ko pata nahi hoti, isliye 'mujhe toh pata hi nahi tha' wala share aata hai. Cover pe 98% ka bada number curiosity jagata hai.",
+ "sources": [
+  {
+   "title": "RBI Master Direction: Credit/Debit Card (2022)",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12300"
+  },
+  {
+   "title": "SBI Card MITC: interest-free period sirf poora bill bharne pe",
+   "url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/most-important-terms-and-conditions/english-mitc.pdf"
+  },
+  {
+   "title": "Amex India: interest calculation illustrations (3.5%/mahina, GST)",
+   "url": "https://www.americanexpress.com/content/dam/amex/in/legal/mitc/Interest_Calculation_Illustrations.pdf"
+  }
+ ],
+ "look": "classic",
+ "hook_type": "contradiction"
+}

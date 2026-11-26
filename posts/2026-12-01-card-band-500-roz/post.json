@@ -1,0 +1,58 @@
+{
+ "id": "2026-12-01-card-band-500-roz",
+ "title": "Bank card band nahi kar raha? Roz ₹500 aapke",
+ "pillar": "CARDS",
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-24-card-band-500-roz",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-01T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "Daily carousel"
+  }
+ ],
+ "category": "CARD",
+ "tags": [
+  "Fine Print"
+ ],
+ "why": "Top content kehta hai: 'Card 7 din mein band nahi kiya toh ₹500 roz.' Hum jodte hain: ye tabhi milta hai jab dues ₹0 ho, bank letter bhejne ki zid nahi kar sakta, unused card bank khud band kar sakta hai, aur ek card band karne se utilisation 15% se 30% ho jaata hai.",
+ "viral": "Cover pe '₹500 har din' ka bada number hai, aur bank ke 'ghumane' ka gussa har kisi ko relatable hai. 'Bank ne ghumaya?' wala option comments laata hai. Card band karna chahne wale dost ko bhejne layak hai.",
+ "sources": [
+  {
+   "title": "RBI: Credit/Debit Card Directions (bank cards, 2025)",
+   "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155"
+  },
+  {
+   "title": "RBI Master Direction 2022 (NBFC cards ke liye wahi text)",
+   "url": "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12300"
+  },
+  {
+   "title": "RBI Ombudsman portal",
+   "url": "https://cms.rbi.org.in"
+  },
+  {
+   "title": "Top content: Outlook Money (closure delay)",
+   "url": "https://www.outlookmoney.com/banking/delay-in-credit-card-closure-leads-to-rs-321-lakh-payout-rbi-norms-explained"
+  }
+ ],
+ "look": "classic",
+ "hook_type": "owed"
+}
