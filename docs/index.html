@@ -97,6 +97,7 @@ textarea{min-height:220px;resize:vertical;line-height:1.45}
 .rvh{display:flex;justify-content:space-between;align-items:baseline}.rvh .big{font:700 26px Poppins,sans-serif}.rvh small{font-size:13px;color:var(--mute)}
 .crit{display:grid;grid-template-columns:88px 1fr 28px;gap:8px;align-items:center;font-size:13px;margin-top:6px}.cb{height:6px;background:var(--line);border-radius:4px;overflow:hidden}.cb i{display:block;height:100%}
 @media(max-width:600px){.rvg{grid-template-columns:1fr}}
+.sug{display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:6px 0;cursor:pointer;line-height:1.4}.sug input{margin-top:2px;width:18px;height:18px;flex:none}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;display:none;z-index:30;max-width:90vw}
 @media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:1fr}.row{grid-template-columns:1fr}.two{grid-template-columns:1fr}header h1{font-size:19px}}
@@ -240,7 +241,7 @@ function renderGrid(list,empty,filt){
  const bar=filt?`<div class="filters">${cats.map(c=>`<button data-cat="${c}" class="${c===catFilter?'on':''}">${c==='ALL'?'Sab':esc(CAT[c])}</button>`).join('')}</div>`:'';
  if(!list.length){$('#main').innerHTML=bar+`<div class="msg">${empty}</div>`;return}
  $('#main').innerHTML=bar+`<div class="grid">${list.map(p=>`<div class="card"><img loading="lazy" alt="Cover: ${esc(p.title)}" src="${raw(p.id,p.slides[0])}" data-id="${esc(p.id)}">
-  <div class="b"><div>${catChip(p.category)} ${chip(p)} ${scoreChip(p)} ${tagChips(p)}</div><h3>${esc(p.title)}</h3>
+  <div class="b"><div>${catChip(p.category)} ${chip(p)} ${scoreChip(p)} ${crChip(p)} ${tagChips(p)}</div><h3>${esc(p.title)}</h3>
   <div class="meta">${p.status==='draft'?'Suggested: '+nice(p.suggested_at):p.status==='published'?'Live: '+nice(p.published_at):'Time: '+nice(p.scheduled_at)}</div>
   ${p.viral?`<div class="meta">${esc(p.viral.length>120?p.viral.slice(0,118)+'…':p.viral)}</div>`:''}
   ${p.error?`<div class="meta" style="color:var(--red)">${esc(p.error)}</div>`:''}
@@ -328,14 +329,30 @@ async function setReel(file,st){
 }
 const CRIT=[['hook','Hook'],['clarity','Samajh'],['accuracy','Sahi-pan'],['useful','Kaam ki'],['share','Share layak'],['design','Design']];
 const scoreCol=v=>v==null?'var(--line)':v>=8?'var(--grn)':v>=6.5?'var(--yel)':'var(--red)';
-function revCol(name,r){
+function revCol(name,r,pick){
  if(!r)return `<div class="rv"><div class="rvh"><b>${name}</b><span class="big" style="color:var(--mute)">—</span></div><p class="small">${name==='Gemini'?'Gemini review abhi nahi hua (GEMINI_API_KEY secret daalo; draft push hote hi chalega).':'Review baaki hai.'}</p></div>`;
  return `<div class="rv"><div class="rvh"><b>${name}</b><span class="big" style="color:${scoreCol(r.score)}">${Number(r.score).toFixed(1)}<small>/10</small></span></div>
  ${CRIT.map(([k,l])=>r.scores&&r.scores[k]!=null?`<div class="crit"><span>${l}</span><span class="cb"><i style="width:${r.scores[k]*10}%;background:${scoreCol(r.scores[k])}"></i></span><span>${r.scores[k]}</span></div>`:'').join('')}
- ${r.better_hook?`<p class="small" style="margin-top:8px"><b>Behtar hook:</b> ${esc(r.better_hook)}</p>`:''}
- ${(r.better||[]).length?`<p class="small" style="margin:8px 0 2px"><b>Aur behtar kaise:</b></p><ul class="src">${r.better.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`;
+ ${r.better_hook?(pick?`<label class="sug"><input type="checkbox" data-sug="${esc(name)}" data-txt="${esc('Cover hook badlo: '+r.better_hook)}"><span><b>Behtar hook:</b> ${esc(r.better_hook)}</span></label>`:`<p class="small" style="margin-top:8px"><b>Behtar hook:</b> ${esc(r.better_hook)}</p>`):''}
+ ${r.risk?`<p class="small" style="margin-top:8px;color:var(--red)"><b>Risk:</b> ${esc(r.risk)}</p>`:''}
+ ${(r.better||[]).length?`<p class="small" style="margin:8px 0 2px"><b>Aur behtar kaise:</b></p>${pick?r.better.map(x=>`<label class="sug"><input type="checkbox" data-sug="${esc(name)}" data-txt="${esc(x)}"><span>${esc(x)}</span></label>`).join(''):`<ul class="src">${r.better.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}`:''}</div>`;
 }
-function reviewBox(p){const rv=p.review||{};return `<div class="box"><h3>Rating</h3><div class="rvg">${revCol('Claude',rv.claude)}${revCol('Gemini',rv.gemini)}</div></div>`}
+function reviewBox(p){const rv=p.review||{},cr=p.change_request,pick=p.status==='draft'&&!(cr&&cr.status==='pending');
+ let foot='';
+ if(cr&&cr.status==='pending')foot=`<div class="msg rec" style="margin-top:12px"><b>Badlav pending (${cr.items.length}${cr.note?' + aapka note':''})</b>, ${esc(nice(cr.requested_at))} se. Claude naye slides bana ke draft update karega, phir dono dobara rating denge.<ul class="src">${cr.items.map(i=>`<li>${esc(i.text)} <span class="small">(${esc(i.from)})</span></li>`).join('')}${cr.note?`<li><b>Aapka note:</b> ${esc(cr.note)}</li>`:''}</ul><button id="crCancel">Request wapas lo</button></div>`;
+ else if(pick)foot=`<div style="margin-top:12px"><label>Apna sujhaav (optional)<textarea id="crNote" rows="2" placeholder="Jaise: slide 3 pe photo badlo, ya cover pe 'RBI rule' likho"></textarea></label><div class="btns" style="margin-top:8px"><button class="pri" id="crSend" disabled>Chune hue badlav karwao (0)</button></div><p class="small">Tick kiye sujhaav + aapka note Claude ke paas jaayenge. Jo nahi chune, wo bhi yaad rakhe jaate hain taaki aage waise sujhaav kam aayein.</p></div>`;
+ if(cr&&cr.status==='done')foot=`<p class="small" style="margin-top:10px">Pichhla badlav ho gaya: ${esc(nice(cr.done_at||''))}${cr.done_note?' · '+esc(cr.done_note):''}</p>`+foot;
+ return `<div class="box"><h3>Rating</h3><div class="rvg">${revCol('Claude',rv.claude,pick)}${revCol('Gemini',rv.gemini,pick)}</div>${foot}</div>`}
+function wireReview(p,act){
+ const boxes=[...document.querySelectorAll('#sheet [data-sug]')],btn=$('#crSend'),note=$('#crNote');
+ const upd=()=>{if(!btn)return;const n=boxes.filter(b=>b.checked).length;btn.textContent=`Chune hue badlav karwao (${n})`;btn.disabled=!(n||note.value.trim())};
+ boxes.forEach(b=>b.onchange=upd);if(note)note.oninput=upd;
+ if(btn)btn.onclick=e=>act(e.target,()=>savePost(p,{change_request:{status:'pending',requested_at:new Date().toISOString(),
+   items:boxes.filter(b=>b.checked).map(b=>({from:b.dataset.sug,text:b.dataset.txt})),
+   skipped:boxes.filter(b=>!b.checked).map(b=>({from:b.dataset.sug,text:b.dataset.txt})),note:note.value.trim()}},'change_request'),'Bhej diya. Claude naye slides bana ke draft update karega.');
+ if($('#crCancel'))$('#crCancel').onclick=e=>act(e.target,()=>savePost(p,{change_request:{...p.change_request,status:'cancelled'}},'change_cancelled'),'Request wapas le li.');
+}
+function crChip(p){return p.change_request&&p.change_request.status==='pending'?'<span class="chip" style="background:var(--yel);color:#3a2d00">🛠 Badlav pending</span>':''}
 function scoreChip(p){const rv=p.review||{};const a=rv.claude&&rv.claude.score,b=rv.gemini&&rv.gemini.score;if(a==null&&b==null)return '';return `<span class="chip" style="background:var(--panel);border:1px solid var(--line);color:var(--ink)">⭐ C ${a!=null?Number(a).toFixed(1):'—'} · G ${b!=null?Number(b).toFixed(1):'—'}</span>`}
 function openPost(id){
  const p=posts.find(x=>x.id===id);if(!p)return;
@@ -374,6 +391,7 @@ function openPost(id){
  $('#fD').onchange=check;$('#fT').onchange=check;check();
  const saveCap=async()=>{const v=$('#fC').value;if(capSha&&v.trim())await gh(`contents/posts/${p.id}/caption.txt`,{method:'PUT',body:JSON.stringify({message:`caption: ${p.id}`,content:b64e(v),sha:capSha,branch:cfg.branch})})};
  const act=async(btn,fn,msg)=>{btn.disabled=true;try{await fn();toast(msg);$('#sheet').classList.remove('open');await load()}catch(e){toast('Save nahi hua: '+e.message+(e.status===409?' (kisi aur ne badla, Refresh karo)':''));btn.disabled=false}};
+ wireReview(p,act);
  $('#bApprove').onclick=e=>act(e.target,async()=>{await saveCap();await savePost(p,{status:'approved',scheduled_at:toISO($('#fD').value,$('#fT').value),error:null},'approved')},'Approved. Tay time pe post ho jayega.');
  $('#bNow').onclick=e=>act(e.target,async()=>{await saveCap();const n=new Date(Date.now()+60000).toISOString();await savePost(p,{status:'approved',scheduled_at:n,error:null},'approved (now)')},'Approved. Agle 15-20 minute mein live hoga.');
  if($('#bDraft'))$('#bDraft').onclick=e=>act(e.target,()=>savePost(p,{status:'draft',scheduled_at:null},'back to draft'),'Draft mein wapas.');
