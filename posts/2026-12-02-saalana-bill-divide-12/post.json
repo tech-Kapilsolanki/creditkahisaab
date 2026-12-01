@@ -1,6 +1,6 @@
 {
  "id": "2026-12-02-saalana-bill-divide-12",
- "title": "\"12 se divide karo\" wali salah galat hai",
+ "title": "₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega",
  "pillar": "BUDGET",
  "series": "Myth ka Hisaab",
  "style": "brand",
@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-02T19:30:00+05:30",
+ "suggested_at": "2026-12-07T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -32,6 +32,11 @@
    "at": "2026-12-01T18:36:21.922Z",
    "event": "change_request",
    "by": "panel"
+  },
+  {
+   "at": "2026-12-02T00:08+05:30",
+   "event": "changes_applied",
+   "by": "claude"
   }
  ],
  "category": "BUDGET",
@@ -54,28 +59,27 @@
  "hook_type": "myth",
  "review": {
   "claude": {
-   "score": 7.3,
+   "score": 7.8,
    "scores": {
-    "hook": 7,
-    "clarity": 7,
-    "accuracy": 8,
-    "useful": 8,
+    "hook": 8,
+    "clarity": 7.5,
+    "accuracy": 8.5,
+    "useful": 8.5,
     "share": 7,
     "design": 7.5
    },
-   "better_hook": "₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega",
+   "better_hook": "",
    "better": [
-    "'Salah galat hai' thoda zyada bolna lagta hai; asli baat 'late shuru kiya to ÷12 nahi chalega' hai, wahi cover pe likho.",
-    "Slide 2 ki list (₹8,000/mahina) cover ke baad turant hai, achha hai; isme apna khud ka saalana bill likhne ki khaali line do (save badhega).",
-    "Slide 5 ka ~₹2,600 GST ke saath hai, ye pro tip mein saaf likho.",
-    "Pastel look achha alag dikhta hai; isse Monday ya salary ke aas-paas post karo."
+    "Slide 2 ki khaali line ko caption mein bhi bolo: 'screenshot lo, apna bill likho'.",
+    "Slide 4 (monthly premium loading) ek hi policy ka example hai; 'har policy alag' wali line bold karo.",
+    "Comment wale options (A/B/C/D) ko cover ke sub-line mein bhi ishara do."
    ],
-   "reviewed_at": "2026-12-01T23:45+05:30",
-   "by": "Claude (slides + caption dekh ke)"
+   "reviewed_at": "2026-12-02T00:15+05:30",
+   "by": "Claude (badlav ke baad)"
   }
  },
  "change_request": {
-  "status": "pending",
+  "status": "done",
   "requested_at": "2026-12-01T18:36:21.920Z",
   "items": [
    {
@@ -100,6 +104,40 @@
    }
   ],
   "skipped": [],
-  "note": ""
- }
+  "note": "",
+  "done_at": "2026-12-02T00:08+05:30",
+  "done_note": "Cover hook badla, slide 2 pe 'Aapka bill' khaali line, slide 5 pe ~₹2,250 + GST ₹405 = ~₹2,650 saaf, caption update, suggested date Mon 7 Dec 19:30"
+ },
+ "change_history": [
+  {
+   "status": "done",
+   "requested_at": "2026-12-01T18:36:21.920Z",
+   "items": [
+    {
+     "from": "Claude",
+     "text": "Cover hook badlo: ₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega"
+    },
+    {
+     "from": "Claude",
+     "text": "'Salah galat hai' thoda zyada bolna lagta hai; asli baat 'late shuru kiya to ÷12 nahi chalega' hai, wahi cover pe likho."
+    },
+    {
+     "from": "Claude",
+     "text": "Slide 2 ki list (₹8,000/mahina) cover ke baad turant hai, achha hai; isme apna khud ka saalana bill likhne ki khaali line do (save badhega)."
+    },
+    {
+     "from": "Claude",
+     "text": "Slide 5 ka ~₹2,600 GST ke saath hai, ye pro tip mein saaf likho."
+    },
+    {
+     "from": "Claude",
+     "text": "Pastel look achha alag dikhta hai; isse Monday ya salary ke aas-paas post karo."
+    }
+   ],
+   "skipped": [],
+   "note": "",
+   "done_at": "2026-12-02T00:08+05:30",
+   "done_note": "Cover hook badla, slide 2 pe 'Aapka bill' khaali line, slide 5 pe ~₹2,250 + GST ₹405 = ~₹2,650 saaf, caption update, suggested date Mon 7 Dec 19:30"
+  }
+ ]
 }
