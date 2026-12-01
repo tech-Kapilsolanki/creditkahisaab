@@ -37,7 +37,7 @@ nav a .n{display:inline-block;min-width:22px;padding:0 6px;margin-left:6px;borde
 main{padding:18px max(4vw,16px) 60px;max-width:1320px;margin:auto}
 .msg{padding:12px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line);margin-bottom:14px}
 .msg.warn{border-color:#e9a400}.msg.err{border-color:var(--red)}
-.board{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:10px}
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .day{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:10px;min-height:190px;display:flex;flex-direction:column;gap:8px}
 .day.today{border-color:var(--yel);box-shadow:0 0 0 2px var(--yel) inset}
 .day h3{font-size:14px;display:flex;justify-content:space-between;color:var(--mute)}.day h3 b{color:var(--ink)}
@@ -223,8 +223,12 @@ function renderBoard(){
   return `<div class="day ${k===todayKey()?'today':''}"><h3><b>${DAYS[d.getDay()]} ${d.getDate()}</b><span>${list.length?list.length+' post':''}</span></h3>
   ${list.length?list.map((p,i)=>`<div class="pin k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.scheduled_at)} ${chip(p)} ${catChip(p.category)}</div>
    ${p.status==='approved'&&list.length>1?`<div class="mv">${i>0?`<button data-swap="${esc(p.id)}|${esc(list[i-1].id)}" aria-label="Upar">↑ pehle</button>`:''}${i<list.length-1?`<button data-swap="${esc(p.id)}|${esc(list[i+1].id)}" aria-label="Neeche">↓ baad mein</button>`:''}</div>`:''}</div></div>`).join('')+gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):gh_.length?gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):`<div class="empty">Khaali din${PILLAR&&Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])?'<br>Pillar: '+Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])[0]:''}</div>`}</div>`};
- $('#main').innerHTML=head+`<h2 style="font-size:18px;margin:6px 0 10px">Ye hafta</h2><div class="board">${days.slice(0,7).map(col).join('')}</div>
-  <h2 style="font-size:18px;margin:22px 0 10px">Agla hafta</h2><div class="board">${days.slice(7).map(col).join('')}</div>`;
+ const has=d=>{const k=key(d);return sched.some(p=>dayKey(p.scheduled_at)===k)||ghosts.some(p=>dayKey(p.suggested_at)===k)};
+ const full=days.filter(has),empty=days.filter(d=>!has(d));
+ const stale=ghosts.filter(p=>dayKey(p.suggested_at)<todayKey());
+ const staleBox=stale.length?`<div class="msg" style="border-left-color:var(--red)"><b>${stale.length} draft ki date nikal gayi.</b> Inhe kholo aur nayi date do: ${stale.map(p=>`<a href="#" data-open="${esc(p.id)}">${esc(p.title)}</a>`).join(' · ')}</div>`:'';
+ const emptyBox=empty.length?`<div class="msg"><b>${empty.length} din khaali (agle 14 din mein):</b> ${empty.map(d=>`${DAYS[d.getDay()]} ${d.getDate()}`).join(', ')}</div>`:'';
+ $('#main').innerHTML=head+staleBox+(full.length?`<h2 style="font-size:18px;margin:6px 0 10px">Agle 14 din</h2><div class="board">${full.map(col).join('')}</div>`:'<div class="msg">Agle 14 din mein koi post nahi.</div>')+emptyBox;
 }
 function renderGrid(list,empty,filt){
  const cats=['ALL',...Object.keys(CAT).filter(c=>list.some(p=>(p.category||'OTHER')===c))];
@@ -376,7 +380,7 @@ $('#setBtn').onclick=openSet;$('#cClose').onclick=()=>$('#setSheet').classList.r
 $('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim()};
  store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);$('#setSheet').classList.remove('open');load()};
 $('#reload').onclick=load;
-document.addEventListener('click',e=>{const rb=e.target.closest('[data-reel]');if(rb){const[a,b]=rb.dataset.reel.split('|');setReel(a,b);return}const f=e.target.closest('[data-cat]');if(f){catFilter=f.dataset.cat;render();return}const s=e.target.closest('[data-swap]');if(s){e.stopPropagation();const[a,b]=s.dataset.swap.split('|');swap(a,b);return}
+document.addEventListener('click',e=>{const so=e.target.closest('[data-open]');if(so){e.preventDefault();openPost(so.dataset.open);return}const rb=e.target.closest('[data-reel]');if(rb){const[a,b]=rb.dataset.reel.split('|');setReel(a,b);return}const f=e.target.closest('[data-cat]');if(f){catFilter=f.dataset.cat;render();return}const s=e.target.closest('[data-swap]');if(s){e.stopPropagation();const[a,b]=s.dataset.swap.split('|');swap(a,b);return}
  const t=e.target.closest('[data-id]');if(t&&!e.target.closest('#sheet')){e.preventDefault();openPost(t.dataset.id)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#sheet').classList.remove('open');$('#setSheet').classList.remove('open')}});
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('#sheet').classList.remove('open')});
