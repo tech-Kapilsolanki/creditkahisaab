@@ -1,4 +1,4 @@
-name: Apply ticked changes (Claude)
+name: Apply ticked changes (Gemini edits, Claude checks)
 on:
   push:
     paths: ["posts/**/post.json"]
@@ -19,6 +19,9 @@ jobs:
       - name: Apply pending change requests
         run: python scripts/apply_changes.py
         env:
+          APPLY_WITH: ${{ vars.APPLY_WITH }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
       - name: Gemini re-rates the changed posts

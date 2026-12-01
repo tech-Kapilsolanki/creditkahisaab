@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Apply the suggestions Kapil ticked in the panel, automatically (Claude API).
+"""Apply the suggestions Kapil ticked in the panel, automatically.
+
+Kapil's decision (2 Dec 2026): GEMINI makes the edit (free key already in the repo), and CLAUDE cross-checks
+afterwards inside his Claude subscription (chat or the daily task) - no paid Claude API.
+Every auto-applied post gets review.claude.check_pending = true: the panel blocks Approve until Claude has
+looked at the new slides, verified any new number/date against the source and run
+`python3 scripts/changes.py verify <id> "<what was checked>"`.
 
 Runs in GitHub Actions when a post.json changes (panel "Chune hue badlav karwao").
 For every post with change_request.status == "pending" and a posts/<id>/spec.json:
@@ -9,7 +15,8 @@ For every post with change_request.status == "pending" and a posts/<id>/spec.jso
   4. if any number/date in the slides or caption changed -> review.fact_check_pending = true
      (panel blocks Approve until Claude checks the source in chat / the daily task).
 Posts without spec.json (tweetcard photo posts) are left pending with a note: Claude does them in chat.
-Needs secret ANTHROPIC_API_KEY; model from repo variable CLAUDE_MODEL (default below).
+Provider: repo variable APPLY_WITH = "gemini" (default, secret GEMINI_API_KEY, variable GEMINI_MODEL) or
+"claude" (secret ANTHROPIC_API_KEY, variable CLAUDE_MODEL).
 """
 import glob, json, os, re, shutil, subprocess, sys, time, tempfile
 from datetime import datetime, timedelta, timezone
@@ -17,7 +24,8 @@ import requests
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IST = timezone(timedelta(hours=5, minutes=30))
-MODEL = os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5"
+PROVIDER = (os.environ.get("APPLY_WITH") or "gemini").lower()
+MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash") if PROVIDER == "gemini" else (os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5")
 TYPES = {"cover", "tip", "stat", "cta", "rules", "template"}
 
 RULES = """You edit Instagram carousel specs for "Credit Ka Hisaab" (@creditkahisaab), a Hinglish (Hindi in Roman
@@ -75,6 +83,27 @@ def claude(key, user):
     return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
 
 
+def gemini(key, user):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+    body = {"system_instruction": {"parts": [{"text": RULES}]},
+            "contents": [{"role": "user", "parts": [{"text": user}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
+    for attempt in range(5):
+        r = requests.post(url, json=body, timeout=300, headers={"x-goog-api-key": key, "content-type": "application/json"})
+        if r.status_code in (429, 500, 503) and attempt < 4:
+            time.sleep(int(r.headers.get("Retry-After") or 0) or 20 * (attempt + 1)); continue
+        break
+    if r.status_code >= 400:
+        raise RuntimeError(f"Gemini API {r.status_code}: {r.text[:300]}")
+    txt = "".join(pt.get("text", "") for pt in r.json()["candidates"][0]["content"]["parts"]).strip()
+    txt = re.sub(r"^```(json)?|```$", "", txt).strip()
+    return json.loads(txt[txt.find("{"): txt.rfind("}") + 1])
+
+
+def ask(key, user):
+    return gemini(key, user) if PROVIDER == "gemini" else claude(key, user)
+
+
 def numbers(obj):
     s = json.dumps(obj, ensure_ascii=False) if not isinstance(obj, str) else obj
     return set(re.findall(r"\d[\d,]*(?:\.\d+)?", s))
@@ -107,7 +136,7 @@ def apply_one(key, d, p):
             f"Current suggested date: {p.get('suggested_at')}\n\nTICKED CHANGES:\n{items or '- (none)'}\n"
             f"KAPIL'S NOTE: {cr.get('note') or '-'}\n\nCURRENT spec.json:\n{json.dumps(spec, ensure_ascii=False)}\n\n"
             f"CURRENT caption:\n{cap}")
-    out = claude(key, user)
+    out = ask(key, user)
     new = out["spec"]; validate(new)
     with tempfile.TemporaryDirectory() as tmp:
         pngs = render(new, p.get("look"), p["category"], tmp)
@@ -127,11 +156,20 @@ def apply_one(key, d, p):
     if new["slides"][0].get("title"): p["title"] = new["slides"][0]["title"]
     if out.get("suggested_at"): p["suggested_at"] = out["suggested_at"]
     rv = out.get("review") or {}
-    rv.update({"reviewed_at": now, "by": f"Claude ({MODEL}, auto-apply)"})
-    rv["fact_check_pending"] = bool(added)
-    if added: rv["fact_check_numbers"] = sorted(added)[:20]
-    p.setdefault("review", {})["claude"] = rv
-    p["review"].pop("gemini", None)   # slides changed: Gemini re-rates
+    rv.update({"reviewed_at": now, "by": f"{PROVIDER} ({MODEL}, auto-apply)"})
+    p.setdefault("review", {})
+    if PROVIDER == "gemini":
+        old = p["review"].get("claude") or {}
+        p["review"]["gemini"] = rv           # gemini_review.py re-rates the new slides right after
+        p["review"]["claude"] = {**{k: old.get(k) for k in ("score", "scores", "better_hook", "better") if k in old},
+                                 "check_pending": True, "stale": True,
+                                 "fact_check_pending": bool(added), "fact_check_numbers": sorted(added)[:20],
+                                 "reviewed_at": old.get("reviewed_at"), "by": "Claude (purani rating, naye slides check baaki)"}
+    else:
+        rv["fact_check_pending"] = bool(added)
+        if added: rv["fact_check_numbers"] = sorted(added)[:20]
+        p["review"]["claude"] = rv
+        p["review"].pop("gemini", None)
     cr.update({"status": "done", "done_at": now, "done_by": "auto",
                "done_note": "; ".join(out.get("done", []))[:600], "skipped_items": out.get("skipped", [])})
     p.setdefault("change_history", []).append(dict(cr))
@@ -140,9 +178,9 @@ def apply_one(key, d, p):
 
 
 def main():
-    key = os.environ.get("ANTHROPIC_API_KEY")
+    key = os.environ.get("GEMINI_API_KEY" if PROVIDER == "gemini" else "ANTHROPIC_API_KEY")
     if not key:
-        print("ANTHROPIC_API_KEY not set: skipping"); return
+        print(f"{PROVIDER} API key not set: skipping"); return
     changed = []
     for pj in sorted(glob.glob(os.path.join(ROOT, "posts", "*", "post.json"))):
         d = os.path.dirname(pj); p = json.load(open(pj, encoding="utf-8"))

@@ -75,7 +75,7 @@ def verify(pid, note):
         if p["id"] != pid:
             continue
         rc = p.setdefault("review", {}).setdefault("claude", {})
-        rc.update({"fact_check_pending": False, "fact_checked_at": datetime.now(IST).isoformat(timespec="minutes"),
+        rc.update({"check_pending": False, "stale": False, "fact_check_pending": False, "fact_checked_at": datetime.now(IST).isoformat(timespec="minutes"),
                    "fact_check_note": note})
         p.setdefault("history", []).append({"at": rc["fact_checked_at"], "event": "fact_checked", "by": "claude"})
         json.dump(p, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
