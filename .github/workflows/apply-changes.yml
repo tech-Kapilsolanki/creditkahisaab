@@ -27,7 +27,7 @@ jobs:
       - name: Gemini re-rates the changed posts
         run: |
           ids=$(cat .applied_ids 2>/dev/null || true); rm -f .applied_ids
-          if [ -n "$ids" ]; then python scripts/gemini_review.py $ids; fi
+          if [ -n "$ids" ]; then python -u scripts/gemini_review.py $ids; fi
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}

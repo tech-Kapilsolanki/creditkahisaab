@@ -16,11 +16,14 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests
-      - run: python scripts/gemini_review.py
+      - run: python -u scripts/gemini_review.py
+        timeout-minutes: 15
+        continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
       - name: Save reviews
+        if: always()
         run: |
           git config user.name "gemini-review"
           git config user.email "actions@users.noreply.github.com"

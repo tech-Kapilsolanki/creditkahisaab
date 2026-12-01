@@ -58,9 +58,9 @@ def ask(key, d, p):
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}
     for attempt in range(5):  # free tier: few requests/minute -> wait and retry on 429/5xx
         r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                          json=body, timeout=180)
+                          json=body, timeout=90)
         if r.status_code in (429, 500, 503) and attempt < 4:
-            wait = int(r.headers.get("Retry-After") or 0) or 20 * (attempt + 1)
+            wait = min(60, int(r.headers.get("Retry-After") or 0) or 20 * (attempt + 1))
             print(f"  {r.status_code}, {wait}s ruk ke dobara")
             time.sleep(wait)
             continue
@@ -85,6 +85,8 @@ def main():
         return
     only = sys.argv[1:]  # optional post ids
     done = 0
+    start = time.time()
+    budget = int(os.environ.get("REVIEW_BUDGET_SEC", "720"))  # stop early so the job can still save
     for pj in sorted(glob.glob(os.path.join(ROOT, "posts", "*", "post.json"))):
         d = os.path.dirname(pj)
         p = json.load(open(pj, encoding="utf-8"))
@@ -94,6 +96,9 @@ def main():
             continue
         if (p.get("change_request") or {}).get("status") == "pending":
             continue  # auto-apply job will change the slides first, then re-rate
+        if time.time() - start > budget:
+            print("time budget over: baaki drafts agli run mein")
+            break
         fp = fingerprint(d, p)
         g = (p.get("review") or {}).get("gemini") or {}
         if g.get("fp") == fp:
@@ -101,7 +106,7 @@ def main():
         try:
             rv = ask(key, d, p)
         except Exception as e:
-            print("!", p["id"], str(e)[:200])
+            print("!", p["id"], str(e)[:200], flush=True)
             continue
         rv.update({"model": MODEL, "fp": fp, "reviewed_at": datetime.now(IST).isoformat(timespec="minutes")})
         p.setdefault("review", {})["gemini"] = rv
