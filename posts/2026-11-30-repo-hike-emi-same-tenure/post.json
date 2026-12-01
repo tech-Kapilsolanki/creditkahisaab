@@ -27,6 +27,11 @@
    "at": "2026-11-26T21:17+05:30",
    "event": "draft",
    "by": "Daily carousel"
+  },
+  {
+   "at": "2026-12-01T19:35:52.962Z",
+   "event": "change_request",
+   "by": "panel"
   }
  ],
  "category": "LOAN",
@@ -99,5 +104,54 @@
    "fp": "88b07fa934ec1eff",
    "reviewed_at": "2026-12-02T00:13+05:30"
   }
+ },
+ "change_request": {
+  "status": "pending",
+  "requested_at": "2026-12-01T19:35:52.173Z",
+  "items": [
+   {
+    "from": "Claude",
+    "text": "Cover ka ₹3.97 lakh aur slide 3 ka ₹2.47 lakh (fark) confuse kar sakta hai; cover pe sirf '+12 EMI' rakho aur lakh wala number slide 3 pe."
+   },
+   {
+    "from": "Claude",
+    "text": "Slide 4-6 ke neeche aadhi jagah khaali hai; ya to text bada karo ya ek visual (EMI list) jodo."
+   },
+   {
+    "from": "Claude",
+    "text": "RBI MPC 4 Dec ko hai: result ke turant baad post karo, tab sabse zyada log dhoondhenge."
+   },
+   {
+    "from": "Claude",
+    "text": "Tenure badhne ka nuksaan ek simple bar se dikhao (240 vs 252 EMI)."
+   },
+   {
+    "from": "Gemini",
+    "text": "Cover hook badlo: Home loan EMI nahi badhi? ₹3.97L ka chupa nuksan"
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 2 aur caption se '7 Oct 2026' wali date hata kar realistic ya generic example likho."
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 6 ke 'Tenure' wale green text ka contrast ratio thoda dark karein phone screens ke liye."
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 4 ke pro tip box mein font size thoda bada karein taaki bullet points jitna legible ho."
+   }
+  ],
+  "skipped": [
+   {
+    "from": "Claude",
+    "text": "Cover hook badlo: EMI wahi, par 12 EMI extra? Loan statement abhi kholo"
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 5 par bank ko choice inform karne ka direct rasta batayein (jaise netbanking portal ya written letter)."
+   }
+  ],
+  "note": ""
  }
 }
