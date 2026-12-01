@@ -43,5 +43,27 @@
   }
  ],
  "look": "tweetcard",
- "hook_type": "contradiction"
+ "hook_type": "contradiction",
+ "review": {
+  "claude": {
+   "score": 7.6,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 7.5,
+    "useful": 7,
+    "share": 8,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 3 (5 din ki trip, 12 mahine EMI) pe koi number nahi: '₹13,468 x 12 mahine' dikhao.",
+    "RD ke byaaj pe tax lagta hai; slide 4 pe chhota sa 'tax ke baad thoda kam' likho, sahi-pan badhega.",
+    "Personal loan ka 14% example hai; caption mein 'aapke loan ka KFS dekho' wali line ko upar lao.",
+    "Last slide ka sawaal (EMI ya Saving team) achha hai; cover pe bhi 'Aap kaunsi team?' ka chhota tag do."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

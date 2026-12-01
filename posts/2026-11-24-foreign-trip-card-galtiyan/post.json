@@ -54,5 +54,27 @@
   }
  ],
  "look": "tweetcard",
- "hook_type": "loss"
+ "hook_type": "loss",
+ "review": {
+  "claude": {
+   "score": 6.9,
+   "scores": {
+    "hook": 6,
+    "clarity": 8,
+    "accuracy": 7.5,
+    "useful": 7.5,
+    "share": 7.5,
+    "design": 7
+   },
+   "better_hook": "Videsh mein card chalaya? ₹4,130 extra kat sakte hain",
+   "better": [
+    "Cover pe sawaal ki jagah paisa rakho: ₹4,130 wala number slide 4 se utha ke slide 1 pe lao.",
+    "Markup har card ka alag hota hai (0% se 3.5%); slide 4 pe likho 'apne card ka MITC dekho', warna kuch logon ke liye number galat lagega.",
+    "Aakhri slide se pehle 5 galtiyon ki ek checklist slide jodo, ye save karwati hai.",
+    "Date 24 Nov nikal chuki hai: shaadi/holiday season (Dec) ke saath post karo, 'December trip pe ja rahe ho?' angle ke saath."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

@@ -55,5 +55,27 @@
   }
  ],
  "look": "alert",
- "hook_type": "deadline"
+ "hook_type": "deadline",
+ "review": {
+  "claude": {
+   "score": 7.4,
+   "scores": {
+    "hook": 8,
+    "clarity": 6.5,
+    "accuracy": 8.5,
+    "useful": 7.5,
+    "share": 6,
+    "design": 7
+   },
+   "better_hook": "Coral ya Rubyx hai? 15 Dec se INOX ka 25% off band",
+   "better": [
+    "Sirf ICICI walon ke kaam ki post hai, isliye cover pe card ke naam likho taaki sahi log ruk jaayein.",
+    "Slide 2 mein 5 rows + footnote zyada hai; 3 sabse bade badlav rakho, baaki caption mein.",
+    "Deadline 15 Dec hai: 10 Dec se pehle post karo, warna 'Ab kya karein' slide bekaar ho jayegi.",
+    "8 slides lambe hain; slide 6 (hisaab) aur 7 ko ek kar ke 7 slides karo."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

@@ -54,5 +54,27 @@
   }
  ],
  "look": "classic",
- "hook_type": "owed"
+ "hook_type": "owed",
+ "review": {
+  "claude": {
+   "score": 8.0,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 6 (utilisation double) bahut kaam ka hai par chhupa hua hai; caption ki pehli 2 lines mein iska ishara do.",
+    "Ek slide pe ready message do: 'Card band karne ka request text' jo log copy kar sakein, saves badhenge.",
+    "Blue classic look 98% wali post jaisa hai; agar dono ek hafte mein hain to is wale ko 'document' look do.",
+    "Slide 5 pe '1 saal+ unused' ka source line chhota sa jodo (RBI direction)."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

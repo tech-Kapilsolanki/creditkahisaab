@@ -50,5 +50,27 @@
   }
  ],
  "look": "classic",
- "hook_type": "contradiction"
+ "hook_type": "contradiction",
+ "review": {
+  "claude": {
+   "score": 8.1,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 8,
+    "design": 8
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 3 ka hisaab (34 din, 12 din) chhota aur ghana hai: ek line mein bolo 'baaki ₹1,000 ki wajah se poore ₹50,000 pe byaaj'.",
+    "Quiz slide (2) mein comment ka ishara bada karo, ye post ki sabse badi taakat hai.",
+    "Slide 4-6 ek jaise dikhte hain; ek pe chhota calendar visual (1 Oct se 3 Nov) samjhaane mein madad karega.",
+    "Isi hafte 'Bank card band' bhi blue classic look mein hai: dono ke beech kam se kam 2 din ka gap rakho."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

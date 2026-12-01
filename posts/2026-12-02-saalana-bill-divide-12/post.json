@@ -46,5 +46,27 @@
   }
  ],
  "look": "pastel",
- "hook_type": "myth"
+ "hook_type": "myth",
+ "review": {
+  "claude": {
+   "score": 7.3,
+   "scores": {
+    "hook": 7,
+    "clarity": 7,
+    "accuracy": 8,
+    "useful": 8,
+    "share": 7,
+    "design": 7.5
+   },
+   "better_hook": "₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega",
+   "better": [
+    "'Salah galat hai' thoda zyada bolna lagta hai; asli baat 'late shuru kiya to ÷12 nahi chalega' hai, wahi cover pe likho.",
+    "Slide 2 ki list (₹8,000/mahina) cover ke baad turant hai, achha hai; isme apna khud ka saalana bill likhne ki khaali line do (save badhega).",
+    "Slide 5 ka ~₹2,600 GST ke saath hai, ye pro tip mein saaf likho.",
+    "Pastel look achha alag dikhta hai; isse Monday ya salary ke aas-paas post karo."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

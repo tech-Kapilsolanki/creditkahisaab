@@ -55,5 +55,27 @@
   }
  ],
  "look": "document",
- "hook_type": "contradiction"
+ "hook_type": "contradiction",
+ "review": {
+  "claude": {
+   "score": 7.5,
+   "scores": {
+    "hook": 8,
+    "clarity": 6.5,
+    "accuracy": 8,
+    "useful": 8,
+    "share": 7,
+    "design": 7
+   },
+   "better_hook": "EMI wahi, par 12 EMI extra? Loan statement abhi kholo",
+   "better": [
+    "Cover ka ₹3.97 lakh aur slide 3 ka ₹2.47 lakh (fark) confuse kar sakta hai; cover pe sirf '+12 EMI' rakho aur lakh wala number slide 3 pe.",
+    "Slide 4-6 ke neeche aadhi jagah khaali hai; ya to text bada karo ya ek visual (EMI list) jodo.",
+    "RBI MPC 4 Dec ko hai: result ke turant baad post karo, tab sabse zyada log dhoondhenge.",
+    "Tenure badhne ka nuksaan ek simple bar se dikhao (240 vs 252 EMI)."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

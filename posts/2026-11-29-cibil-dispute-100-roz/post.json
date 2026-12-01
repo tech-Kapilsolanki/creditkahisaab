@@ -54,5 +54,27 @@
   }
  ],
  "look": "paper",
- "hook_type": "owed"
+ "hook_type": "owed",
+ "review": {
+  "claude": {
+   "score": 8.2,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 9,
+    "useful": 8.5,
+    "share": 7.5,
+    "design": 8
+   },
+   "better_hook": "",
+   "better": [
+    "Website pe CIBIL dispute email template hai: last slide pe 'Comment DISPUTE, template bhejenge' likho, comments aur DM dono badhenge.",
+    "Slide 3 aur 4 mein text zyada hai; har slide pe ek hi baat rakho.",
+    "Cover pe 'RBI rule' ka chhota tag lagao, bharosa turant banega.",
+    "Slide 6 ka example (1 Dec se 15 Jan) date ke saath badhiya hai; isi ko reel mein bhi use karo."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }

@@ -63,6 +63,7 @@ def main():
     a.add_argument("--task", default="manual", help="which scheduled task made it")
     a.add_argument("--hook-type", dest="hook_type", choices=["contradiction","loss","owed","deadline","myth","challenge"],
                    help="kis trigger wala hook hai (panel ka hook leaderboard)")
+    a.add_argument("--review", help="JSON file: Claude ki rating {score, scores{hook,clarity,accuracy,useful,share,design}, better_hook, better[]}")
     a.add_argument("--category", required=True, choices=["CIBIL", "CARD", "LOAN", "BUDGET"],
                    help="panel tag + stats grouping")
     a.add_argument("--tags", default="", help="comma list, e.g. News,Quiz,Travel,Myth,Fine Print")
@@ -97,6 +98,10 @@ def main():
             "slides": slides, "status": "draft", "suggested_at": sug, "scheduled_at": None,
             "order": 0, "ig_media_id": None, "permalink": None, "error": None,
             "history": [{"at": datetime.now(IST).isoformat(timespec="minutes"), "event": "draft", "by": o.task}]}
+    if o.review:
+        rv = json.load(open(o.review, encoding="utf-8"))
+        rv.setdefault("reviewed_at", datetime.now(IST).isoformat(timespec="minutes"))
+        post["review"] = {"claude": rv}
     json.dump(post, open(os.path.join(folder, "post.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     feed({"at": datetime.now(IST).isoformat(timespec="minutes"), "task": o.task, "kind": "post",
           "title": o.title, "post": o.id, "text": f"{len(slides)} slides draft mein"})

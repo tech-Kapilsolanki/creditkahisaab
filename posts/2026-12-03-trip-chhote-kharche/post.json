@@ -50,5 +50,27 @@
   }
  ],
  "look": "tweetcard",
- "hook_type": "loss"
+ "hook_type": "loss",
+ "review": {
+  "claude": {
+   "score": 6.8,
+   "scores": {
+    "hook": 7.5,
+    "clarity": 8,
+    "accuracy": 6.5,
+    "useful": 6.5,
+    "share": 7.5,
+    "design": 7
+   },
+   "better_hook": "6 din ki trip, ₹5,000 sirf chai-coffee-juice mein",
+   "better": [
+    "Slide 2 ki photo mein 7-Eleven ka logo dikh raha hai: crop ya blur karo (brand image rule).",
+    "Saare rate 'Example' hain; asli trip ke bill/receipt ho to wahi use karo, bharosa badhega.",
+    "Aakhri slide pe ek practical tareeka do: 'roz ₹800 ka chhota-kharcha limit, ek alag forex card mein'.",
+    "Paise wali seekh (forex markup) sirf slide 6 pe hai; ise cover ke sub-line mein bhi ishara do."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  }
+ }
 }
