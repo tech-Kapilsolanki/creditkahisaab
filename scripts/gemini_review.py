@@ -5,7 +5,7 @@ Runs in GitHub Actions on every push to posts/** (and by hand). Needs repo secre
 Model: repo variable GEMINI_MODEL (default below). Only drafts are reviewed; a draft is reviewed again
 only if its slides or caption changed (hash). Gemini only rates and suggests: it never changes a post.
 """
-import base64, glob, hashlib, json, os, re, sys
+import base64, glob, hashlib, json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
 import requests
 
@@ -56,8 +56,15 @@ def ask(key, d, p):
                                       "data": base64.b64encode(open(os.path.join(d, s), "rb").read()).decode()}})
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}
-    r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                      json=body, timeout=180)
+    for attempt in range(5):  # free tier: few requests/minute -> wait and retry on 429/5xx
+        r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                          json=body, timeout=180)
+        if r.status_code in (429, 500, 503) and attempt < 4:
+            wait = int(r.headers.get("Retry-After") or 0) or 20 * (attempt + 1)
+            print(f"  {r.status_code}, {wait}s ruk ke dobara")
+            time.sleep(wait)
+            continue
+        break
     if r.status_code >= 400:
         raise RuntimeError(f"{r.status_code}: {r.text[:300]}")
     txt = "".join(pt.get("text", "") for pt in r.json()["candidates"][0]["content"]["parts"])
@@ -99,6 +106,7 @@ def main():
         json.dump(p, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         done += 1
         print(f"{p['id']}: Gemini {rv['score']}/10")
+        time.sleep(8)  # stay under per-minute limits
     print(f"{done} draft(s) reviewed")
 
 
