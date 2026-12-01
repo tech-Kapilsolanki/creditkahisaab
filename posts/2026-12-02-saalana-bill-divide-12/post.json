@@ -27,6 +27,11 @@
    "at": "2026-11-26T21:17+05:30",
    "event": "draft",
    "by": "Daily carousel"
+  },
+  {
+   "at": "2026-12-01T18:36:21.922Z",
+   "event": "change_request",
+   "by": "panel"
   }
  ],
  "category": "BUDGET",
@@ -68,5 +73,33 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
+ },
+ "change_request": {
+  "status": "pending",
+  "requested_at": "2026-12-01T18:36:21.920Z",
+  "items": [
+   {
+    "from": "Claude",
+    "text": "Cover hook badlo: ₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega"
+   },
+   {
+    "from": "Claude",
+    "text": "'Salah galat hai' thoda zyada bolna lagta hai; asli baat 'late shuru kiya to ÷12 nahi chalega' hai, wahi cover pe likho."
+   },
+   {
+    "from": "Claude",
+    "text": "Slide 2 ki list (₹8,000/mahina) cover ke baad turant hai, achha hai; isme apna khud ka saalana bill likhne ki khaali line do (save badhega)."
+   },
+   {
+    "from": "Claude",
+    "text": "Slide 5 ka ~₹2,600 GST ke saath hai, ye pro tip mein saaf likho."
+   },
+   {
+    "from": "Claude",
+    "text": "Pastel look achha alag dikhta hai; isse Monday ya salary ke aas-paas post karo."
+   }
+  ],
+  "skipped": [],
+  "note": ""
  }
 }
