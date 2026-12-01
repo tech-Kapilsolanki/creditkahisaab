@@ -92,6 +92,8 @@ def main():
             continue
         if p.get("status") != "draft":
             continue
+        if (p.get("change_request") or {}).get("status") == "pending":
+            continue  # auto-apply job will change the slides first, then re-rate
         fp = fingerprint(d, p)
         g = (p.get("review") or {}).get("gemini") or {}
         if g.get("fp") == fp:

@@ -1,0 +1,162 @@
+{
+ "tag": "FINE PRINT KA HISAAB • NEWS",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "ICICI card hai? 15 Dec se ye 2 cheezein band",
+   "big": "15 DEC",
+   "sub": "INOX offer aur free air accident cover. BookMyShow bacha, par shart ke saath. Swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Kya badla, kab se (ICICI notice)",
+   "rows": [
+    [
+     "25 Nov: Business DCC fee",
+     "1% se 3.5%"
+    ],
+    [
+     "11 Dec: Card replacement",
+     "₹236 se ₹354"
+    ],
+    [
+     "11 Dec: Priority Pass replace",
+     "₹0 se ₹354"
+    ],
+    [
+     "15 Dec: Air accident cover*",
+     "Band"
+    ],
+    [
+     "15 Dec: INOX 25% off (9 cards)",
+     "Band"
+    ]
+   ],
+   "note": "₹ mein 18% GST joda hai (₹200/₹300 + GST). DCC aur business/corporate card replacement 25 Nov se. Retail replacement: Emeralde Pvt Metal, 1838 Reserve, Times Black chhod ke sab. *Sirf 7 premium cards (slide 5)."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "INOX offer kin cards pe band?",
+   "body": "15 Dec se in 9 cards pe INOX ka 25% off band ho raha hai:",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Coral, Rubyx, Expressions",
+      false
+     ],
+     [
+      "CSK, HPCL Super Saver",
+      false
+     ],
+     [
+      "MMT (3 cards), Emirates Rubyx",
+      false
+     ]
+    ]
+   },
+   "pro": "Sirf notice mein naam wale cards. MMT = MakeMyTrip ICICI Platinum, Signature aur MakeMyTrip ICICI Bank Credit Card. Secured/NRI variant? Bank se confirm karo."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "BookMyShow offer bacha, par shart hai",
+   "body": "INOX pe shart nahi thi. BMS: 26 Sep–25 Dec mein ₹25,000 = Jan–Mar offer.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "INOX 25% off, bina shart",
+      false
+     ],
+     [
+      "BookMyShow 25% off: live",
+      true
+     ],
+     [
+      "Shart: spends quarter ₹25,000",
+      true
+     ]
+    ]
+   },
+   "pro": "Spends quarter = 26 se 25 tareekh. Add-on card ko bhi alag se ₹25,000. Offer ke liye extra kharch mat karo."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Free air accident cover khatam",
+   "body": "Rubyx, Sapphiro, Diamant, Emeralde (3 cards), Times Black: 15 Dec se cover band.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Rubyx: abhi",
+      "₹1 Cr tak",
+      true
+     ],
+     [
+      "15 Dec se",
+      "₹0",
+      false
+     ]
+    ]
+   },
+   "pro": "Emeralde/Times Black ka trip-cancellation (CFAR) cover aur Parakram ke accident cover bhi band. Trip 15 Dec ke baad? Insurance alag se socho."
+  },
+  {
+   "type": "stat",
+   "title": "Hisaab: Coral, INOX 2 baar/mahina (Example)",
+   "rows": [
+    [
+     "Max discount / baar",
+     "₹100"
+    ],
+    [
+     "Mahine ki bachat (2 baar)",
+     "₹200"
+    ],
+    [
+     "Saal ka max nuksaan",
+     "₹2,400"
+    ],
+    [
+     "Card kho gaya? Extra fee",
+     "+₹118"
+    ]
+   ],
+   "note": "Example. ₹100 max discount tab milta hai jab bill ₹400 ya zyada ho (25%). Rubyx pe max ₹150/baar = ₹3,600/saal. Replacement ₹354 − ₹236 = ₹118."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Ab kya karein (15 Dec se pehle)",
+   "body": "Card ka naam check karo, phir yeh 3 kaam:",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Movie plan hai? 14 Dec tak book karo",
+      true
+     ],
+     [
+      "BookMyShow: quarter spend dekho",
+      true
+     ],
+     [
+      "15 Dec ke baad trip? Cover alag lo",
+      true
+     ]
+    ]
+   },
+   "pro": "Card sambhal ke rakho: 11 Dec se naya card ₹354 ka. Official notice: ICICI site pe 'credit card charges updated notice'."
+  },
+  {
+   "type": "cta",
+   "title": "Aapke paas kaunsa ICICI card hai?",
+   "body": "Comment karo: A) Coral/Rubyx  B) Sapphiro/Emeralde  C) MMT/HPCL/CSK  D) ICICI nahi",
+   "hisaab": "15 Dec se 9 cards pe INOX 25% off, 7 premium cards pe air accident cover band. Coral: ₹2,400/saal tak (Example). BookMyShow live, ₹25,000/quarter shart."
+  }
+ ]
+}

@@ -4,6 +4,7 @@
   python3 scripts/changes.py            -> list pending requests (what Claude must apply)
   python3 scripts/changes.py learn      -> what Kapil usually accepts / skips (Claude + Gemini)
   python3 scripts/changes.py done <post-id> "<one line: kya badla>"   -> mark a request done
+  python3 scripts/changes.py verify <post-id> "<source + what was checked>" -> clear "Fact check baaki"
 
 Flow: Kapil ticks suggestions in the panel -> post.json change_request {status: pending, items, skipped, note}.
 Claude re-renders the slides/caption with ONLY those changes (facts re-checked), commits them,
@@ -69,9 +70,23 @@ def done(pid, note):
     sys.exit(f"post not found: {pid}")
 
 
+def verify(pid, note):
+    for pj, p in posts():
+        if p["id"] != pid:
+            continue
+        rc = p.setdefault("review", {}).setdefault("claude", {})
+        rc.update({"fact_check_pending": False, "fact_checked_at": datetime.now(IST).isoformat(timespec="minutes"),
+                   "fact_check_note": note})
+        p.setdefault("history", []).append({"at": rc["fact_checked_at"], "event": "fact_checked", "by": "claude"})
+        json.dump(p, open(pj, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        print("fact check cleared:", pid); return
+    sys.exit(f"post not found: {pid}")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if not a: pending()
     elif a[0] == "learn": learn()
     elif a[0] == "done" and len(a) >= 3: done(a[1], " ".join(a[2:]))
+    elif a[0] == "verify" and len(a) >= 3: verify(a[1], " ".join(a[2:]))
     else: sys.exit(__doc__)

@@ -1,0 +1,139 @@
+{
+ "tag": "MYTH KA HISAAB • BUDGETING",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega",
+   "big": "÷12 nahi",
+   "sub": "Late shuru kiya toh har mahine zyada side rakhna padega. 3 catch + 1 jugaad. Swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Yeh 'achanak' nahi, saalana bill hain (Example)",
+   "rows": [
+    [
+     "Health insurance",
+     "₹30,000"
+    ],
+    [
+     "Car insurance",
+     "₹12,000"
+    ],
+    [
+     "School fees (saal ki)",
+     "₹36,000"
+    ],
+    [
+     "Diwali + shaadi gifts",
+     "₹18,000"
+    ],
+    [
+     "Total ÷ 12",
+     "₹8,000/mahina"
+    ],
+    [
+     "Aapka bill: __________",
+     "₹ ______"
+    ]
+   ],
+   "note": "Example. Screenshot lo, aakhri line mein apna bill likho. Date pehle se pata hai, toh emergency nahi: har mahine alag rakho (sinking fund)."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Late shuru kiya? ÷12 nahi chalega",
+   "body": "Renewal 4 mahine baad hai? ₹30,000 ÷ 4 = ₹7,500 har mahine.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "÷12 socha",
+      "₹2,500",
+      false
+     ],
+     [
+      "÷4 chahiye",
+      "₹7,500",
+      true
+     ]
+    ]
+   },
+   "pro": "Formula: bill ÷ due date tak bachi salaries. Har bill ki due date ek list mein likho."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Monthly premium option: extra lag sakta hai",
+   "body": "Ek health policy prospectus: monthly 4%, quarterly 3%, half-yearly 2% loading.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Annual (Example)",
+      "₹30,000",
+      true
+     ],
+     [
+      "Monthly (4%)",
+      "₹31,200",
+      false
+     ]
+    ]
+   },
+   "pro": "Usi prospectus mein: claim hua toh baaki saari instalments turant due. Har policy alag, apna prospectus padho."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Card pe daala, 3 mahine mein chukaya?",
+   "body": "Poora bill nahi bhara toh interest transaction date se, upar se 18% GST.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Poora bill bhara",
+      "₹0",
+      true
+     ],
+     [
+      "3 mahine mein",
+      "~₹2,650",
+      false
+     ]
+    ]
+   },
+   "pro": "Example: ₹30,000, har mahine ₹10,000 chukaya, 3.75%/mahina (ek bade card ki MITC). Byaaj ~₹2,250 + 18% GST ~₹405 = ~₹2,650."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Bill fund ko alag khaate mein rakho",
+   "body": "Salary wale din auto-transfer. Emergency fund aur kharche wale account se alag.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Salary day pe auto-transfer",
+      true
+     ],
+     [
+      "Emergency fund se renewal",
+      false
+     ],
+     [
+      "Spending account mein hi chhoda",
+      false
+     ]
+    ]
+   },
+   "pro": "Emergency fund job loss ya hospital ke liye hai. Renewal ki date pata hai, uska fund alag."
+  },
+  {
+   "type": "cta",
+   "title": "Aapka sabse bada saalana bill kaunsa hai?",
+   "body": "Comment karo: A) Insurance  B) School fees  C) Diwali-shaadi  D) Kuch aur",
+   "hisaab": "Saalana bill ÷ due date tak bachi salaries = har mahine side mein. Example: ₹30,000, 4 mahine baaki = ₹7,500/mahina. Ek baar mein bharo, loading (agar hai) bachao."
+  }
+ ]
+}

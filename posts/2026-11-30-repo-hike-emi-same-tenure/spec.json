@@ -1,0 +1,122 @@
+{
+ "tag": "FINE PRINT KA HISAAB • LOANS",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "EMI nahi badhi? Asli jhatka ₹3.97 lakh ka",
+   "big": "+12 EMI",
+   "sub": "Example: ₹40 lakh home loan. Kai banks EMI nahi, tenure badhate hain. Swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Rate 0.25% badha. Aapke 2 raaste. Mehenga kaun?",
+   "rows": [
+    [
+     "A)  EMI badhao",
+     "+₹625/mahina"
+    ],
+    [
+     "B)  EMI same, tenure badhao",
+     "+12 EMI"
+    ]
+   ],
+   "note": "Example: ₹40 lakh baaki, 20 saal (240 EMI), repo-linked loan 8% se 8.25%. 7 Oct 2026 ko RBI ne repo 5.25% se 5.50% kiya. Comment mein A ya B likho, phir swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Answer: B. ₹2.47 lakh zyada interest",
+   "rows": [
+    [
+     "A)  Extra interest",
+     "₹1.50 lakh"
+    ],
+    [
+     "B)  Extra interest",
+     "₹3.97 lakh"
+    ],
+    [
+     "B mein zyada",
+     "₹2.47 lakh"
+    ]
+   ],
+   "note": "Example: 8.25% poore bache loan tak maana. A: EMI ₹33,458 se ₹34,083. B: EMI ₹33,458 hi, par 240 ki jagah ~252 EMI."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "EMI same dikhi? Bache EMI check karo",
+   "body": "Loan statement ya bank app mein 'EMIs left / balance tenure' dekho.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Bache EMI ginna",
+      true
+     ],
+     [
+      "Sirf EMI amount dekhna",
+      false
+     ]
+    ]
+   },
+   "pro": "RBI rule: har quarter ke statement mein bache EMI aur APR (saal ka asli rate) likhe hone chahiye."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Choice aapki hai, bank ki nahi",
+   "body": "RBI rule: rate reset pe EMI, tenure ya dono badhwa sakte ho, ya prepay.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "EMI badhwao",
+      true
+     ],
+     [
+      "Tenure badhwao",
+      true
+     ],
+     [
+      "Dono ka mix",
+      true
+     ],
+     [
+      "Part-prepay karo",
+      true
+     ]
+    ]
+   },
+   "pro": "Kuch nahi chuna toh bank ka default lagta hai (aksar tenure). Apni choice likhit mein do."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Ulta hisaab: EMI badhana sabke liye nahi",
+   "body": "Pehle emergency fund aur budget dekho. EMI bhaari pade toh tenure theek hai.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Budget mein jagah",
+      "EMI",
+      true
+     ],
+     [
+      "Budget tight",
+      "Tenure",
+      true
+     ]
+    ]
+   },
+   "pro": "Tenure liya toh bonus aane pe part-prepay karo. RBI rule: individual ke floating-rate home loan pe prepayment charge nahi."
+  },
+  {
+   "type": "cta",
+   "title": "Rate badhne ke baad aapke loan mein kya hua?",
+   "body": "Comment karo: A) EMI badhi, B) Tenure badha, ya C) Pata nahi",
+   "hisaab": "Rate +0.25%: EMI same rakhi = ~12 EMI extra = ₹3.97 lakh zyada interest (example). Bache EMI check karo."
+  }
+ ]
+}

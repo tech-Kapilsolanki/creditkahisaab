@@ -1,0 +1,127 @@
+{
+ "tag": "FINE PRINT KA HISAAB • CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Bank card band nahi kar raha? Roz ₹500 aapke",
+   "big": "₹500",
+   "sub": "RBI rule. Shart: card pe dues ₹0. 3 aur fine print, swipe karo."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "7 working din ki deadline",
+   "body": "7 working din mein card band. Deri pe ₹500/din, agar dues ₹0.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Deadline (working din)",
+      "7 din",
+      true
+     ],
+     [
+      "10 din deri (Example)",
+      "₹5,000",
+      true
+     ]
+    ]
+   },
+   "pro": "Request ka email, ticket number ya app screenshot save karo. Wahi aapka proof hai."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Shart: ek rupaya bhi baaki nahi",
+   "body": "₹500 tabhi, jab card pe koi outstanding na ho. Dues bharne tak 7 din ginti nahi.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Pehle dues ₹0, phir request",
+      true
+     ],
+     [
+      "₹200 baaki: clock ruka, ₹500 nahi",
+      false
+     ]
+    ]
+   },
+   "pro": "Unbilled EMI/fee bhi dues hai. Zyada bhar diya? Credit balance aapke bank account mein wapas aayega."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "\"Letter bhejo\" ki zid nahi chalegi",
+   "body": "Helpline, email, IVR, website link, net banking ya app: kahin se bhi request do.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Email / app / IVR se request",
+      true
+     ],
+     [
+      "Bank bole: post ya letter bhejo",
+      false
+     ]
+    ]
+   },
+   "pro": "Bank complaint reject kare ya 30 din mein jawab na de: RBI Ombudsman, cms.rbi.org.in"
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Card unused pada hai? Bank band kar dega",
+   "body": "1 saal+ unused: bank batayega, 30 din jawab nahi toh band (dues ke baad).",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Rakhna hai: 30 din mein jawab do",
+      true
+     ],
+     [
+      "Jawab nahi diya: card band",
+      false
+     ]
+    ]
+   },
+   "pro": "Band hone ke 30 din mein bureau update zaroori. Credit report mein 'Closed' check karo."
+  },
+  {
+   "type": "stat",
+   "title": "Ulta hisaab: card band, utilisation double",
+   "rows": [
+    [
+     "Card A limit",
+     "₹1,00,000"
+    ],
+    [
+     "Card B limit (band kiya)",
+     "₹1,00,000"
+    ],
+    [
+     "Mahine ka kharcha",
+     "₹30,000"
+    ],
+    [
+     "Pehle: 30,000 / 2,00,000",
+     "15%"
+    ],
+    [
+     "Baad mein: 30,000 / 1,00,000",
+     "30%"
+    ]
+   ],
+   "note": "Example. Kharcha same, limit aadhi = utilisation double. Score pe asar pad sakta hai."
+  },
+  {
+   "type": "cta",
+   "title": "Card band karwaya hai kabhi?",
+   "body": "Comment karo: A) Turant ho gaya  B) Bank ne ghumaya  C) Kabhi nahi",
+   "hisaab": "Dues ₹0, phir app/email se request, proof save. 7 working din ke baad ₹500 har din aapka. Ulta hisaab: 2 mein se 1 card band = utilisation 15% se 30% (Example)."
+  }
+ ]
+}

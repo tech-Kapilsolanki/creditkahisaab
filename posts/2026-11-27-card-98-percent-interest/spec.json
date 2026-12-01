@@ -1,0 +1,128 @@
+{
+ "tag": "FINE PRINT KA HISAAB • CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "98% bill bhara. Phir bhi ₹2,325 interest?",
+   "big": "₹2,325",
+   "sub": "Example: ₹50,000 ka card bill. Ye fine print zyadatar log nahi padhte. Swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Guess karo: agle bill mein interest kitna aayega?",
+   "rows": [
+    [
+     "A)  Sirf ₹1,000 pe",
+     "~₹35"
+    ],
+    [
+     "B)  Kuch nahi",
+     "₹0"
+    ],
+    [
+     "C)  Thoda sa",
+     "~₹500"
+    ],
+    [
+     "D)  Bahut zyada",
+     "₹2,000+"
+    ]
+   ],
+   "note": "Example: rate 3.5% mahina (42% saal). Pehle comment mein A, B, C ya D likho, phir swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "Answer: D. Lagbhag ₹2,325",
+   "rows": [
+    [
+     "₹50,000 pe 34 din (1 Oct-3 Nov)",
+     "₹1,956"
+    ],
+    [
+     "₹1,000 pe 12 din (4-15 Nov)",
+     "₹14"
+    ],
+    [
+     "Interest pe GST 18%",
+     "₹355"
+    ],
+    [
+     "Kul (example)",
+     "₹2,325"
+    ]
+   ],
+   "note": "Example: kharcha 1 Oct, statement 15 Oct, ₹49,000 bhara 4 Nov (due date), agla statement 15 Nov. Rate 3.5% mahina; apna rate MITC mein dekho."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Free period sirf poora bill bharne pe",
+   "body": "Poora nahi bhara toh interest kharche ki date se lagta hai.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Poora bill bhara",
+      "₹0",
+      true
+     ],
+     [
+      "98% bhara (example)",
+      "~₹2,325",
+      false
+     ]
+    ]
+   },
+   "pro": "Card ke MITC mein 'Interest Free Credit Period' wali line padho. Shart wahin likhi hoti hai."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Naye kharche pe bhi free period gaya",
+   "body": "Purana baaki clear hone tak naye swipe pe bhi pehle din se interest.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Poora bill clear, phir swipe",
+      true
+     ],
+     [
+      "Baaki pending, naya swipe",
+      false
+     ]
+    ]
+   },
+   "pro": "Agla bill (baaki + interest + GST) poora bharo. Tabhi free period wapas aata hai."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Late fee nahi lagi, toh sab theek?",
+   "body": "Due date tak Minimum Due bharo toh late fee nahi, par interest lagta hai.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Late fee (₹49,000 bhara)",
+      "₹0",
+      true
+     ],
+     [
+      "Interest (example)",
+      "~₹2,325",
+      false
+     ]
+    ]
+   },
+   "pro": "Poora na bhar pao toh bhi Minimum Due zaroor bharo, warna late fee bhi."
+  },
+  {
+   "type": "cta",
+   "title": "Aap card bill kaise bharte ho?",
+   "body": "Comment karo: POORA / KABHI-KABHI / MINIMUM DUE",
+   "hisaab": "Bill ka ₹1 bhi baaki = poore kharche pe, kharche ki date se interest."
+  }
+ ]
+}

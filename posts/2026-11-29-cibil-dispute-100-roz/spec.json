@@ -1,0 +1,127 @@
+{
+ "tag": "FINE PRINT KA HISAAB • CIBIL",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "CIBIL galti 30 din mein theek nahi? Roz ₹100 aapke",
+   "big": "₹100",
+   "sub": "Reject hua tab bhi mil sakta hai. Par 4 shartein jo reels nahi batate. Swipe karo."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Ghadi 30 din ki: bank 21, bureau 9",
+   "body": "Ginti dispute file karne ke din se. Bank (lender) 21 din, bureau (CIBIL etc.) 9.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Bank / lender",
+      "21 din",
+      true
+     ],
+     [
+      "Bureau (CIBIL etc.)",
+      "9 din",
+      true
+     ]
+    ]
+   },
+   "pro": "Dispute ID, file karne ki date aur screenshot save karo. Ginti wahin se hogi."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Bank/UPI details nahi di? Paisa kahan aaye?",
+   "body": "₹100 usi account/UPI mein aata hai jo dispute form mein bhara.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Form mein account/UPI bhara",
+      true
+     ],
+     [
+      "Account wala box khaali chhoda",
+      false
+     ]
+    ]
+   },
+   "pro": "Galat account diya toh zimmedari aapki. Letter ya walk-in se dispute kiya? Account details alag se jodo."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Reject hua, par late? Tab bhi ₹100/din",
+   "body": "CIBIL FAQ: 30 din ke baad jawab aaya toh milega, chahe reject ho.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Reject ke saath reason milna",
+      true
+     ],
+     [
+      "Jawab pasand nahi = ₹100/din",
+      false
+     ]
+    ]
+   },
+   "pro": "Bank aur bureau dono ko reject ka reason batana zaroori hai. Reason padho, proof ke saath dobara dispute karo."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Har complaint pe ₹100/din nahi",
+   "body": "Sirf dispute ki deri pe milta hai. Score formula ya court case pe nahi.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Galat loan ya galat late entry",
+      true
+     ],
+     [
+      "Score ka formula galat hai",
+      false
+     ],
+     [
+      "Case consumer court mein",
+      false
+     ]
+    ]
+   },
+   "pro": "Compensation mana kiya? Pehle bank/bureau ko likho, phir RBI Ombudsman: cms.rbi.org.in"
+  },
+  {
+   "type": "stat",
+   "title": "Hisaab: 1 Dec ko dispute kiya (Example)",
+   "rows": [
+    [
+     "30 din ki deadline",
+     "31 Dec"
+    ],
+    [
+     "Sahi report bheji gayi",
+     "15 Jan"
+    ],
+    [
+     "Deri",
+     "15 din"
+    ],
+    [
+     "15 din × ₹100",
+     "₹1,500"
+    ]
+   ],
+   "note": "Example. Resolution = sahi report bhejne ki date. Paisa 5 working din mein. Bank+bureau deri ke hisaab se baant ke dete hain."
+  },
+  {
+   "type": "cta",
+   "title": "Apni CIBIL report mein galti mili kabhi?",
+   "body": "Comment karo: A) Galat loan/card  B) Galat late payment  C) Abhi check nahi kiya",
+   "hisaab": "30 din mein resolve nahi = 31ve din se ₹100/din. Form mein bank/UPI bharo, dispute ID save karo. Example: 15 din deri = ₹1,500."
+  }
+ ]
+}

@@ -335,12 +335,14 @@ function revCol(name,r,pick){
  ${CRIT.map(([k,l])=>r.scores&&r.scores[k]!=null?`<div class="crit"><span>${l}</span><span class="cb"><i style="width:${r.scores[k]*10}%;background:${scoreCol(r.scores[k])}"></i></span><span>${r.scores[k]}</span></div>`:'').join('')}
  ${r.better_hook?(pick?`<label class="sug"><input type="checkbox" data-sug="${esc(name)}" data-txt="${esc('Cover hook badlo: '+r.better_hook)}"><span><b>Behtar hook:</b> ${esc(r.better_hook)}</span></label>`:`<p class="small" style="margin-top:8px"><b>Behtar hook:</b> ${esc(r.better_hook)}</p>`):''}
  ${r.risk?`<p class="small" style="margin-top:8px;color:var(--red)"><b>Risk:</b> ${esc(r.risk)}</p>`:''}
+ ${r.fact_check_pending?`<p class="small" style="margin-top:8px;color:var(--red)"><b>Fact check baaki:</b> naye number/date: ${esc((r.fact_check_numbers||[]).join(', '))}</p>`:''}
  ${(r.better||[]).length?`<p class="small" style="margin:8px 0 2px"><b>Aur behtar kaise:</b></p>${pick?r.better.map(x=>`<label class="sug"><input type="checkbox" data-sug="${esc(name)}" data-txt="${esc(x)}"><span>${esc(x)}</span></label>`).join(''):`<ul class="src">${r.better.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}`:''}</div>`;
 }
 function reviewBox(p){const rv=p.review||{},cr=p.change_request,pick=p.status==='draft'&&!(cr&&cr.status==='pending');
  let foot='';
- if(cr&&cr.status==='pending')foot=`<div class="msg rec" style="margin-top:12px"><b>Badlav pending (${cr.items.length}${cr.note?' + aapka note':''})</b>, ${esc(nice(cr.requested_at))} se. Claude naye slides bana ke draft update karega, phir dono dobara rating denge.<ul class="src">${cr.items.map(i=>`<li>${esc(i.text)} <span class="small">(${esc(i.from)})</span></li>`).join('')}${cr.note?`<li><b>Aapka note:</b> ${esc(cr.note)}</li>`:''}</ul><button id="crCancel">Request wapas lo</button></div>`;
+ if(cr&&cr.status==='pending')foot=`<div class="msg rec" style="margin-top:12px"><b>Badlav pending (${cr.items.length}${cr.note?' + aapka note':''})</b>, ${esc(nice(cr.requested_at))} se. ${cr.auto_note?esc(cr.auto_note):'Claude apne aap naye slides bana raha hai: 3-5 minute baad Refresh karo. Phir Gemini bhi dobara rating dega.'}<ul class="src">${cr.items.map(i=>`<li>${esc(i.text)} <span class="small">(${esc(i.from)})</span></li>`).join('')}${cr.note?`<li><b>Aapka note:</b> ${esc(cr.note)}</li>`:''}</ul><button id="crCancel">Request wapas lo</button></div>`;
  else if(pick)foot=`<div style="margin-top:12px"><label>Apna sujhaav (optional)<textarea id="crNote" rows="2" placeholder="Jaise: slide 3 pe photo badlo, ya cover pe 'RBI rule' likho"></textarea></label><div class="btns" style="margin-top:8px"><button class="pri" id="crSend" disabled>Chune hue badlav karwao (0)</button></div><p class="small">Tick kiye sujhaav + aapka note Claude ke paas jaayenge. Jo nahi chune, wo bhi yaad rakhe jaate hain taaki aage waise sujhaav kam aayein.</p></div>`;
+ if(cr&&cr.status==='failed')foot=`<div class="msg" style="margin-top:12px;border-left-color:var(--red)"><b>Badlav nahi ho paaya.</b> ${esc(cr.error||'')}. Dobara tick karke bhejo, ya Claude ko chat mein bolo.</div>`+foot;
  if(cr&&cr.status==='done')foot=`<p class="small" style="margin-top:10px">Pichhla badlav ho gaya: ${esc(nice(cr.done_at||''))}${cr.done_note?' · '+esc(cr.done_note):''}</p>`+foot;
  return `<div class="box"><h3>Rating</h3><div class="rvg">${revCol('Claude',rv.claude,pick)}${revCol('Gemini',rv.gemini,pick)}</div>${foot}</div>`}
 function wireReview(p,act){
@@ -352,7 +354,11 @@ function wireReview(p,act){
    skipped:boxes.filter(b=>!b.checked).map(b=>({from:b.dataset.sug,text:b.dataset.txt})),note:note.value.trim()}},'change_request'),'Bhej diya. Claude naye slides bana ke draft update karega.');
  if($('#crCancel'))$('#crCancel').onclick=e=>act(e.target,()=>savePost(p,{change_request:{...p.change_request,status:'cancelled'}},'change_cancelled'),'Request wapas le li.');
 }
-function crChip(p){return p.change_request&&p.change_request.status==='pending'?'<span class="chip" style="background:var(--yel);color:#3a2d00">🛠 Badlav pending</span>':''}
+function blockApprove(p){const cr=p.change_request||{},rc=(p.review||{}).claude||{};
+ if(cr.status==='pending')return 'Badlav chal rahe hain. Naye slides aane ke baad approve karo.';
+ if(rc.fact_check_pending)return 'Fact check baaki: badlav mein naye number/date aaye hain ('+(rc.fact_check_numbers||[]).join(', ')+'). Claude ko chat mein bolo "fact check karo", source se check hone ke baad approve hoga.';
+ return ''}
+function crChip(p){const rc=(p.review||{}).claude||{};if(rc.fact_check_pending&&!(p.change_request&&p.change_request.status==='pending'))return '<span class="chip" style="background:var(--red);color:#fff">⚠ Fact check baaki</span>';return p.change_request&&p.change_request.status==='pending'?'<span class="chip" style="background:var(--yel);color:#3a2d00">🛠 Badlav pending</span>':''}
 function scoreChip(p){const rv=p.review||{};const a=rv.claude&&rv.claude.score,b=rv.gemini&&rv.gemini.score;if(a==null&&b==null)return '';return `<span class="chip" style="background:var(--panel);border:1px solid var(--line);color:var(--ink)">⭐ C ${a!=null?Number(a).toFixed(1):'—'} · G ${b!=null?Number(b).toFixed(1):'—'}</span>`}
 function openPost(id){
  const p=posts.find(x=>x.id===id);if(!p)return;
@@ -370,12 +376,12 @@ function openPost(id){
   <div id="warn" class="small"></div>
   <label>Caption <span id="cc" class="small"></span><textarea id="fC">Load ho raha hai…</textarea></label>
   <div class="btns">
-   <button class="pri" id="bApprove">${p.status==='approved'?'Time/caption save karo':'Haan, is time pe post karo'}</button>
-   <button id="bNow">Abhi post karo</button>
+   <button class="pri" id="bApprove" ${blockApprove(p)?'disabled':''}>${p.status==='approved'?'Time/caption save karo':'Haan, is time pe post karo'}</button>
+   <button id="bNow" ${blockApprove(p)?'disabled':''}>Abhi post karo</button>
    ${p.status==='approved'?'<button id="bDraft">Wapas draft</button>':''}
    ${p.status!=='skipped'?'<button class="bad" id="bSkip">Skip (post nahi karna)</button>':''}
   </div>
-  <p class="small">"Haan" dabate hi ye post approved ho jaata hai aur aapka GitHub Action usi time pe Instagram pe daal dega. Uske baad caption ya slides badalni ho toh pehle "Wapas draft" karo.</p>`}
+  ${blockApprove(p)?`<p class="small" style="color:var(--red)">${esc(blockApprove(p))}</p>`:''}<p class="small">"Haan" dabate hi ye post approved ho jaata hai aur aapka GitHub Action usi time pe Instagram pe daal dega. Uske baad caption ya slides badalni ho toh pehle "Wapas draft" karo.</p>`}
   <p class="small">Kit: ${esc(p.source||'—')} · Bana: ${esc(nice(p.created_at))}</p>`;
  $('#sheet').classList.add('open');
  $('#x').onclick=()=>$('#sheet').classList.remove('open');
