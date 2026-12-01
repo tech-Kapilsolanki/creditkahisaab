@@ -42,6 +42,12 @@ Hard rules:
   bar {label,value,max,ok,value_label?}
 - "big" on the cover must be short (<= 10 characters) and use only plain characters (no emoji/arrows).
 - Caption: keep it; update only lines affected by the changes; keep hashtags and the disclaimer line.
+- If two ticked items conflict (e.g. two different cover hooks), follow Kapil's note; otherwise pick the
+  one that fits the rules best and put the other in "skipped" with the reason.
+- Items about fonts, colours, contrast or box sizes are engine/design changes, not spec changes: skip
+  them with reason "design engine change: Claude chat mein karega".
+- Today's date is given below. A date that is in the past is NOT a "future date"; if a ticked item
+  claims otherwise, skip it and say so. Never remove a correct date or source.
 - Also rate the NEW version honestly (0-10, strict, most 6.5-8.5) on hook, clarity, accuracy, useful,
   share, design, plus 2-3 short "better" ideas in Hinglish.
 
