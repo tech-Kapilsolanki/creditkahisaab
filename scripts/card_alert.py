@@ -1,0 +1,122 @@
+#!/usr/bin/env python3
+"""Card-news alarm. Runs every 15 min in GitHub Actions, 24x7.
+
+Reads the feeds in alerts/feeds.json, keeps items that name a bank/card AND a change word
+(devaluation, fee, revised, effective ...), skips ones already seen, then:
+  1. pushes each new item to Kapil's phone via ntfy.sh (secret NTFY_TOPIC; app "ntfy"),
+  2. appends it to alerts/inbox.json, which the Claude radar reads and VALIDATES next run.
+These alerts are leads, not facts: nothing is posted until the radar opens the bank's own notice.
+"""
+import json, os, re, sys, time, hashlib, html
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+import requests
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+A = os.path.join(ROOT, "alerts")
+IST = timezone(timedelta(hours=5, minutes=30))
+UA = {"User-Agent": "Mozilla/5.0 (CreditKaHisaab card-alert; +https://github.com)"}
+BANKS = r"\b(hdfc|axis|icici|sbi ?card|sbi|amex|american express|idfc|au bank|au small|indusind|kotak|hsbc|yes bank|rbl|federal|bob ?card|bank of baroda|standard chartered|onecard|scapia|tata neu|swiggy|flipkart|amazon pay|airtel|atlas|magnus|infinia|regalia|diners|cashback card|millennia|emeralde|sapphiro|rubyx|coral|ace|burgundy|olympus|horizon|reserve|neo|zenith|mrcc|platinum travel|cibil|experian|crif|rbi|npci)\b"
+CHANGE = r"(devalu|revis|revamp|chang|new charge|charges|fee|hike|cut|cap(ped)?\b|discontinu|remov|effective|from \d|w\.?e\.?f|lounge|reward|milestone|transfer ratio|conversion|surcharge|markup|rule|nerf|gutted|ends?\b|band)"
+MAX_AGE_H = 48
+
+
+def text(el, tag):
+    for t in (tag, "{http://www.w3.org/2005/Atom}" + tag):
+        x = el.find(t)
+        if x is not None:
+            return (x.text or x.get("href") or "").strip()
+    return ""
+
+
+def parse(xml):
+    root = ET.fromstring(xml)
+    items = root.findall(".//item") or root.findall(".//{http://www.w3.org/2005/Atom}entry")
+    out = []
+    for it in items:
+        link = text(it, "link")
+        if not link:
+            l = it.find("{http://www.w3.org/2005/Atom}link")
+            link = l.get("href") if l is not None else ""
+        when = text(it, "pubDate") or text(it, "published") or text(it, "updated")
+        try:
+            dt = parsedate_to_datetime(when) if "," in when else datetime.fromisoformat(when.replace("Z", "+00:00"))
+        except Exception:
+            dt = None
+        out.append({"title": html.unescape(text(it, "title")), "link": link, "at": dt})
+    return out
+
+
+def relevant(title):
+    t = title.lower()
+    return bool(re.search(BANKS, t)) and bool(re.search(CHANGE, t))
+
+
+def key(item):
+    norm = re.sub(r"\W+", " ", item["title"].lower()).strip()
+    return hashlib.sha1(norm.encode()).hexdigest()[:16]
+
+
+def push(topic, feed, item):
+    when = item["at"].astimezone(IST).strftime("%d %b %H:%M") if item["at"] else "time?"
+    body = f"{item['title']}\n{feed['name']} · {when} IST\nLead hai, fact nahi: radar bank notice se check karega."
+    r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20,
+                      headers={"Title": "Card alert", "Tags": "rotating_light", "Click": item["link"] or "",
+                               "Priority": "high" if feed["kind"] == "community" else "default"})
+    r.raise_for_status()
+
+
+def main(dry=False):
+    feeds = json.load(open(os.path.join(A, "feeds.json"), encoding="utf-8"))["feeds"]
+    seen_p, inbox_p = os.path.join(A, "seen.json"), os.path.join(A, "inbox.json")
+    seen = json.load(open(seen_p)) if os.path.exists(seen_p) else {}
+    inbox = json.load(open(inbox_p)) if os.path.exists(inbox_p) else []
+    first_run = not seen
+    topic = os.environ.get("NTFY_TOPIC", "")
+    now = datetime.now(timezone.utc)
+    new, errors = [], []
+    for f in feeds:
+        try:
+            r = requests.get(f["url"], headers=UA, timeout=25)
+            r.raise_for_status()
+            items = parse(r.content)
+        except Exception as e:
+            errors.append(f"{f['name']}: {str(e)[:120]}")
+            continue
+        for it in items:
+            if not it["title"] or not relevant(it["title"]):
+                continue
+            if it["at"] and now - it["at"] > timedelta(hours=MAX_AGE_H):
+                continue
+            k = key(it)
+            if k in seen:
+                continue
+            seen[k] = now.isoformat(timespec="minutes")
+            new.append((f, it))
+    for f, it in new:
+        inbox.append({"found_at": now.astimezone(IST).isoformat(timespec="minutes"), "source": f["name"],
+                      "kind": f["kind"], "title": it["title"], "link": it["link"],
+                      "published": it["at"].astimezone(IST).isoformat(timespec="minutes") if it["at"] else None,
+                      "status": "new"})
+        # first run only fills memory (no flood of old items); later runs push
+        if topic and not first_run and not dry:
+            try:
+                push(topic, f, it)
+                time.sleep(1)
+            except Exception as e:
+                errors.append(f"push failed: {str(e)[:120]}")
+    cutoff = (now - timedelta(days=30)).isoformat()
+    seen = {k: v for k, v in seen.items() if v >= cutoff}
+    inbox = inbox[-300:]
+    json.dump(seen, open(seen_p, "w"), indent=0)
+    json.dump(inbox, open(inbox_p, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"{len(new)} new alert(s){' (first run: saved, not pushed)' if first_run else ''}")
+    for f, it in new:
+        print(" -", f["name"], "|", it["title"])
+    for e in errors:
+        print(" ! feed error:", e)
+
+
+if __name__ == "__main__":
+    main(dry="--dry" in sys.argv)
