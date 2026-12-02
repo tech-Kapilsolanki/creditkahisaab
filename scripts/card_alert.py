@@ -19,7 +19,11 @@ IST = timezone(timedelta(hours=5, minutes=30))
 UA = {"User-Agent": "Mozilla/5.0 (CreditKaHisaab card-alert; +https://github.com)"}
 BANKS = r"\b(hdfc|axis|icici|sbi ?card|sbi|amex|american express|idfc|au bank|au small|indusind|kotak|hsbc|yes bank|rbl|federal|bob ?card|bank of baroda|standard chartered|onecard|scapia|tata neu|swiggy|flipkart|amazon pay|airtel|atlas|magnus|infinia|regalia|diners|cashback card|millennia|emeralde|sapphiro|rubyx|coral|ace|burgundy|olympus|horizon|reserve|neo|zenith|mrcc|platinum travel|cibil|experian|crif|rbi|npci)\b"
 CHANGE = r"(devalu|revis|revamp|chang|new charge|charges|fee|hike|cut|cap(ped)?\b|discontinu|remov|effective|from \d|w\.?e\.?f|lounge|reward|milestone|transfer ratio|conversion|surcharge|markup|rule|nerf|gutted|ends?\b|band)"
+# Offers/upgrades too (B1G1, doubled caps, new benefits): Kapil wants these as fast as deal channels.
+OFFER = r"(offer|b1g1|bogo|buy ?(1|one) ?get ?(1|one)|free ticket|cashback|discount|doubl|increas|enhanc|upgrad|launch|introduc|new card|benefit|voucher|bonus|waiver|lifetime free|ltf)"
+CARD = r"(card|cibil|loan|emi|upi|rbi)"
 MAX_AGE_H = 48
+FIRST_RUN_PUSH_H = 6  # first run: push only what is <6h old, save the rest silently
 
 
 def text(el, tag):
@@ -50,7 +54,13 @@ def parse(xml):
 
 def relevant(title):
     t = title.lower()
-    return bool(re.search(BANKS, t)) and bool(re.search(CHANGE, t))
+    if not re.search(BANKS, t):
+        return False
+    return bool(re.search(CHANGE, t)) or (bool(re.search(OFFER, t)) and bool(re.search(CARD, t)))
+
+
+def label(title):
+    return "Offer" if re.search(OFFER, title.lower()) and not re.search(CHANGE, title.lower()) else "Card alert"
 
 
 def key(item):
@@ -62,7 +72,7 @@ def push(topic, feed, item):
     when = item["at"].astimezone(IST).strftime("%d %b %H:%M") if item["at"] else "time?"
     body = f"{item['title']}\n{feed['name']} · {when} IST\nLead hai, fact nahi: radar bank notice se check karega."
     r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20,
-                      headers={"Title": "Card alert", "Tags": "rotating_light", "Click": item["link"] or "",
+                      headers={"Title": label(item["title"]), "Tags": "rotating_light", "Click": item["link"] or "",
                                "Priority": "high" if feed["kind"] == "community" else "default"})
     r.raise_for_status()
 
@@ -100,7 +110,8 @@ def main(dry=False):
                       "published": it["at"].astimezone(IST).isoformat(timespec="minutes") if it["at"] else None,
                       "status": "new"})
         # first run only fills memory (no flood of old items); later runs push
-        if topic and not first_run and not dry:
+        fresh = it["at"] and now - it["at"] < timedelta(hours=FIRST_RUN_PUSH_H)
+        if topic and (not first_run or fresh) and not dry:
             try:
                 push(topic, f, it)
                 time.sleep(1)

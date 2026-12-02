@@ -1,12 +1,50 @@
 {
  "note": "Card-news feeds checked every 15 min by .github/workflows/card-alert.yml. Add/remove freely. kind: community | blog | news",
  "feeds": [
-  {"name": "TapNow community", "kind": "community", "url": "https://community.tapnow.in/latest.rss"},
-  {"name": "Technofino forum", "kind": "community", "url": "https://www.technofino.in/community/forums/-/index.rss"},
-  {"name": "Reddit r/CreditCardsIndia", "kind": "community", "url": "https://www.reddit.com/r/CreditCardsIndia/new/.rss"},
-  {"name": "LiveFromALounge", "kind": "blog", "url": "https://livefromalounge.com/feed/"},
-  {"name": "Google News: card devaluation", "kind": "news", "url": "https://news.google.com/rss/search?q=credit+card+devaluation+when:1d&hl=en-IN&gl=IN&ceid=IN:en"},
-  {"name": "Google News: card charges/changes", "kind": "news", "url": "https://news.google.com/rss/search?q=%22credit+card%22+(changes+OR+charges+OR+revised)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"},
-  {"name": "Google News: RBI card/loan/CIBIL", "kind": "news", "url": "https://news.google.com/rss/search?q=RBI+(credit+card+OR+CIBIL+OR+loan+OR+EMI)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"}
+  {
+   "name": "TapNow community",
+   "kind": "community",
+   "url": "https://community.tapnow.in/latest.rss"
+  },
+  {
+   "name": "Technofino forum",
+   "kind": "community",
+   "url": "https://www.technofino.in/community/forums/-/index.rss"
+  },
+  {
+   "name": "Reddit r/CreditCardsIndia",
+   "kind": "community",
+   "url": "https://www.reddit.com/r/CreditCardsIndia/new/.rss"
+  },
+  {
+   "name": "LiveFromALounge",
+   "kind": "blog",
+   "url": "https://livefromalounge.com/feed/"
+  },
+  {
+   "name": "Google News: card devaluation",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=credit+card+devaluation+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: card charges/changes",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=%22credit+card%22+(changes+OR+charges+OR+revised)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: RBI card/loan/CIBIL",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=RBI+(credit+card+OR+CIBIL+OR+loan+OR+EMI)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: card offers (B1G1, cashback)",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(%22credit+card%22+OR+%22debit+card%22)+(offer+OR+%22buy+1+get+1%22+OR+cashback+OR+doubled)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: big banks card news",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(SBI+OR+HDFC+OR+ICICI+OR+Axis+OR+Kotak+OR+IDFC)+card+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  }
  ]
 }
