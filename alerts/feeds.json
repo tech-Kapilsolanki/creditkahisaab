@@ -1,5 +1,5 @@
 {
- "note": "Card-news feeds checked every 15 min by .github/workflows/card-alert.yml. Add/remove freely. kind: community | blog | news",
+ "note": "Feeds checked every 15 min. Categories live in scripts/card_alert.py (CATS). kind: community | blog | news",
  "feeds": [
   {
    "name": "TapNow community",
@@ -45,6 +45,46 @@
    "name": "Google News: big banks card news",
    "kind": "news",
    "url": "https://news.google.com/rss/search?q=(SBI+OR+HDFC+OR+ICICI+OR+Axis+OR+Kotak+OR+IDFC)+card+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: new card launches",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(%22credit+card%22+OR+%22debit+card%22)+(launch+OR+launches+OR+introduces)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: card rewards/lounge",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=%22credit+card%22+(reward+points+OR+lounge+OR+milestone)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: CIBIL / credit score",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(CIBIL+OR+%22credit+score%22+OR+%22credit+bureau%22)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: loan rates / EMI",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(%22home+loan%22+OR+%22personal+loan%22+OR+MCLR+OR+%22repo+rate%22)+(rate+OR+EMI)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: UPI / NPCI rules",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(UPI+OR+NPCI)+(rule+OR+limit+OR+new+OR+change)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: bank fraud / scam alerts",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(bank+OR+%22credit+card%22+OR+UPI)+(fraud+OR+scam)+warns+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: bank charges",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=(SBI+OR+HDFC+OR+ICICI+OR+Axis+OR+PNB)+(charges+OR+%22minimum+balance%22+OR+ATM)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
+  },
+  {
+   "name": "Google News: RBI actions",
+   "kind": "news",
+   "url": "https://news.google.com/rss/search?q=RBI+(penalty+OR+fine+OR+circular+OR+guidelines+OR+directs)+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
   }
  ]
 }

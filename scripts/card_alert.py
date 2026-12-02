@@ -17,11 +17,26 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 A = os.path.join(ROOT, "alerts")
 IST = timezone(timedelta(hours=5, minutes=30))
 UA = {"User-Agent": "Mozilla/5.0 (CreditKaHisaab card-alert; +https://github.com)"}
-BANKS = r"\b(hdfc|axis|icici|sbi ?card|sbi|amex|american express|idfc|au bank|au small|indusind|kotak|hsbc|yes bank|rbl|federal|bob ?card|bank of baroda|standard chartered|onecard|scapia|tata neu|swiggy|flipkart|amazon pay|airtel|atlas|magnus|infinia|regalia|diners|cashback card|millennia|emeralde|sapphiro|rubyx|coral|ace|burgundy|olympus|horizon|reserve|neo|zenith|mrcc|platinum travel|cibil|experian|crif|rbi|npci)\b"
-CHANGE = r"(devalu|revis|revamp|chang|new charge|charges|fee|hike|cut|cap(ped)?\b|discontinu|remov|effective|from \d|w\.?e\.?f|lounge|reward|milestone|transfer ratio|conversion|surcharge|markup|rule|nerf|gutted|ends?\b|band)"
-# Offers/upgrades too (B1G1, doubled caps, new benefits): Kapil wants these as fast as deal channels.
-OFFER = r"(offer|b1g1|bogo|buy ?(1|one) ?get ?(1|one)|free ticket|cashback|discount|doubl|increas|enhanc|upgrad|launch|introduc|new card|benefit|voucher|bonus|waiver|lifetime free|ltf)"
-CARD = r"(card|cibil|loan|emi|upi|rbi)"
+BANKS = r"\b(hdfc|axis|icici|sbi ?card|sbi|state bank|amex|american express|idfc|au bank|au small|indusind|kotak|hsbc|yes bank|rbl|federal|bob ?card|bank of baroda|pnb|punjab national|canara|union bank|bank of india|idbi|standard chartered|dbs|onecard|scapia|tata neu|swiggy|flipkart|amazon pay|airtel|jupiter|fi money|slice|uni card|kiwi|super\.money|cred|paytm|phonepe|google pay|gpay|bhim|bajaj finserv|bajaj finance|tata capital|muthoot|manappuram|atlas|magnus|infinia|regalia|diners|millennia|emeralde|sapphiro|rubyx|coral|ace|burgundy|olympus|horizon|reserve|zenith|mrcc|platinum travel|rupay|visa|mastercard|cibil|transunion|experian|crif|equifax|rbi|reserve bank|npci|sebi|irdai|finance ministry|nbfc)\b"
+
+# Every category Kapil cares about. Item is kept if it names a bank/card/regulator (BANKS) AND matches any category,
+# or matches a category marked standalone (topic is clear on its own, e.g. "repo rate").
+# (label, regex, priority, standalone)
+CATS = [
+ ("Fraud / scam alert", r"(fraud|scam|phishing|fake|cyber|hacked|data (leak|breach)|unauthori[sz]ed|otp|card skimm|vishing|warns customers)", "high", False),
+ ("Bank outage", r"(outage|down\b|not working|server issue|technical glitch|maintenance|downtime)", "default", False),
+ ("RBI / regulator", r"(repo rate|monetary policy|mpc\b|rbi (bans?|fine|penalt|directs|norms|rules|action|imposes|cancels)|licen[cs]e cancel|digital lending|loan app|recovery agent|ombudsman|sebi|irdai|npci (rule|limit|guideline))", "high", True),
+ ("CIBIL / credit score", r"(cibil|credit score|credit report|credit bureau|credit information|experian|crif|equifax|transunion)", "high", True),
+ ("Devaluation", r"(devalu|nerf|gutted|downgrad|revis|revamp|reduc|discontinu|remov|scrap|withdraw|no more|cap(ped)?\b|capping|lower(ed)?|slash)", "high", False),
+ ("Offer", r"(offer|b1g1|bogo|buy ?(1|one) ?get ?(1|one)|free ticket|cashback|discount|doubl|increas|enhanc|upgrad|voucher|bonus|waiv|lifetime free|\bltf\b|sale|instant discount|no.cost emi)", "default", False),
+ ("Naye charges / fee", r"(new charge|charges|fee|hike|surcharge|markup|penalt|late payment|gst|processing fee|foreclosure|prepayment|bounce|min(imum)? balance|atm|annual fee|joining fee)", "high", False),
+ ("Naya card / launch", r"(launch|introduc|unveil|new (credit |debit )?card|co.?brand|rolls out|unveils|debut)", "default", False),
+ ("Rewards / lounge / milestone", r"(reward|points?\b|milestone|lounge|transfer (ratio|partner)|conversion|redemption|miles|accelerat|cashback rate|airport)", "default", False),
+ ("Loan / EMI / interest", r"(home loan|personal loan|car loan|gold loan|education loan|loan rate|interest rate|emi\b|mclr|ebll?r|floating rate|fixed rate|top.?up loan|balance transfer|loan against)", "default", False),
+ ("UPI / payments", r"(upi|rupay credit|credit line on upi|npci|imps|neft|rtgs|autopay|e.?mandate|wallet|tokeni[sz])", "default", False),
+ ("Rule change / effective date", r"(effective|w\.?e\.?f|from \d|from (jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)|new rule|rules?\b|guideline|circular|mandate|deadline|last date|kyc|chang)", "high", False),
+]
+NOISE = r"(share price|stock|shares? (rise|fall|jump|slip|surge)|q[1-4] results?|net profit|nifty|sensex|target price|dividend|ipo|market cap|brokerage)"
 MAX_AGE_H = 48
 FIRST_RUN_PUSH_H = 6  # first run: push only what is <6h old, save the rest silently
 
@@ -52,15 +67,25 @@ def parse(xml):
     return out
 
 
-def relevant(title):
+def classify(title):
+    """Return (label, priority) or None."""
     t = title.lower()
-    if not re.search(BANKS, t):
-        return False
-    return bool(re.search(CHANGE, t)) or (bool(re.search(OFFER, t)) and bool(re.search(CARD, t)))
+    if re.search(NOISE, t):
+        return None
+    has_bank = bool(re.search(BANKS, t))
+    for name, rx, prio, standalone in CATS:
+        if re.search(rx, t) and (standalone or has_bank):
+            return name, prio
+    return None
+
+
+def relevant(title):
+    return classify(title) is not None
 
 
 def label(title):
-    return "Offer" if re.search(OFFER, title.lower()) and not re.search(CHANGE, title.lower()) else "Card alert"
+    c = classify(title)
+    return c[0] if c else "Card alert"
 
 
 def key(item):
@@ -73,7 +98,7 @@ def push(topic, feed, item):
     body = f"{item['title']}\n{feed['name']} · {when} IST\nLead hai, fact nahi: radar bank notice se check karega."
     r = requests.post(f"https://ntfy.sh/{topic}", data=body.encode("utf-8"), timeout=20,
                       headers={"Title": label(item["title"]), "Tags": "rotating_light", "Click": item["link"] or "",
-                               "Priority": "high" if feed["kind"] == "community" else "default"})
+                               "Priority": "high" if (feed["kind"] == "community" or (classify(item["title"]) or ("", ""))[1] == "high") else "default"})
     r.raise_for_status()
 
 
@@ -106,7 +131,7 @@ def main(dry=False):
             new.append((f, it))
     for f, it in new:
         inbox.append({"found_at": now.astimezone(IST).isoformat(timespec="minutes"), "source": f["name"],
-                      "kind": f["kind"], "title": it["title"], "link": it["link"],
+                      "kind": f["kind"], "title": it["title"], "link": it["link"], "category": label(it["title"]),
                       "published": it["at"].astimezone(IST).isoformat(timespec="minutes") if it["at"] else None,
                       "status": "new"})
         # first run only fills memory (no flood of old items); later runs push
