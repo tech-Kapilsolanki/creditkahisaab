@@ -1,165 +1,5 @@
 [
  {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: loan rates / EMI",
-  "kind": "news",
-  "title": "RBI hikes repo rate by 50 bps: Who gains and who loses? - Upstox",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQUlZzQTJMNERuaDlJRWxzQ3A5cUplUEVEb3I0Rk82VXpRR1dSMlBWMjlyZVZMTkhVX2V5SktqZGZfY2dFOWhBZ3NZOGh2MVdCWGF1RzlaWXdkY085aFcwUzdZaXFQTXA5V1B2X2Y5ckFUSkpHa0duenU4QUlZZDJWYmRZOF8xTEktVGtNOFlzWUZzTXhxNkJrLVB3YVp2UFN1alBPNUVQa1Jlb2ZsNFBOV1NTNUltUURtYXF6LQ?oc=5",
-  "category": "RBI / regulator",
-  "published": "2026-12-04T10:22+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: bank fraud / scam alerts",
-  "kind": "news",
-  "title": "Federal agencies warn Virginians about holiday shopping scams - WAVY.com",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVnVSbS01THFQdVJHT2FnNThJMl9wbDgwZzhrSzBXemllWkpRb0JvRDBQR3ZFOE9SUDVGWlA5RlN4Y19RRmpDY3Z2eUt6bFo4bmJOMlJZMl91SG5JNUtITnFBazNvbXB3eW91alQ5S2JIMGl1OUVKQnpjNF9XS0JaS0JLNVFFWGx1NC1OZmlpSHN0WGxnUUVQb3YxQWRYSjYxM2hGZXNB0gGmAUFVX3lxTFBWdVJtLTVMcVB1UkdPYWc1OEkyX3BsODBnOGtLMFd6aWVaSlFvQm9EMFBHdkU4T1JQNUZaUDlGU3hjX1FGakNjdnZ5S3psWjhuYk4yUlkyX3VIbkk1S0hOcUFrM29tcHd5b3VqVDlLYkgwaXU5RUpCemM0X1dLQlpLQks1UUVYbHU0LU5maWlIc3RYbGdRRVBvdjFBZFhKNjEzaEZlc0E?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-04T13:21+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: bank charges",
-  "kind": "news",
-  "title": "Beyond deposits: RBI proposes new bond route for banks with 25% issuance cap - Business Upturn",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcW5iVXU2LWxMZ2htZ0dENkhKN1RsR2tFRzA4cWwyZld1TmdKc3NKdVNOeWlRc3BuaktIb1F0VlJBb1JuZE91bEFPa0NDVHFFZXhDaW4yRWVWbjZRbVcyLUsxeF9oaU50NUZWTEVoNEoyTWlsbmxPVEE2WWE2eHRtY0lpU0NCT1dOWFJXREhITDZDVk5sRS1RRnllU1FsNHV5NjV0dmIxMnVROUtxODdmbktqMXc?oc=5",
-  "category": "Devaluation",
-  "published": "2026-12-04T21:06+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI issues final model risk management guidelines, with specific safeguards for agentic AI - MediaNama",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNlZtaEk2aUlQa0dVc2t5Rjh4NkZoa0NoOFp6NTRrM3pteUgzS0UyYV8tYjNBMlJBZUYtMGNmS2N5RVFyTmFvY3E3aGw2OTZCMWtsOXV0emZSYXE5b3Y0d0h1TldvYURDWHFZekdMZ3ZIYkM3MUZVOXBWZVc4OGkwSDJaaWx1aGozalBaTW05OA?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-04T14:58+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI Flags Cybersecurity Risks to Banks, NBFCs; Strengthens AI Guidelines - Rediff MoneyWiz",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMklHM0YzREVVSV9jYVhoVlA2NHJ2a1phLTN4b3lTUER0OUM2YjJoWW5ZTGs5WmcwYjhhRHJCSGlUd3Rpc05KdDJmcU9HSjFRamZCdXFjS1JGMGNsNHpIUDduRWVudjc0U0JSOFlua0lkVXhaWl9sTlpkN0dnLVVIZ29rTG5OWXJHanRJVXpRTEdQMERLdWVWeG1aVTAxNnNPcUx4OUJxakVsU3lRS3Jtc2wxVUZwX3lwcUhQWHdDZ9IBxAFBVV95cUxQWW5mc2QwZHpCOEZSMXFQd2lZZE0tMnh0VHhWcmtHamsxMjVtMER1emVaVDM2Mkk4ejV4RkUtWXpPdkYyRmhaWlhiT0hRSWxtcndLS2dKSndNRVFSSm9ydmZiQlhGeWdBMFZNOEptQWVaMm1mbEU1NUktY2FTc3pGTlE1cHlHdTk5aW5iQ3lwblo3azhvV3NoalZmM2Y4WHlzbWEtdUVVaGN0emYtdVloNVRyU1pmWk1vWlVpX3VpWmUxdF9r?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-04T17:56+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "Year-Ender 2026: 7 key RBI rule changes and how they affect your bank deposits - Upstox",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSFFaZ2szMjdteThFSksyVFBsaXQ5RjFBZ09GRmpOQjVCTjUzYnR4WUNVU2JvS003OEVQYWFZRTIwd3lUdE5IcVl5YWRmVVFHUzgtRjdoMnozcVR4TnBfcVVoVEpiUTJ1MW9UYngySmZqSjUwbG5HbUpsWGtqNFZldjNrNDI0aGp1TjhmUHlpaFAtZVE5WTlNTTV5SFVQWWFNcjk5Q01PRDJvRHh2QTA4UG9JWDBHdnYyY05qT1pkWWt3NW94N2JYSmhGX2E1ektHblFnbmJGRjllNlpOa2JhUUR3U2I0dw?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-04T17:28+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "Misprinted currency notes, different coin designs: What RBI rules say about their validity - CNBC TV18",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUzhzY1Jwbm9yZlpEeUU5V1ROMFNYM21LX3JpLTdMTnQ4bnlRREc0cVB1QmdsY3Q1UERObGVYcFZYZFlucnhqZ0NrODhCT0tkX0U1YmlONjlQT0l5ZHl4eUJaQlFQS0hwcmQyM1pOelJIbGs1Mk5pRDBEWkhhZHJoWktuYU13RFBvQXNCRFVTNGl0RnhKc3l2VXF5SlFCRmdQeXpZU09MWFVGSXZNRDZSN0lOLVpOanFGOHJsQ0pONENVbXNmbTNUSHM3WFRMNkhfamfSAdcBQVVfeXFMT2gwV2YxaTladlhpMnpFLTNFS1hmQTZfTF9rRXlJLVZMdU1pNzE4TWFoMUJoZ2xHQWdSbmtfQXQ2dnBQSDRpUGtDTEpxdjVxLU9fMjBLelVDTHZ4Qm8ya0FQU1l1dVRMNVNSMTNxVDJZcHVDUzA5a2NTUXlGLS1nNTRGWXVFcDRCN2xRWkpRUWI3S193b2xaTEdsQS1KTTQ3LUxjRnQ1aVpUVlZRQkluc0dfUExValljSEFjYUxEckNMc1p3R25lS1luZWMzN0pWZXVYYnRyc0E?oc=5",
-  "category": "RBI / regulator",
-  "published": "2026-12-04T17:34+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI Tightens Small Finance Bank Conversion Norms, Sets Rs 50,000 Crore Asset Threshold - KNN India",
-  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQThRRWlzMmxqSXZXb2JPSWsxcGFoWGo2bWQzM1pkNVB2T1JKZ080UVFfZmo4SmpVYVV5Zk5ER2Y2dDM3dWhwQkdaclVNYi10QXgwRi1TVEtsb0lwaXNqR2VTX1JoN09nQ0ozRHhKc3pRZ1lqVmNvRVhLZHRhSEtfWktfcl8xanVsam84cXdMaE5RTkYxNmVlVmFGekZsLTFxNHFXeHRNQjk1TkplMFpIUDBNSG0zX1J3ZW5YdEpLU0xJSG1MR2d1alJDZ1Q?oc=5",
-  "category": "Rewards / lounge / milestone",
-  "published": "2026-12-04T16:53+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "₹50 lakh penalty on SBI for losing property documents of borrower - Inshorts",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaThic2VJQmswS1dYX0Z0Mi05cUJ0S0ZVWE1rU0M3RnFiUmhkTUFoVlhldDV5d0F5YmNlMEdaczc1TXNoLWpFVGQ0S1BtTEp1aWZ3S0dkZnFwVk9UVW1ZbzU2YUZQaE5WT2Z2dnJfcUdlOUJNLTVNOVRyNnhDcDJnM3JOWUFscHo2SVVNRVp0R29fWVp4RFF5UnZjcm1VWDlONlI5RTJrZ0l1Z2dX?oc=5",
-  "category": "Naye charges / fee",
-  "published": "2026-12-04T13:59+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI sees no system-level stress in gold loans, says auction of pledged jewellery must be last resort - The Times of India",
-  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPNzhtYzV0c0JHUVNPanZoZGxmdmVGWWhDZjgzX3lLb0ZRNXh0SVc4NGREa281UzZvY3hveHVsY19NcVlSNTZHS0x4WGoyaHpwYU5Ud0lIOXhEZm01cDJNOThuOWtUdTM2WXVMMkRfYnZrOEw2dm54T1dEaU11WGFleS1GWGYwcnBzS0JUXzFzcjlWb1hvcGl3d1czYzBRUVp5dDBSVzV6YjVTOFRLRDFic19veHp4REl4NFVxclhGN0RnNFpKR3F2V3NSc1ZRdHZCMU1KaV9iNll1Z216TUQ5bkNLazVGT0xlRk1acC01c1IyVXJrQUhPZDljMHBUQ1NCVXl3c3VwQl9UUjNqWUF5RWFxRdIBmAJBVV95cUxPU0g0NnNqcDFwQy15LTJLLVRyLVF2Y1BGa0t0cEpWV2RQSmEzYUJweTFVVlUyNlBEcDhXQVplLVZrVEVvN2JCNm9zZnN4S1dMS2daZGR6SEpIRjhIWlQzZHg1dzY3NWVUY0UyTnNRbWxuNVl5UUdDRWYyTXhEWGtSaW1vZVd3NlVfbHNMS2hCaGhjRUQ1MTBfbWctUW9qYThzWnk4aXU0Ukxtc3FWSm0wQkpIbmpZdW5EUUJOdkNJcVpNTWJSMEFxMXo3S3lhNnN0YVdvdHZZOGJWZHplOWdZeE1qV0VxcEdmaXI5OW02M2gwcEs3WGo3VFBzcWdWc3NfWWlUaWw5YXZCeGVybUw4aE10b196U05N?oc=5",
-  "category": "Loan / EMI / interest",
-  "published": "2026-12-04T14:33+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI hikes repo rate again - Inshorts",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRNXB0a3QwNEV0eXo0XzFmSDZDOGhmVkRYdnF2Wl9lWk9MYy1qUVo1UEpRbE8wWkpKOXRRa0pMVHpxYV9QMkdVX01HMXdrMGtNUXhfU2NIdXhGVHgtVVFqQ2I1dlhncjVla1lfY2NocTJZNHB5dHZFaWY3elB3Zw?oc=5",
-  "category": "RBI / regulator",
-  "published": "2026-12-04T10:15+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI Removes Corporate Bond Investment Limits for FPIs, NRIs and OCIs - TaxGuru",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWk1hSVp1RHEwbExsSi1hUEljeFNaa0xITnlHMTMxYlRfLTh0blB1OXdJVjFGS0dvTngwVi1CcjYyT1kyeERsWkl6aWM0UGhNQ0E5UVAyT2d3ald4Y3lTWjJEMlFWTWdacmdHU1IyaWRpUjZfNkE2ZWttbFVZQ1IwX1JoQkdjeXBWSE5OY3dwMXU?oc=5",
-  "category": "Devaluation",
-  "published": "2026-12-04T19:46+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI Revises Penal Interest Rates on CRR and SLR Shortfalls Following Bank Rate Hike to 6.25% - TaxGuru",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVzA5b1RCT3hfNzg4UTdEMm41MlFUVTRGY2h2VzdKVmgyMVZ4UWZzbWlwUFNDZEt4a2I5bGtaYnFtcDRGZVdERUlUUjBaMFJ0bUNueXRmaDRuaUZfempldy02eGxmR2hRMTZhd0FaRk5wOTVZTFI4aVVHSGsxbUpxZzFpWW13U25PRHZiVmNNZXBEeHp4eEYzdVdKenFLLXU0SHVKNzF5STV3Uk0?oc=5",
-  "category": "Devaluation",
-  "published": "2026-12-04T19:47+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-04T23:32+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI Governor supports listing guidelines amid Tata Sons conflict, says regulations will be applied - The Tribune",
-  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSFUxOGZwRjhIXy1nMTVNVkZMZFEwSzVzOXdvQ0dOTklRTG9Kd0Utd1ltNWRFR0xEbmR6ZXItWjBQa1ZzWHQ5WU9hc1pNcnJoYUxDVEprbXdnaWhZX2JnVnNGV3l3WUF5eXdrcDE2MDdDQjNqNEo2ZU9sX0NtcnI4enJoMXRJNVh0aG8zUzYtYkMxdHdad1NtVWVVV2Vqc013NnQ5QlZZQTQyU0Ewek9GSHE0ODRual9XY0d4b2dwN0VaeVJtTVBQNS1wbkVBODBQc2lkS0U0cVfSAdwBQVVfeXFMTWo3QzVfZkIyUXNIR2Z2a2dnODNIbkliU0NvQ1VOVklfNnFlQ0RXQWxEZUJvYzgwa0JvQzR6WWxRcU5vdno2MU5yanh0Qkk5Y0dhZ0N0dGpXd3ZnUmZlLTZBTjZvQ3hJc05NSzVocFJ3LWp2dThOVXotVU5tc2d4NTBqWnFiaGN2TUdJamczWEtoNVVQYkh1UUw0a01MeDFEMmxieU8zeG91WkFFSXF6VlRVY0xGdmdaZjRIaXl6d3pzckNLbno3UTdYanE0amhTOG9tTFdhTks1VXFPUg?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-04T21:32+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-05T06:30+05:30",
-  "source": "Google News: card charges/changes",
-  "kind": "news",
-  "title": "Sauce Walka Faces Federal Human Trafficking Charges - NewsBreak: Local News & Alerts",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVUJkV3ROYU9VSUNGRlBwMkxGYWtBajZSaTNyTTFuTFhEU1NXalNtZGthZ19kQ21ZS25uNFJVOTBZZ3JSUlhwM0ppUFlwMExoaTROUGxrUGphV24xLW9DYlV2WmpUMTNWYW5UUVJNTjVMTjlmN2lSLVdSVGRtVW1ERy02X0xZNWNNbFRYbUxyd0NFTmRiVmNPQXYyRFFVZlA2NGFENG1hVFUzV0lmQWJibkFB?oc=5",
-  "category": "Naye charges / fee",
-  "published": "2026-12-04T22:14+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-05T06:30+05:30",
-  "source": "Google News: RBI card/loan/CIBIL",
-  "kind": "news",
-  "title": "UPI continues to dominate India’s digital payment ecosystem: RBI - News On AIR",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONmgteGVqOVZ1Z1hQdFFGc3N5VHRBOTJtdUxiU1d0b0VvWEs5R01SMWNXQUpocml4dDZ1bmJseHRNaE9VWFdFa1gtT2NOYjFIclR2UWxIcURiTVFUQTlpNmlIY3dwdXU4aVIzcGc5RXVLVDZlMTRwOHNJSTEwTU0xOHpxRWM4VXZOZjNzSEh4MEJnZw?oc=5",
-  "category": "UPI / payments",
-  "published": "2026-12-05T01:24+05:30",
-  "status": "new"
- },
- {
   "found_at": "2026-12-05T06:30+05:30",
   "source": "Google News: RBI card/loan/CIBIL",
   "kind": "news",
@@ -2997,6 +2837,166 @@
   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQQkJvRlJXdUwxOTQ1R2g1LWNEZFpMNHBkNTFkdFUzWTFuZjN4angweF9jTWl1cGotR3RRbnRPeFdoY1dOU05iNXdZTDNDQ1RaY2Y5bXJEZmtybDEteHdYODF4RmQwblVwSGxOek5KbTZIeDZGWFo4RXNSb1ozTnNrWFhUSG5pWnVZd3FFM19yaXZPekxOMTFiRTVLQ3J4Wm90bHhBbWhjQUk4bjRPQnhMYjlWZy1STTg2WmRiUmZNQlRQbTFHdFdPeElKelg5RnhVZzgyc2VYd2JUZllHN042MVNaa1NWMjQ?oc=5",
   "category": "Rule change / effective date",
   "published": "2026-12-06T03:04+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: card charges/changes",
+  "kind": "news",
+  "title": "Block Earner wins Visa membership to launch crypto cards - Australia",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzdLUklYZDlTdWRqekhHbTAwMDZMZVBBb2JJT0dhMk9KVVVBQ25sMmI2ZnVpVEFBZXJHQWNpcHBBT0J6T3J5Wmx5ejh0S3Y5Nk5TTXRoVFU5N1RmUmQtcVdsc2pjaGtSQTZqLV9UQU00MF9DVU9xRElwTzMxYTlEXzhBS21lZVM5UmFLLW5VN0x3YTZfNXc?oc=5",
+  "category": "Naya card / launch",
+  "published": "2026-12-07T03:15+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: card charges/changes",
+  "kind": "news",
+  "title": "4 Business Expenses the Amex Business Gold Card Offers Money Back On - Upgraded Points",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeUViYUVLRl9xR3JoVE1WcEhvY0g2amNQb2xDMm5GbVpxS2JfRXVNSXpJdGJVaFZoeTlnSFVmYzJYVVU1bGhFMU1oWW9rSGdvTjl0eFcwYlBKYUg5REhxOWFGd0FqQ3l2OVVlQmNkTE1PZVUtSC1yR0pUaVhoU2trQlRn?oc=5",
+  "category": "Offer",
+  "published": "2026-12-07T03:30+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: RBI card/loan/CIBIL",
+  "kind": "news",
+  "title": "RBI may need further rate hikes as inflation risks remain elevated - Business Standard",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWklMbWxnOTdJRHZ5YmZuaUNvSEJHZzBUQWU5eTNfUUpGZWdGRURNYWNLZ1JFSFNBTE85bXRmZnhhYmdhaUJ3RDNyeXRNYmN6dlFTaVpyYVZGRFVIQ0RxN2Q0ZUxiOTVMVG1lR0ZPLVR6UDVjN09vZ0NfZG53UVJsR3czb0NkSnpfUzl4SFkwdWpqZjZVV05QWFNuTXQydEl4bkRJTTBqRHhDTTNuYk5Va2FKd21KMnpMQkNxamxTX0xtbld1Qi1Mcjh4UVdTYTB6NXVrQtIB2gFBVV95cUxOb1pIaVRGdThIVUVBVEtLU1FZc1lPQlJCUUVNa0N4eUsyaFVqdTlxVFVUX2lnZ1kyR3BzRFF6b2Z4WURJcFNfaUg5T2FhVi1KMzhfQTBkUHJnNHdUNE1fMmxndXUxM0NhLUEyWms0QmZnYVl4Vm81SktybnljY3BXclNkYzVQeVY2TjlkbUxkZHduUkF0d1p3d2llQnRYOHJjUUFya1pBcDJRYi1RQ2FiUWY0MEhQdGtKUWdoODFpU1ZOMmo1OTJTcnVKbUlTSE5DOVYwd1pET2h4dw?oc=5",
+  "category": "Naye charges / fee",
+  "published": "2026-12-06T22:18+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: card offers (B1G1, cashback)",
+  "kind": "news",
+  "title": "How small-business owners are making the most of the Amex Business Platinum - The Points Guy",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNczFIVlhTNEViV0JqOUREWEJzdmZWLTByNmszQ01Sb3hoZVJhaGVkd1M5bkI0SEZsM3hYQlgyWTltYUlSYk1JUHUwODVpUndYMGdSSkVteVhva0pqd2F4bEx4UnZwWU1SNkZZbFNKMFhiWVBuTDFXRng0SUNJQjJINQ?oc=5",
+  "category": "Rewards / lounge / milestone",
+  "published": "2026-12-06T22:04+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: big banks card news",
+  "kind": "news",
+  "title": "Visa Rolls Out VM360 Marketing Platform Across Asia Pacific - Retail News Asia",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRmdJTzF2dkdPcXZFMTFaVVdnWUZQVTVSeGNDRUxWektuM3NlRk5xZmY0VHBCbHJaN2VGSFpSZGxYUzZTRUwwWmpEWmVhZ1cyQmlUa1QxQUZhWnZBM1E4bTJyZFhTYm9UTUJXNmYyMGNjam0zd29IU0IyZVRDSWdSdEhRUUxtUGNuRC1j?oc=5",
+  "category": "Naya card / launch",
+  "published": "2026-12-07T00:04+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax $100M credit score settlement: who qualifies by Dec. 28 - MLQ.ai",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV2NjUDhDUExBNE5EemJHdUpoS2E2TlhtXzJFaFJpRExFM3BqZ3ZQY294X2hZbEEtVDJlYjZuZm9MbWxoYlJaaFcxc2NCV0hrdkZiTDM1RGtjZ192eUNRSElzbkZDT3NOaG43UFFFOW1MVDl6QXkybTFaV3FfcXBYZzY3eVhKQjFX?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-07T00:29+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "A Strong Credit Score Isn't Enough: What Gen Z Needs To Know About Financial Security - AOL.com",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQclBTYmE4YkVhOHFCd01NVzVkR3ExZUl0S21HemtPQnNPOXBQQ3BYalhTSjNZZTlwUGF0aFhoWjF0ZEpfbGRvQ0R5RU42bG5CNkNyeWFIN2hYZjNkYV9jeWM1ak5aUmFvaXU1bmlQRzVzbVZVTXZ5aXBkRDF1b2Yzcg?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-06T22:00+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "ET Analysis: The EMI paradox in RBI’s rate hike - Longer tenure or higher monthly payment? - The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOZWRGTW1RNlFtSmI5NnFGNElXSUN5ME5RZU1tNEdIRkpWRGN4dFBKOFJuSmlKSG5JdnptMDRkRGZNWW9teTVLcm96bmZfMjJSaF8yWGN2VFhOcU5mSkhuNG9acU1LZUpUMnk4NnhiX0VmQUluOTBILTYxb3phTXNQSFJjRjRidGl2T3R5TlhYdFFTZTcybEc0aWU4cDg1YnpMOWpfeFA1VTdEVTExZFh5dUgwYnY3eUdQd0FUQ0dtWkFYTi1aZjB1Qk14Q0l3cFZ2OVo3NmtFMU1qbGRZcnZ3eEZVT0xCT1Z5b3N3cVRDb25xODdpbHozNXVIN2jSAfYBQVVfeXFMTlgybEhEUGd6MmlrV011SWE4TjBKRGtEQTRQcHkteFB2eGotMzlvdUVoUmxybS0yenA4RDFHN3htWmpxZGJreGZpWTR0bWVPWmFJWkw3Qjhob2lIcUNya1hTOWdHYWw0eWk0NnV3T0Q3LURJX3pLQUg3U3BQajdmc3JYMEdNa2ZXU1dZWFZvQWE5a3BsMERrOUhQRVRKWGg4MEEwdFNESFBmeHZLSDM5dzMtOG1wRHE2NU45Q0ZuX2ZNWUdXUFlpVFdUNW5EQmpFZXZuaURsUFVDVVVTZDEzM0NIckRBb0hldnA5T1FzcEozelg3OTBn?oc=5",
+  "category": "Naye charges / fee",
+  "published": "2026-12-07T00:26+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "AEPC seeks policy support as RBI raises repo rate - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNS1d1ZTRFTlZFRDNod1EzbW9iVEl3SHFNdlpKd0FUWDBlLXBDQmdRZnpERkoxOXNHX1M1RkxMeXlkVHdmb2ZOUlFnQ3RIcE1Xc0hzdDhkRVZsdHg4ZzcwLWM0a0Y0QnNSd0lSYmRKUnFtSUZ4U2l6OTdEeEl6QXNsZGVUN1FQX3Vta2t2bVBGUk9ydEtmQ2ZMYlFtLXdPMk1aTHU4bmdWaHgxXzZ1Y2htdUhyNnBvMUdPXzUtcnJsR0U4elJYQXFQSzN4R3lKSFhwcXNaemI3dUJoRFVXVnUweldGa3hvWi0zZmVGWkNRTzk5aWVZZnpSYldEMUNXNGllc29sOHM5LUloWnpqdklHM0pR0gHHAUFVX3lxTE4tQ1NFMkFtSmdzcXZwR09LSXo0d0dJN3dHMUFUdzZkdDcycG5LUG1Cd1U2VXNDLV84RGs5UlJiZE5mczRfRDZnRWx3UzFtR25USjlOLW55RVViTHprdGhDNW1YcksxTmIwZTFyNWd5Umo4cEVmRzR5bnYwSXBtM0x0NmJrOGl1Zm9LTWZPaVM4SHhlSkpfQnIzN2cwTzQ3NExoSzRfNHZmeUtUcGRBS241TlIweUdCNmtOZGJKdVNiS29Ha0w5c1k?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-06T22:30+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "\"In line with BJP-led Centre's directives\": Karnataka Congress’ Ramesh Babu alleges RBI's repo rate hike to 'hinder economic growth' - ANI News",
+  "link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOTWJFSFNrMFNDYm96bTZSVzBlSGV4SHcwOW5VMFRheURZN3oyTHZZV0xZeEdwNTg5a0tUTTNUQ1RyaXM1MF8xZTA0NzNjWS1uQ01jeGh5T3NmU1J3YWJLRWlhZERJbGJMMjVFd2RFakFMeUNyUk1RTTJPaUQyU0hJTlRrWDNlTkZSdDB6WnRNQTdWU05RY3lmSkhRbTdENjdkUTdPMlNUdTZxbnRjd2RrU0tBQUxYVkl1S3ZFa3ZGYUN4XzBYSGNYZXFNTzhQaWd6Q0JwSVRJdHpOODB6ZUlrWmlPbzVBcmRqNVpKQ1phcF9EUnhBRy04U1VoREZDdmRiZVlod0F5endQektVbDVyRm95UHVyRzA5dWxNUg?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-06T13:44+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "Home Loan EMI Calculator: What A 50 Bps Repo Rate Hike Means For Your Monthly Budget - شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBxQ3lSWkZSeXZTanpEaHNvT0ZHNjdfU3E4eFFpdlZkWEhrTWRENG1lQ1VfLTN4R09LTkRrRGhJNGlDc1YyNUN0c2c0ekhxeG1CQ2Rv?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-06T07:33+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "FD Investors May Not Benefit As Quickly As Home Loan Borrowers After RBI Rate Hike: Here's Why - شبكة تواصل الإخبارية",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TYndFTUxrYXY5YXpuNnVMZnRwbkhVM2pBRUVEUExFTUxMd0tHX0dFcEZGUmM2RVEwcTlmcXJ1U2phbG82aVFiTFdpNU9CZHRuR3lz?oc=5",
+  "category": "Naye charges / fee",
+  "published": "2026-12-06T07:31+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "RBI hikes repo rate by 50 bps to 6%: What it means for home loan borrowers | Real Estate News - Hindustan Times",
+  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWGdtSUl4UmtJblJyM2thRjlXbHYteS1hSW5pa0VFNnI5SzZ5b2pDT1l4TWNTbk96S3FEWWpfdDJ4ZG13M3pVMGxpLTh2NG15YUY2TjNjWVJ1TEtlTTdhM2hNV1k1MEZiNEdQdEZFM01iUzFqZnU2U2RnX2VNVDlHcThRc2JVUGQ4dU93WVhLRThQZ1JrT3UyWWhfejNNUFR6cTdtZ2d5SmVwLTJYSlJhMkxsYzBQMzZSbFhjNVVpbGNRTHJZRnZMcFZyX0RPM3JBZVHSAdcBQVVfeXFMT1RTdS1JdmdkS0tqZUdGaXlITkxhS05rc2tJdjIxdC1DMmx5Y3ZVbWZFdE14cTNzWFpXVnZ5VTItcTNBLU1HMWZETmdmUlctRmc5UkpMT3ppYlNqUDhyRF9oNG9KN2V5UnNwallhMlJjSVRYU1BCb3Z2bWdvbGJRbFpHS3BpTGZ0UWZxN1RyUmZ1aEh3UHRRQWdwSkJGZloxOXprLXM1eDdkSy1maFBxZ0dlalRqTnUwX0hSUTNnSjQyXzNVSW43ek1OLTlFX1pDbkxaaHFvdXM?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-06T13:45+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "RBI repo rate hike could be bonanza for savers, depositors - Argus English",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQi1jU0VXTVdJSFNnRGFpQVdsamdqNnVDeDc4czFtRVQ5THZRUnFpSnU4dWNueGNyLWtiSHFlYkdJWHZsZUVtZmNQdEFDbUExc0M0MUt3S2xERFBzZTlkMDlCcGdZYnF1RzdLU1FHUnZIbkxHb0tVVmVORDRYVGFRc2hJVmd5UE5hNmZHNnFGX3VzX0d2T0ZPY3F2cXp6YnZWc0tXTFhfVW1IYkRNam15ci1rRjhKb3c?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-06T21:05+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "RBI's 50 bps hike: Bank of India, IOB push repo-linked lending rates to 8.85% — what it means for borrowers | Details - Livemint",
+  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVktKRmtJaW91S0JIRGtCNTh6RFFwUHc2b2hwZUw3dFFQakJGWWtGdFNkbDZVb2puSDRtSTdpeWlkdUpFZURMVVJmSlRpU24wejNNcnVnZ0laMkRVbFR0UXpaOEtIdF9IcXJYYlRRV0V3VUVyRWtxVXFwVzZvS1NJUDFBdENDenNlaXVfRF9wOUN0eW5xV21BbG95eWJ5QW9aaTdPM3NnNEUyeU84d3d0aUl6WUlreng5REllVENoMWlZYjc5UnhnR2VHM09LVjdteHBKcUpnYUJycFp4eEphSTloWVdPQVE0UVlYM3hSdFNiblVod1ZZNHhCbzVSNzE50gGGAkFVX3lxTE5wcTYwV3g4bzdpeDRYbmVuTkxXdG5oa3AtdEJZUzg5ckl0d29PUXg2MW5LemRNNzBGY3ltZWJEc1lVaVNYcTQ5dmtxS1Q5bUNWR2dyRWNhZ1dCellHT0RFaEhvcnotY2dveV9JNURDUmRBbzcycTlXS0FqVVoxc3VGWXpKdXJEM01VbTBhWVZaZGphRmxXM01BSXRNU3d3aVZHNzFCU3JSc1FKT1NKaEROYWVhN01QQlVxeDFFSWItb0NQS1dsZ0xjMlFKcVRPYlppc2VYa3BQaDNpTmMzVU1wOG9QNUQ1N0pfTlFFdk52S09QaWtlWUhFeE84Y0llZXR5U1ctYmc?oc=5",
+  "category": "Naye charges / fee",
+  "published": "2026-12-06T23:15+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-07T04:27+05:30",
+  "source": "Google News: bank fraud / scam alerts",
+  "kind": "news",
+  "title": "How JP Morgan & Standard Chartered Kenya missed red flags in the FAFSA fraud ring - HapaKenya -",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYnFyNXliN0xfYUgzMFVQV0t2S1k5UmRDUkNkeDRsSC1XWXpHUHZPX3FpUEI2WEJoU1ZXZWhaNFpqWUZMY1VKdF8xZ21VeGN3OHFHQ21zdnNzTXBWQlJ5RVlmVjIxMmxoNk55U3Y0am1PWXVDSlNwcVdnZUllRlgzYUFjcXM5MVlldFRaS29XbG96dUFzTFJfTmhHVV83X3k0S1JacFlFam02S3prdW4tLTMxYw?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-06T13:43+05:30",
   "status": "new"
  }
 ]
