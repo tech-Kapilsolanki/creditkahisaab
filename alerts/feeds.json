@@ -22,6 +22,11 @@
    "url": "https://livefromalounge.com/feed/"
   },
   {
+   "name": "SpendWisely",
+   "kind": "blog",
+   "url": "https://spendwisely.in/feed/"
+  },
+  {
    "name": "Google News: card devaluation",
    "kind": "news",
    "url": "https://news.google.com/rss/search?q=credit+card+devaluation+when:1d&hl=en-IN&gl=IN&ceid=IN:en"
