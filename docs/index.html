@@ -129,6 +129,9 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
  <label>Repo (owner/naam)<input id="cRepo" placeholder="kapil/creditkahisaab-studio"></label>
  <label>Branch<input id="cBranch" value="main"></label>
  <label>GitHub token<input id="cTok" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+ <label>Gemini API key (instant review ke liye, optional)<input id="cGem" type="password" autocomplete="off" placeholder="AIza…"></label>
+ <p class="small">Key aistudio.google.com se. Sirf isi browser mein rehti hai, repo mein kabhi nahi jaati.</p>
+ <label>Gemini model<input id="cGemM" placeholder="gemini-3.8-flash"></label>
  <div class="btns"><button class="pri" id="cSave">Save</button><button id="cClose">Band karo</button></div>
 </div></div>
 <div class="toast" id="toast"></div>
@@ -139,7 +142,7 @@ const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d=''){try{return localStorage.getItem('hs_'+k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem('hs_'+k,v)}catch(e){}}};
 const guessRepo=()=>{const h=location.hostname,p=location.pathname.split('/').filter(Boolean);return h.endsWith('.github.io')&&p[0]?h.split('.')[0]+'/'+p[0]:''};
-let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok')};
+let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok'),gem:store.get('gem'),gemM:store.get('gemM')};
 let posts=[],feed=[],stats=null,account=null,yt=null,reels=[],catFilter='ALL';
 const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.branch='main';cfg.tok='demo'}
 const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
@@ -330,7 +333,7 @@ async function setReel(file,st){
 const CRIT=[['hook','Hook'],['clarity','Samajh'],['accuracy','Sahi-pan'],['useful','Kaam ki'],['share','Share layak'],['design','Design']];
 const scoreCol=v=>v==null?'var(--line)':v>=8?'var(--grn)':v>=6.5?'var(--yel)':'var(--red)';
 function revCol(name,r,pick){
- if(!r)return `<div class="rv"><div class="rvh"><b>${name}</b><span class="big" style="color:var(--mute)">—</span></div><p class="small">${name==='Gemini'?'Gemini review abhi nahi hua (GEMINI_API_KEY secret daalo; draft push hote hi chalega).':'Review baaki hai.'}</p></div>`;
+ if(!r)return `<div class="rv"><div class="rvh"><b>${name}</b><span class="big" style="color:var(--mute)">—</span></div><p class="small">${name==='Gemini'?'Gemini review abhi nahi hua. Neeche ⚡ button dabao (Settings mein Gemini key chahiye), ya GitHub wala auto-review aane do.':'Review baaki hai.'}</p></div>`;
  return `<div class="rv"><div class="rvh"><b>${name}</b><span class="big" style="color:${scoreCol(r.score)}">${Number(r.score).toFixed(1)}<small>/10</small></span></div>
  ${CRIT.map(([k,l])=>r.scores&&r.scores[k]!=null?`<div class="crit"><span>${l}</span><span class="cb"><i style="width:${r.scores[k]*10}%;background:${scoreCol(r.scores[k])}"></i></span><span>${r.scores[k]}</span></div>`:'').join('')}
  ${r.better_hook?(pick?`<label class="sug"><input type="checkbox" data-sug="${esc(name)}" data-txt="${esc('Cover hook badlo: '+r.better_hook)}"><span><b>Behtar hook:</b> ${esc(r.better_hook)}</span></label>`:`<p class="small" style="margin-top:8px"><b>Behtar hook:</b> ${esc(r.better_hook)}</p>`):''}
@@ -345,7 +348,8 @@ function reviewBox(p){const rv=p.review||{},cr=p.change_request,pick=p.status===
  else if(pick)foot=`<div style="margin-top:12px"><label>Apna sujhaav (optional)<textarea id="crNote" rows="2" placeholder="Jaise: slide 3 pe photo badlo, ya cover pe 'RBI rule' likho"></textarea></label><div class="btns" style="margin-top:8px"><button class="pri" id="crSend" disabled>Chune hue badlav karwao (0)</button></div><p class="small">Tick kiye sujhaav + aapka note Claude ke paas jaayenge. Jo nahi chune, wo bhi yaad rakhe jaate hain taaki aage waise sujhaav kam aayein.</p></div>`;
  if(cr&&cr.status==='failed')foot=`<div class="msg" style="margin-top:12px;border-left-color:var(--red)"><b>Badlav nahi ho paaya.</b> ${esc(cr.error||'')}. Dobara tick karke bhejo, ya Claude ko chat mein bolo.</div>`+foot;
  if(cr&&cr.status==='done')foot=`<p class="small" style="margin-top:10px">Pichhla badlav ho gaya: ${esc(nice(cr.done_at||''))}${cr.done_note?' · '+esc(cr.done_note):''}</p>`+foot;
- return `<div class="box"><h3>Rating</h3><div class="rvg">${revCol('Claude',rv.claude,pick)}${revCol('Gemini',rv.gemini,pick)}</div>${foot}</div>`}
+ const gbtn=p.status==='draft'&&!(cr&&cr.status==='pending')?`<div class="btns" style="margin-top:10px"><button id="gNow">⚡ Gemini se abhi review karo${rv.gemini?' (dobara)':''}</button></div><p class="small" id="gMsg">Abhi ke slides + caption box wala text Gemini ko jaata hai, ~20-40 second.</p>`:'';
+ return `<div class="box"><h3>Rating</h3><div class="rvg">${revCol('Claude',rv.claude,pick)}${revCol('Gemini',rv.gemini,pick)}</div>${gbtn}${foot}</div>`}
 function wireReview(p,act){
  const boxes=[...document.querySelectorAll('#sheet [data-sug]')],btn=$('#crSend'),note=$('#crNote');
  const upd=()=>{if(!btn)return;const n=boxes.filter(b=>b.checked).length;btn.textContent=`Chune hue badlav karwao (${n})`;btn.disabled=!(n||note.value.trim())};
@@ -400,11 +404,60 @@ function openPost(id){
  const saveCap=async()=>{const v=$('#fC').value;if(capSha&&v.trim())await gh(`contents/posts/${p.id}/caption.txt`,{method:'PUT',body:JSON.stringify({message:`caption: ${p.id}`,content:b64e(v),sha:capSha,branch:cfg.branch})})};
  const act=async(btn,fn,msg)=>{btn.disabled=true;try{await fn();toast(msg);$('#sheet').classList.remove('open');await load()}catch(e){toast('Save nahi hua: '+e.message+(e.status===409?' (kisi aur ne badla, Refresh karo)':''));btn.disabled=false}};
  wireReview(p,act);
+ if($('#gNow'))$('#gNow').onclick=async e=>{const b=e.target,say=m=>{$('#gMsg').textContent=m};b.disabled=true;
+  try{const rv=await geminiNow(p,$('#fC').value||'',say);say('Save ho raha hai…');
+   const fresh=await gh(`contents/posts/${p.id}/post.json?ref=${cfg.branch}`),cur=JSON.parse(b64d(fresh.content));
+   cur.review=cur.review||{};cur.review.gemini=rv;
+   await gh(`contents/posts/${p.id}/post.json`,{method:'PUT',body:JSON.stringify({message:`panel: gemini instant review ${p.id}`,content:b64e(JSON.stringify(cur,null,1)),sha:fresh.sha,branch:cfg.branch})});
+   p.review=cur.review;const i=posts.findIndex(x=>x.id===p.id);if(i>=0)posts[i].review=cur.review;
+   toast(`Gemini: ${rv.score}/10`);const cap=$('#fC').value;openPost(p.id);setTimeout(()=>{if($('#fC'))$('#fC').value=cap},400)}
+  catch(err){say('Review nahi hua: '+err.message);b.disabled=false}};
  $('#bApprove').onclick=e=>act(e.target,async()=>{await saveCap();await savePost(p,{status:'approved',scheduled_at:toISO($('#fD').value,$('#fT').value),error:null},'approved')},'Approved. Tay time pe post ho jayega.');
  $('#bNow').onclick=e=>act(e.target,async()=>{await saveCap();const n=new Date(Date.now()+60000).toISOString();await savePost(p,{status:'approved',scheduled_at:n,error:null},'approved (now)')},'Approved. Agle 15-20 minute mein live hoga.');
  if($('#bDraft'))$('#bDraft').onclick=e=>act(e.target,()=>savePost(p,{status:'draft',scheduled_at:null},'back to draft'),'Draft mein wapas.');
  if($('#bSkip'))$('#bSkip').onclick=e=>act(e.target,()=>savePost(p,{status:'skipped',scheduled_at:null},'skipped'),'Skip kar diya.');
 }
+
+const GPROMPT=`You review Instagram carousel drafts for "Credit Ka Hisaab" (@creditkahisaab), a Hinglish
+(Hindi in Roman script + English) page on credit cards, CIBIL, loans and budgeting for ordinary Indians.
+Brand rules: every fact from a primary source (bank notice, RBI), illustrative numbers labelled "Example",
+no stock/MF advice, no loan-app promotion, never overclaim.
+
+Rate this draft strictly, like a demanding editor (most drafts should land 5-8; 9+ only if exceptional).
+Score each criterion 0-10 (one decimal allowed):
+- hook: does slide 1 stop the scroll in 2 seconds for an ordinary Indian (salary, EMI, family situations)? money/person first, one trigger, <= 10 words, a complete thought
+- clarity: can a non-finance person follow every slide quickly?
+- accuracy: do claims look correct and properly qualified for the sources listed? flag anything risky
+- useful: would people SAVE it (actionable steps, numbers, checklist)?
+- share: would people SEND it to a friend/family?
+- design: phone readability, text density, contrast, visual hierarchy across slides
+Then an overall "score" (your judgement, not just the average).
+
+Reply ONLY with JSON:
+{"score": n, "scores": {"hook": n, "clarity": n, "accuracy": n, "useful": n, "share": n, "design": n},
+ "better_hook": "one stronger cover line in the same Hinglish style, <= 10 words",
+ "better": ["3 to 5 concrete changes, each one short sentence in simple Hinglish, most important first"],
+ "risk": "any factual/compliance risk in one sentence, or empty string"}`;
+async function geminiNow(p,caption,say){
+ if(!cfg.gem)throw new Error('Settings mein Gemini API key daalo');
+ const model=cfg.gemM||'gemini-3.8-flash';
+ say('Slides la raha hoon…');
+ const imgs=[];for(const s of (p.slides||[]).slice(0,20)){const j=await gh(`contents/posts/${p.id}/${s}?ref=${cfg.branch}`);imgs.push(j.content.replace(/\n/g,''))}
+ const capBytes=new TextEncoder().encode(caption);
+ const all=[...imgs.map(b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0))),capBytes];
+ const buf=new Uint8Array(all.reduce((a,x)=>a+x.length,0));let o=0;for(const x of all){buf.set(x,o);o+=x.length}
+ const fp=[...new Uint8Array(await crypto.subtle.digest('SHA-1',buf))].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,16);
+ const info=`Title: ${p.title}\nCategory: ${p.category}\nWhy we made it: ${p.why||''}\nSources: ${JSON.stringify(p.sources||[])}\n\nCaption:\n${caption}`;
+ const parts=[{text:GPROMPT},{text:info}];imgs.forEach((b,i)=>{parts.push({text:`Slide ${i+1}:`});parts.push({inline_data:{mime_type:'image/jpeg',data:b}})});
+ say('Gemini padh raha hai…');
+ let r;for(let a=0;a<3;a++){r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':cfg.gem},body:JSON.stringify({contents:[{role:'user',parts}],generationConfig:{responseMimeType:'application/json',temperature:0.3}})});
+  if(![429,500,503].includes(r.status))break;say(`Gemini busy (${r.status}), ${15*(a+1)}s ruk ke dobara…`);await new Promise(x=>setTimeout(x,15000*(a+1)))}
+ if(!r.ok)throw new Error(`Gemini ${r.status}: ${(await r.text()).slice(0,160)}`);
+ const j=await r.json();let t=(j.candidates?.[0]?.content?.parts||[]).map(x=>x.text||'').join('').trim().replace(/^```(json)?|```$/g,'').trim();
+ const out=JSON.parse(t),cl=v=>Math.max(0,Math.min(10,Math.round(Number(v)*10)/10));
+ const rv={score:cl(out.score),scores:Object.fromEntries(CRIT.map(([k])=>[k,cl((out.scores||{})[k]||0)])),better_hook:String(out.better_hook||'').slice(0,120),
+  better:(out.better||[]).map(x=>String(x).slice(0,220)).slice(0,5),risk:String(out.risk||'').slice(0,300),model,fp,reviewed_at:new Date().toISOString(),via:'panel'};
+ return rv}
 async function savePost(p,patch,event){
  if(!cfg.tok)throw new Error('Settings mein token daalo');
  const fresh=await gh(`contents/posts/${p.id}/post.json?ref=${cfg.branch}`);
@@ -417,10 +470,10 @@ async function swap(a,b){
  const A=posts.find(x=>x.id===a),B=posts.find(x=>x.id===b);
  try{const ta=A.scheduled_at,tb=B.scheduled_at;await savePost(A,{scheduled_at:tb},'reorder');await savePost(B,{scheduled_at:ta},'reorder');toast('Order badal diya.');await load()}catch(e){toast('Order nahi badla: '+e.message)}
 }
-function openSet(){$('#cRepo').value=cfg.repo;$('#cBranch').value=cfg.branch;$('#cTok').value=cfg.tok;$('#setSheet').classList.add('open')}
+function openSet(){$('#cRepo').value=cfg.repo;$('#cBranch').value=cfg.branch;$('#cTok').value=cfg.tok;$('#cGem').value=cfg.gem||'';$('#cGemM').value=cfg.gemM||'';$('#setSheet').classList.add('open')}
 $('#setBtn').onclick=openSet;$('#cClose').onclick=()=>$('#setSheet').classList.remove('open');
-$('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim()};
- store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);$('#setSheet').classList.remove('open');load()};
+$('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim(),gem:$('#cGem').value.trim(),gemM:$('#cGemM').value.trim()};
+ store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);store.set('gem',cfg.gem);store.set('gemM',cfg.gemM);$('#setSheet').classList.remove('open');load()};
 $('#reload').onclick=load;
 document.addEventListener('click',e=>{const so=e.target.closest('[data-open]');if(so){e.preventDefault();openPost(so.dataset.open);return}const rb=e.target.closest('[data-reel]');if(rb){const[a,b]=rb.dataset.reel.split('|');setReel(a,b);return}const f=e.target.closest('[data-cat]');if(f){catFilter=f.dataset.cat;render();return}const s=e.target.closest('[data-swap]');if(s){e.stopPropagation();const[a,b]=s.dataset.swap.split('|');swap(a,b);return}
  const t=e.target.closest('[data-id]');if(t&&!e.target.closest('#sheet')){e.preventDefault();openPost(t.dataset.id)}});
