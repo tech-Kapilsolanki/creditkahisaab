@@ -82,6 +82,28 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 7.5,
+   "scores": {
+    "hook": 6.2,
+    "clarity": 8.5,
+    "accuracy": 9.0,
+    "useful": 8.3,
+    "share": 8.0,
+    "design": 6.8
+   },
+   "better_hook": "Foreign trip pe card ki 5 galtiyan, ₹4,000 bachega!",
+   "better": [
+    "White text box ki position har slide pe consistent rakho, upar-neeche jump karne se reading flow toot-ta hai.",
+    "Hook ko generic question ki jagah direct loss ya warning trigger se shuru karo.",
+    "Slide 3 mein batao ki DCC chunne par bhi card ka markup/fee lag sakti hai, double loss hota hai.",
+    "Slide 4 mein 0% forex markup credit cards check karne ka tip add karo."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "d39092f258119690",
+   "reviewed_at": "2026-12-11T00:40+05:30"
   }
  },
  "priority": "old",
