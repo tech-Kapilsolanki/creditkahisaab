@@ -89,6 +89,28 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 7.8,
+   "scores": {
+    "hook": 7.4,
+    "clarity": 8.4,
+    "accuracy": 8.8,
+    "useful": 8.0,
+    "share": 7.6,
+    "design": 8.0
+   },
+   "better_hook": "ICICI card walo: 15 Dec se ₹2,400 ka nuksaan pakka!",
+   "better": [
+    "Slide 1 ya 3 pe Amazon Pay ICICI safe hai yeh turant clarify karo, warna log panic karenge.",
+    "Slide 2 ke footer ka chhota text hatao aur sirf key dates par focus rakho.",
+    "Slide 1 ke red badge mein '15 DEC' ke bajaye 'Coral & Rubyx' jaise popular card names dalo.",
+    "Slide 7 checklist mein card cancel ya downgrade karne ki eligibility ka ek point jodo."
+   ],
+   "risk": "Amazon Pay ICICI cardholders mein bewajah confusion ho sakti hai agar unke card ka unaffected status mention na kiya jaye.",
+   "model": "gemini-3.8-flash",
+   "fp": "ec1156e54fb18ce5",
+   "reviewed_at": "2026-12-11T01:11+05:30"
   }
  },
  "priority": "hot",

@@ -76,6 +76,28 @@
     "1930 helpline ka ek alag highlight"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 7.2,
+   "scores": {
+    "hook": 6.5,
+    "clarity": 7.5,
+    "accuracy": 7.2,
+    "useful": 8.0,
+    "share": 7.5,
+    "design": 6.8
+   },
+   "better_hook": "Card fraud pe ₹25,000 nahi, poora paisa wapas milega!",
+   "better": [
+    "Slide 1 par bada '1 Jan 2027 se' badge lagao taaki log aaj ke fraud par ye claim na karein.",
+    "Slide 1 ke giant '5 DIN' ko hata kar main hook headline badi aur 10 words ke andar rakho.",
+    "Slide 2 ka bottom text bahut chhota hai, 'zindagi mein sirf 1 baar' wali shart highlight karo.",
+    "Ek line mein clarify karo ki aaj report karne par 3 working days ka purana rule lagta hai."
+   ],
+   "risk": "Rules 1 January 2027 se lagu hone hain, agar users ne ise abhi ka operational rule maan liya toh unka 3-day reporting window miss ho sakta hai.",
+   "model": "gemini-3.8-flash",
+   "fp": "931a131682448ee8",
+   "reviewed_at": "2026-12-11T01:19+05:30"
   }
  },
  "look": "alert",

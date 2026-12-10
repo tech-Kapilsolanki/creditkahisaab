@@ -71,6 +71,27 @@
     "Cover 'Poora sach nahi' ke saath ek chhota 'DRAFT' stamp"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 7.3,
+   "scores": {
+    "hook": 7.0,
+    "clarity": 8.0,
+    "accuracy": 6.8,
+    "useful": 7.8,
+    "share": 7.8,
+    "design": 7.5
+   },
+   "better_hook": "RBI 'Stop Switch' ka WhatsApp sach: 3 bade jhooth",
+   "better": [
+    "Slide 2 aur caption mein '2026' date verify karke sahi saal likho.",
+    "Slide 1 par hook aur chhota karo taaki 2 second mein click ho.",
+    "Slide 3 aur 4 ke yellow box ka text thoda chhota karke bullet points banao."
+   ],
+   "risk": "Slide 2 aur caption mein circular ki date '23 Nov 2026' likhi hai jo galat ya future year lag rahi hai, ise turant fact-check karein.",
+   "model": "gemini-3.8-flash",
+   "fp": "b14cbf0e04593c6b",
+   "reviewed_at": "2026-12-11T01:14+05:30"
   }
  },
  "look": "alert",
