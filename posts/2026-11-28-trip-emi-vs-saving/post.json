@@ -71,6 +71,28 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 7.8,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.0,
+    "accuracy": 8.0,
+    "useful": 7.5,
+    "share": 8.5,
+    "design": 7.0
+   },
+   "better_hook": "Trip EMI pe li? ₹21,000 seedha barbaad.",
+   "better": [
+    "Slide 2 pe loan details ke saath 'Example' tag zaroor add karo compliance ke liye.",
+    "Slide 6 ke '3 check karo' ko lambe paragraph ke badle 1, 2, 3 bullet points mein break karo.",
+    "Slide 5 pe ₹21,000 ka breakup ek line mein do (₹15k extra loan kharcha + ₹6k RD kamai).",
+    "Slide 1 ka card position baaki slides ki tarah consistent rakho taaki visual layout neat lage."
+   ],
+   "risk": "Instant vacation aur 1-year delayed RD trip ka comparison hai, isliye ₹21,000 fark ko 'opportunity cost' ke roop mein clearly frame karna zaroori hai taaki misleading na lage.",
+   "model": "gemini-3.8-flash",
+   "fp": "80e358c1c97eacf8",
+   "reviewed_at": "2026-12-11T00:38+05:30"
   }
  },
  "priority": "old",
