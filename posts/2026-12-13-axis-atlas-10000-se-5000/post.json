@@ -65,6 +65,11 @@
    "at": "2026-12-10T19:06:07.497Z",
    "event": "change_request",
    "by": "panel"
+  },
+  {
+   "at": "2026-12-11T00:38+05:30",
+   "event": "changes_applied",
+   "by": "auto"
   }
  ],
  "review": {
@@ -84,14 +89,41 @@
     "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao",
     "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
    ],
-   "reviewed_at": "2026-12-11T00:11+05:30"
+   "check_pending": true,
+   "stale": true,
+   "fact_check_pending": false,
+   "fact_check_numbers": [],
+   "reviewed_at": "2026-12-11T00:11+05:30",
+   "by": "Claude (purani rating, naye slides check baaki)"
+  },
+  "gemini": {
+   "score": 7.1,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 6.0,
+    "useful": 7.8,
+    "share": 7.5,
+    "design": 8.0
+   },
+   "better_hook": "Axis Atlas alert: 1 Jan se miles 75% ghatenge!",
+   "better": [
+    "Slides mein year check karo; 2025 ya 2026 ki jagah har jagah 2027 likhne se readers confuse honge.",
+    "Slide 6 ka Magnus Burgundy content hata do, Atlas centric post mein Burgundy daalne se focus kharab hota hai.",
+    "Slide 2 aur 4 par Group A ke popular partners (jaise Accor, Singapore Airlines) ke naam do taaki value samajh aaye.",
+    "Slide 2 par pehle wala ratio clearly likho ki Group A aur B dono pehle 1:2 the."
+   ],
+   "risk": "Effective date 2027 likhi hai jo galat lagti hai, aur partner group ke bina readers galat loyalty programs mein panic transfer kar sakte hain.",
+   "model": "gemini-3.8-flash",
+   "fp": "ebf9f2ebd9d90ca7",
+   "reviewed_at": "2026-12-11T00:39+05:30"
   }
  },
  "look": "alert",
  "priority": "hot",
  "priority_why": "1 Jan 2027 se devaluation; card walon ko pehle pata chalna chahiye",
  "change_request": {
-  "status": "pending",
+  "status": "done",
   "requested_at": "2026-12-10T19:06:06.607Z",
   "items": [
    {
@@ -109,6 +141,37 @@
     "text": "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao"
    }
   ],
-  "note": ""
- }
+  "note": "",
+  "done_at": "2026-12-11T00:38+05:30",
+  "done_by": "auto",
+  "done_note": "Cover sub-line aur caption hook mein '1 Jan se pehle transfer karein ya nahi?' urgency add ki",
+  "skipped_items": []
+ },
+ "change_history": [
+  {
+   "status": "done",
+   "requested_at": "2026-12-10T19:06:06.607Z",
+   "items": [
+    {
+     "from": "Claude",
+     "text": "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
+    }
+   ],
+   "skipped": [
+    {
+     "from": "Claude",
+     "text": "Audience premium hai; caption mein ek line 'Atlas nahi hai? Apne card ka notice aise padho'"
+    },
+    {
+     "from": "Claude",
+     "text": "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao"
+    }
+   ],
+   "note": "",
+   "done_at": "2026-12-11T00:38+05:30",
+   "done_by": "auto",
+   "done_note": "Cover sub-line aur caption hook mein '1 Jan se pehle transfer karein ya nahi?' urgency add ki",
+   "skipped_items": []
+  }
+ ]
 }
