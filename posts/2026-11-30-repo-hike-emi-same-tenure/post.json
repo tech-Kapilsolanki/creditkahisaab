@@ -1,6 +1,6 @@
 {
  "id": "2026-11-30-repo-hike-emi-same-tenure",
- "title": "EMI nahi badhi? Asli jhatka ₹3.97 lakh ka",
+ "title": "Home loan EMI nahi badhi? Asli jhatka",
  "pillar": "LOANS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -38,6 +38,11 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-11-30T19:30:00+05:30 beet gaya tha, naya 2027-01-03"
+  },
+  {
+   "at": "2026-12-11T00:15+05:30",
+   "event": "changes_applied",
+   "by": "auto"
   }
  ],
  "category": "LOAN",
@@ -85,34 +90,34 @@
     "RBI MPC 4 Dec ko hai: result ke turant baad post karo, tab sabse zyada log dhoondhenge.",
     "Tenure badhne ka nuksaan ek simple bar se dikhao (240 vs 252 EMI)."
    ],
+   "check_pending": true,
+   "stale": true,
+   "fact_check_pending": false,
+   "fact_check_numbers": [],
    "reviewed_at": "2026-12-01T23:45+05:30",
-   "by": "Claude (slides + caption dekh ke)"
+   "by": "Claude (purani rating, naye slides check baaki)"
   },
   "gemini": {
-   "score": 8.2,
+   "score": 8.1,
    "scores": {
-    "hook": 8.4,
-    "clarity": 8.5,
-    "accuracy": 7.4,
-    "useful": 8.8,
-    "share": 8.5,
-    "design": 8.3
+    "hook": 8.0,
+    "clarity": 8.4,
+    "accuracy": 8.8,
+    "useful": 8.5,
+    "share": 7.7,
+    "design": 7.3
    },
-   "better_hook": "Home loan EMI nahi badhi? ₹3.97L ka chupa nuksan",
+   "better_hook": "Home loan EMI same rahi? Asli jhatka +12 EMI ka",
    "better": [
-    "Slide 2 aur caption se '7 Oct 2026' wali date hata kar realistic ya generic example likho.",
-    "Slide 5 par bank ko choice inform karne ka direct rasta batayein (jaise netbanking portal ya written letter).",
-    "Slide 6 ke 'Tenure' wale green text ka contrast ratio thoda dark karein phone screens ke liye.",
-    "Slide 4 ke pro tip box mein font size thoda bada karein taaki bullet points jitna legible ho."
+    "Slide 2 ke poll callout ko thoda compact karein taaki numbers pehle nazar aayein",
+    "Slide 5 mein RBI circular ka month/year reference de sakte hain"
    ],
-   "risk": "Slide 2 aur caption mein '7 Oct 2026 ko repo badha' likha hai jo ek future date hai aur readers ko misleading lag sakta hai.",
-   "model": "gemini-3.8-flash",
-   "fp": "88b07fa934ec1eff",
-   "reviewed_at": "2026-12-02T00:13+05:30"
+   "reviewed_at": "2026-12-11T00:15+05:30",
+   "by": "gemini (gemini-3.8-flash, auto-apply)"
   }
  },
  "change_request": {
-  "status": "pending",
+  "status": "done",
   "requested_at": "2026-12-01T19:35:52.173Z",
   "items": [
    {
@@ -158,6 +163,81 @@
     "text": "Slide 5 par bank ko choice inform karne ka direct rasta batayein (jaise netbanking portal ya written letter)."
    }
   ],
-  "note": ""
- }
+  "note": "",
+  "done_at": "2026-12-11T00:15+05:30",
+  "done_by": "auto",
+  "done_note": "Cover se ₹3.97 lakh hata kar big '+12 EMI' pe focus kiya taaki slide 3 ke ₹2.47 lakh fark se confusion na ho",
+  "skipped_items": [
+   "(Claude) Slide 4-6 ke neeche aadhi jagah khaali hai - design engine change: Claude chat mein karega",
+   "(Claude) RBI MPC 4 Dec ko hai: result ke turant baad post karo - 4 Dec 2026 beet chuki hai (aaj 11 Dec 2026 hai), past date pe post schedule nahi ho sakta",
+   "(Claude) Tenure badhne ka nuksaan ek simple bar se dikhao - stat slides visual allow nahi karti aur bar visual comparative (240 vs 252) schema support nahi karta",
+   "(Gemini) Cover hook badlo: Home loan EMI nahi badhi? ₹3.97L ka chupa nuksan - Item 1 se conflict: cover pe ₹3.97L rakhne se slide 3 ke ₹2.47L extra interest se confusion hota hai",
+   "(Gemini) Slide 2 aur caption se '7 Oct 2026' wali date hata kar realistic ya generic example likho - Never remove a correct date or source (7 Oct 2026 RBI repo rate hike ki reference date hai)",
+   "(Gemini) Slide 6 ke 'Tenure' wale green text ka contrast ratio thoda dark karein - design engine change: Claude chat mein karega",
+   "(Gemini) Slide 4 ke pro tip box mein font size thoda bada karein - design engine change: Claude chat mein karega"
+  ]
+ },
+ "change_history": [
+  {
+   "status": "done",
+   "requested_at": "2026-12-01T19:35:52.173Z",
+   "items": [
+    {
+     "from": "Claude",
+     "text": "Cover ka ₹3.97 lakh aur slide 3 ka ₹2.47 lakh (fark) confuse kar sakta hai; cover pe sirf '+12 EMI' rakho aur lakh wala number slide 3 pe."
+    },
+    {
+     "from": "Claude",
+     "text": "Slide 4-6 ke neeche aadhi jagah khaali hai; ya to text bada karo ya ek visual (EMI list) jodo."
+    },
+    {
+     "from": "Claude",
+     "text": "RBI MPC 4 Dec ko hai: result ke turant baad post karo, tab sabse zyada log dhoondhenge."
+    },
+    {
+     "from": "Claude",
+     "text": "Tenure badhne ka nuksaan ek simple bar se dikhao (240 vs 252 EMI)."
+    },
+    {
+     "from": "Gemini",
+     "text": "Cover hook badlo: Home loan EMI nahi badhi? ₹3.97L ka chupa nuksan"
+    },
+    {
+     "from": "Gemini",
+     "text": "Slide 2 aur caption se '7 Oct 2026' wali date hata kar realistic ya generic example likho."
+    },
+    {
+     "from": "Gemini",
+     "text": "Slide 6 ke 'Tenure' wale green text ka contrast ratio thoda dark karein phone screens ke liye."
+    },
+    {
+     "from": "Gemini",
+     "text": "Slide 4 ke pro tip box mein font size thoda bada karein taaki bullet points jitna legible ho."
+    }
+   ],
+   "skipped": [
+    {
+     "from": "Claude",
+     "text": "Cover hook badlo: EMI wahi, par 12 EMI extra? Loan statement abhi kholo"
+    },
+    {
+     "from": "Gemini",
+     "text": "Slide 5 par bank ko choice inform karne ka direct rasta batayein (jaise netbanking portal ya written letter)."
+    }
+   ],
+   "note": "",
+   "done_at": "2026-12-11T00:15+05:30",
+   "done_by": "auto",
+   "done_note": "Cover se ₹3.97 lakh hata kar big '+12 EMI' pe focus kiya taaki slide 3 ke ₹2.47 lakh fark se confusion na ho",
+   "skipped_items": [
+    "(Claude) Slide 4-6 ke neeche aadhi jagah khaali hai - design engine change: Claude chat mein karega",
+    "(Claude) RBI MPC 4 Dec ko hai: result ke turant baad post karo - 4 Dec 2026 beet chuki hai (aaj 11 Dec 2026 hai), past date pe post schedule nahi ho sakta",
+    "(Claude) Tenure badhne ka nuksaan ek simple bar se dikhao - stat slides visual allow nahi karti aur bar visual comparative (240 vs 252) schema support nahi karta",
+    "(Gemini) Cover hook badlo: Home loan EMI nahi badhi? ₹3.97L ka chupa nuksan - Item 1 se conflict: cover pe ₹3.97L rakhne se slide 3 ke ₹2.47L extra interest se confusion hota hai",
+    "(Gemini) Slide 2 aur caption se '7 Oct 2026' wali date hata kar realistic ya generic example likho - Never remove a correct date or source (7 Oct 2026 RBI repo rate hike ki reference date hai)",
+    "(Gemini) Slide 6 ke 'Tenure' wale green text ka contrast ratio thoda dark karein - design engine change: Claude chat mein karega",
+    "(Gemini) Slide 4 ke pro tip box mein font size thoda bada karein - design engine change: Claude chat mein karega"
+   ]
+  }
+ ]
 }
