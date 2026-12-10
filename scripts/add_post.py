@@ -40,6 +40,8 @@ def sources_from(text):
 def why_from(text):
     x = re.search(r"Top content says[^\n]*", text)
     y = re.search(r"We add[^\n]*", text)
+    if x and "We add" in x.group(0):
+        return x.group(0)
     return " ".join(m.group(0) for m in (x, y) if m)
 
 
