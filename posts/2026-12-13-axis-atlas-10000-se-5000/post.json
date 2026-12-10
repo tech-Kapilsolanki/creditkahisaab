@@ -60,6 +60,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: Atlas ke 10,000 miles: aaj 20,000, 1 Jan se 5,000"
+  },
+  {
+   "at": "2026-12-10T19:06:07.497Z",
+   "event": "change_request",
+   "by": "panel"
   }
  ],
  "review": {
@@ -84,5 +89,26 @@
  },
  "look": "alert",
  "priority": "hot",
- "priority_why": "1 Jan 2027 se devaluation; card walon ko pehle pata chalna chahiye"
+ "priority_why": "1 Jan 2027 se devaluation; card walon ko pehle pata chalna chahiye",
+ "change_request": {
+  "status": "pending",
+  "requested_at": "2026-12-10T19:06:06.607Z",
+  "items": [
+   {
+    "from": "Claude",
+    "text": "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
+   }
+  ],
+  "skipped": [
+   {
+    "from": "Claude",
+    "text": "Audience premium hai; caption mein ek line 'Atlas nahi hai? Apne card ka notice aise padho'"
+   },
+   {
+    "from": "Claude",
+    "text": "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao"
+   }
+  ],
+  "note": ""
+ }
 }
