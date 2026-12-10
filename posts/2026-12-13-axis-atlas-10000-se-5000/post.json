@@ -75,6 +75,11 @@
    "at": "2026-12-11T00:53+05:30",
    "event": "fact_checked",
    "by": "claude"
+  },
+  {
+   "at": "2026-12-10T19:26:24.085Z",
+   "event": "change_request",
+   "by": "panel"
   }
  ],
  "review": {
@@ -108,10 +113,10 @@
    "scores": {
     "hook": 8.5,
     "clarity": 7.5,
-    "accuracy": 6.0,
+    "accuracy": 6,
     "useful": 7.8,
     "share": 7.5,
-    "design": 8.0
+    "design": 8
    },
    "better_hook": "Axis Atlas alert: 1 Jan se miles 75% ghatenge!",
    "better": [
@@ -130,12 +135,20 @@
  "priority": "hot",
  "priority_why": "1 Jan 2027 se devaluation; card walon ko pehle pata chalna chahiye",
  "change_request": {
-  "status": "done",
-  "requested_at": "2026-12-10T19:06:06.607Z",
+  "status": "pending",
+  "requested_at": "2026-12-10T19:26:23.576Z",
   "items": [
    {
-    "from": "Claude",
-    "text": "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
+    "from": "Gemini",
+    "text": "Slides mein year check karo; 2025 ya 2026 ki jagah har jagah 2027 likhne se readers confuse honge."
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 6 ka Magnus Burgundy content hata do, Atlas centric post mein Burgundy daalne se focus kharab hota hai."
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 2 par pehle wala ratio clearly likho ki Group A aur B dono pehle 1:2 the."
    }
   ],
   "skipped": [
@@ -146,13 +159,21 @@
    {
     "from": "Claude",
     "text": "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao"
+   },
+   {
+    "from": "Claude",
+    "text": "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
+   },
+   {
+    "from": "Gemini",
+    "text": "Cover hook badlo: Axis Atlas alert: 1 Jan se miles 75% ghatenge!"
+   },
+   {
+    "from": "Gemini",
+    "text": "Slide 2 aur 4 par Group A ke popular partners (jaise Accor, Singapore Airlines) ke naam do taaki value samajh aaye."
    }
   ],
-  "note": "",
-  "done_at": "2026-12-11T00:38+05:30",
-  "done_by": "auto",
-  "done_note": "Cover sub-line aur caption hook mein '1 Jan se pehle transfer karein ya nahi?' urgency add ki",
-  "skipped_items": []
+  "note": ""
  },
  "change_history": [
   {
