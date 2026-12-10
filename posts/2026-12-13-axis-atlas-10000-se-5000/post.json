@@ -70,6 +70,11 @@
    "at": "2026-12-11T00:38+05:30",
    "event": "changes_applied",
    "by": "auto"
+  },
+  {
+   "at": "2026-12-11T00:53+05:30",
+   "event": "fact_checked",
+   "by": "claude"
   }
  ],
  "review": {
@@ -89,12 +94,14 @@
     "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao",
     "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
    ],
-   "check_pending": true,
-   "stale": true,
+   "check_pending": false,
+   "stale": false,
    "fact_check_pending": false,
    "fact_check_numbers": [],
    "reviewed_at": "2026-12-11T00:11+05:30",
-   "by": "Claude (purani rating, naye slides check baaki)"
+   "by": "Claude (purani rating, naye slides check baaki)",
+   "fact_checked_at": "2026-12-11T00:53+05:30",
+   "fact_check_note": "Claude 11 Dec: sirf cover sub-line badli ('1 Jan se pehle transfer karein ya nahi?'); Gemini ne '(Group A)' hata diya tha, wapas joda (Group B 1:1 hai, toh 5,000 sirf Group A pe sahi). Baaki slides ke numbers same, Axis notice se pehle hi check."
   },
   "gemini": {
    "score": 7.1,
