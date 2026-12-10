@@ -7,7 +7,12 @@ only if its slides or caption changed (hash). Gemini only rates and suggests: it
 """
 import base64, glob, hashlib, json, os, re, sys, time
 from datetime import datetime, timedelta, timezone
+import io
 import requests
+try:
+    from PIL import Image
+except ImportError:
+    Image = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -52,14 +57,23 @@ def ask(key, d, p):
     parts = [{"text": PROMPT}, {"text": info}]
     for i, s in enumerate(p.get("slides", [])[:20], 1):
         parts.append({"text": f"Slide {i}:"})
-        parts.append({"inline_data": {"mime_type": "image/jpeg",
-                                      "data": base64.b64encode(open(os.path.join(d, s), "rb").read()).decode()}})
+        if Image:
+            im = Image.open(os.path.join(d, s)).convert("RGB"); im.thumbnail((640, 800))
+            b = io.BytesIO(); im.save(b, "JPEG", quality=80); raw = b.getvalue()  # small copy: faster, fewer tokens
+        else:
+            raw = open(os.path.join(d, s), "rb").read()
+        parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(raw).decode()}})
     body = {"contents": [{"role": "user", "parts": parts}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}
     for attempt in range(5):  # free tier: few requests/minute -> wait and retry on 429/5xx
-        r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
-                          json=body, timeout=90)
-        if r.status_code in (429, 500, 503) and attempt < 4:
+        try:
+            r = requests.post(URL, headers={"x-goog-api-key": key, "Content-Type": "application/json"},
+                          json=body, timeout=180)
+        except requests.exceptions.Timeout:
+            if attempt < 2:
+                print("  timeout, 30s ruk ke dobara"); time.sleep(30); continue
+            raise
+        if r is not None and r.status_code in (429, 500, 503) and attempt < 4:
             wait = min(60, int(r.headers.get("Retry-After") or 0) or 20 * (attempt + 1))
             print(f"  {r.status_code}, {wait}s ruk ke dobara")
             time.sleep(wait)
@@ -87,7 +101,14 @@ def main():
     done = 0
     start = time.time()
     budget = int(os.environ.get("REVIEW_BUDGET_SEC", "720"))  # stop early so the job can still save
-    for pj in sorted(glob.glob(os.path.join(ROOT, "posts", "*", "post.json"))):
+    rank = {"hot": 0, "warm": 1, "old": 2}
+    def order(pj):
+        try:
+            q = json.load(open(pj, encoding="utf-8"))
+            return (rank.get(q.get("priority"), 1), q.get("suggested_at") or "")
+        except Exception:
+            return (9, "")
+    for pj in sorted(glob.glob(os.path.join(ROOT, "posts", "*", "post.json")), key=order):
         d = os.path.dirname(pj)
         p = json.load(open(pj, encoding="utf-8"))
         if only and p["id"] not in only:

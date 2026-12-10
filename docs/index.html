@@ -448,11 +448,18 @@ async function geminiNow(p,caption,say){
  const buf=new Uint8Array(all.reduce((a,x)=>a+x.length,0));let o=0;for(const x of all){buf.set(x,o);o+=x.length}
  const fp=[...new Uint8Array(await crypto.subtle.digest('SHA-1',buf))].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,16);
  const info=`Title: ${p.title}\nCategory: ${p.category}\nWhy we made it: ${p.why||''}\nSources: ${JSON.stringify(p.sources||[])}\n\nCaption:\n${caption}`;
- const parts=[{text:GPROMPT},{text:info}];imgs.forEach((b,i)=>{parts.push({text:`Slide ${i+1}:`});parts.push({inline_data:{mime_type:'image/jpeg',data:b}})});
+ say('Slides chhoti kar raha hoon…');
+ const small=await Promise.all(imgs.map(async b=>{try{const bm=await createImageBitmap(new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))],{type:'image/jpeg'}));
+  const s=Math.min(1,640/bm.width),cv=document.createElement('canvas');cv.width=Math.round(bm.width*s);cv.height=Math.round(bm.height*s);cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);
+  return cv.toDataURL('image/jpeg',0.8).split(',')[1]}catch(e){return b}}));
+ const parts=[{text:GPROMPT},{text:info}];small.forEach((b,i)=>{parts.push({text:`Slide ${i+1}:`});parts.push({inline_data:{mime_type:'image/jpeg',data:b}})});
  say('Gemini padh raha hai…');
- let r;for(let a=0;a<3;a++){r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':cfg.gem},body:JSON.stringify({contents:[{role:'user',parts}],generationConfig:{responseMimeType:'application/json',temperature:0.3}})});
-  if(![429,500,503].includes(r.status))break;say(`Gemini busy (${r.status}), ${15*(a+1)}s ruk ke dobara…`);await new Promise(x=>setTimeout(x,15000*(a+1)))}
- if(!r.ok)throw new Error(`Gemini ${r.status}: ${(await r.text()).slice(0,160)}`);
+ let r;for(let a=0;a<3;a++){const ac=new AbortController(),tm=setTimeout(()=>ac.abort(),120000);
+  try{r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`,{method:'POST',headers:{'Content-Type':'application/json','x-goog-api-key':cfg.gem},body:JSON.stringify({contents:[{role:'user',parts}],generationConfig:{responseMimeType:'application/json',temperature:0.3}}),signal:ac.signal})}
+  catch(e){clearTimeout(tm);if(a<2){say(`Gemini ne 2 minute mein jawab nahi diya, dobara try (${a+2}/3)…`);continue}throw new Error('Gemini abhi bahut slow/busy hai. 10-15 minute baad dobara dabao.')}
+  clearTimeout(tm);
+  if(![429,500,503].includes(r.status))break;say(`Gemini busy (${r.status}), ${20*(a+1)}s ruk ke dobara…`);await new Promise(x=>setTimeout(x,20000*(a+1)))}
+ if(!r||!r.ok){if(r&&[429,503].includes(r.status))throw new Error('Gemini abhi busy hai (free limit). 10-15 minute baad dobara dabao.');throw new Error(`Gemini ${r?r.status:''}: ${r?(await r.text()).slice(0,160):''}`)}
  const j=await r.json();let t=(j.candidates?.[0]?.content?.parts||[]).map(x=>x.text||'').join('').trim().replace(/^```(json)?|```$/g,'').trim();
  const out=JSON.parse(t),cl=v=>Math.max(0,Math.min(10,Math.round(Number(v)*10)/10));
  const rv={score:cl(out.score),scores:Object.fromEntries(CRIT.map(([k])=>[k,cl((out.scores||{})[k]||0)])),better_hook:String(out.better_hook||'').slice(0,120),
