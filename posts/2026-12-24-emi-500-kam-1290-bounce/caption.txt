@@ -1,0 +1,17 @@
+EMI ke liye ₹500 kam? Kat sakte hain ₹1,290. EMI bounce charge ka poora hisaab 👇
+
+EMI auto-debit fail hua toh ek nahi, do charge lag sakte hain:
+• Aapka bank: auto-debit return charge. Example HDFC savings: ₹500 + GST = ₹590 har baar.
+• Lender: bounce charge. Example Bajaj Finance personal loan: ₹700–₹1,200 per bounce.
+• Upar se penal charge (Bajaj: 36% saalana tak). 5 din late pe ₹15,000 EMI par ~₹74.
+Sirf ₹500 ki kami = ~₹1,364 ka bill (example).
+
+"Bills ka alag account rakho" achhi salah hai, par aadhi. Khaali raha toh bounce, aur kai accounts mein minimum balance na rakha toh har mahine charge (HDFC metro: avg ₹10,000; ₹2,500 se kam = ₹600 + tax).
+Fix: saare auto-debit jodo + 10% buffer, aur debit date se pehle paisa daalo. Salary aate hi usi din auto-transfer.
+
+Comment karo: aapki EMI kis account se katti hai? A) Salary account B) Alag bills account C) Pata nahi D) Koi EMI nahi
+Hisaab clear? Jis dost ki EMI har mahine "last minute" katti hai, usse bhejo.
+
+Sirf educational content. Financial advice nahi. Numbers example hain; charges HDFC Bank aur Bajaj Finance ke published schedule se (3 Dec 2026). Aapke bank/lender ke charges alag ho sakte hain.
+
+#emibounce #budgeting #personalfinance #moneytips #creditkahisaab #loan #hinglish #finance

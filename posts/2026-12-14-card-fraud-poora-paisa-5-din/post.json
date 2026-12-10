@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-14-card-fraud-poora-paisa-5-din",
+ "title": "Card fraud hua? Sirf ₹25,000 nahi, poora paisa.",
+ "pillar": "CARDS",
+ "category": "CARD",
+ "hook_type": "contradiction",
+ "tags": [
+  "Fine Print",
+  "Rule change"
+ ],
+ "why": "Top content says \"1 Jan 2027 se online fraud pe ₹25,000 milenge.\" We add: ₹25,000 sirf OTP/PIN-galti wala safety net hai (85%, zindagi mein 1 baar, loss ≤ ₹50,000); galti aapki nahi toh ₹0 nuksaan bina cap ke, aur card users ko 5 din mein shadow reversal bina interest. We add: ₹25,000 sirf OTP/PIN-galti wala safety net hai (85%, zindagi mein 1 baar, loss ≤ ₹50,000); galti aapki nahi toh ₹0 nuksaan bina cap ke, aur card users ko 5 din mein shadow reversal bina interest.",
+ "viral": "₹25,000 wali reels trend par hain; hamara hook unke headline ko contradict karta hai (galti aapki nahi = poora paisa). 1 Jan 2027 se pehle useful, aur 5-din wali shart log save karte hain.",
+ "sources": [
+  {
+   "title": "RBI RBC Third Amendment Directions 2026 (24 Jun 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx?Id=13543"
+  },
+  {
+   "title": "ThePrint/PTI 24 Jun 2026, shadow reversal",
+   "url": "https://theprint.in/economy/provide-shadow-reversal-in-5-days-for-credit-card-frauds-rbi-to-banks/2968812/"
+  },
+  {
+   "title": "Business Today 26 Jun 2026",
+   "url": "https://www.businesstoday.in/personal-finance/news/story/rbis-new-digital-fraud-compensation-rules-from-january-2027-how-victims-can-recover-up-to-rs25000-539435-2026-06-26"
+  }
+ ],
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-08-card-fraud-poora-paisa-5-din",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-14T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 8.2,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8,
+    "accuracy": 9,
+    "useful": 8.5,
+    "share": 8,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 2 ka '₹0*' footnote chhota hai; ek line mein bada likho",
+    "Cover pe 'Shart' wali line bold",
+    "1930 helpline ka ek alag highlight"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "alert"
+}

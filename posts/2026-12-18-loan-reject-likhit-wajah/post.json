@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-18-loan-reject-likhit-wajah",
+ "title": "Loan reject? Bank ko wajah likh ke deni hogi.",
+ "pillar": "CIBIL",
+ "category": "CIBIL",
+ "hook_type": "owed",
+ "tags": [
+  "Template"
+ ],
+ "why": "Top content says \"CIBIL check karo, 3 mahine ruko, EMI kam karo, har jagah apply mat karo.\" We add: RBI rule ki bank ko reject ki main wajah likhit mein deni hai (loan + credit card, para 331), ready email, NBFC caveat, aur RB-IOS 2026 timeline (30 din, phir 90 din). We add: RBI rule ki bank ko reject ki main wajah likhit mein deni hai (loan + credit card, para 331), ready email, NBFC caveat, aur RB-IOS 2026 timeline (30 din, phir 90 din).",
+ "viral": "Copy-paste email wala post save hota hai; 'bank ne policy bola' sabki shikayat hai. TEMPLATE comment CTA se comments aate hain.",
+ "sources": [
+  {
+   "title": "RBI Commercial Banks RBC Directions 2025, paras 328-331",
+   "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+   "title": "RBI Credit Cards and Debit Cards Directions 2025, para 11(1",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13155"
+  },
+  {
+   "title": "RBI FAQ, Integrated Ombudsman Scheme 2026",
+   "url": "https://rbi.org.in/Scripts/FAQDisplay.aspx?Id=153"
+  },
+  {
+   "title": "CIBIL blog, Accounts & Enquiries",
+   "url": "https://www.cibil.com/blog/walk-through-reading-accounts-enquiries-sections-in-your-cibil-report"
+  }
+ ],
+ "series": "Template ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-09-loan-reject-likhit-wajah",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-18T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.8,
+   "scores": {
+    "hook": 8,
+    "clarity": 8,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "NBFC caveat slide 2 pe aur saaf ho",
+    "Email template ka Hindi version caption mein",
+    "Comment ka jawab haath se dena (TEMPLATE)"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "paper"
+}

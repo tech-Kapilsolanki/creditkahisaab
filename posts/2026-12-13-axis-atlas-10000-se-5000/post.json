@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-13-axis-atlas-10000-se-5000",
+ "title": "Atlas ke 10,000 miles: aaj 20,000, 1 Jan se 5,000",
+ "pillar": "CARDS",
+ "category": "CARD",
+ "hook_type": "loss",
+ "tags": [
+  "News",
+  "Fine Print"
+ ],
+ "why": "Top content says \"Axis ne Atlas aur Magnus Burgundy butcher kar diye, 31 Dec se pehle transfer optimise karo.\" We add: purani ₹5,000 fee renewal date pe depend karti hai (1 Jul 2027 se pehle), Group A ka 30,000 EDGE Miles/saal cap, bina booking plan transfer mat karo, aur ₹0-fee Burgundy wale bhi ₹40,000 fee mein aate hain. We add: purani ₹5,000 fee renewal date pe depend karti hai (1 Jul 2027 se pehle), Group A ka 30,000 EDGE Miles/saal cap, bina booking plan transfer mat karo, aur ₹0-fee Burgundy wale bhi ₹40,000 fee mein aate hain.",
+ "viral": "Hafte ki sabse badi card news; log 'Axis Atlas devaluation' search kar rahe hain. Renewal-date aur 30,000 cap jaise points holders aaj hi use kar sakte hain, isliye save aur card groups mein share hoga. 1 Jan se pehle post karna zaroori.",
+ "sources": [
+  {
+   "title": "Axis Atlas revision notice",
+   "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-axis-atlas-credit-card.pdf"
+  },
+  {
+   "title": "Axis Atlas features T&C",
+   "url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-of-features-of-axis-bank-atlas-credit-card.pdf"
+  },
+  {
+   "title": "Magnus for Burgundy revision notice",
+   "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-burgundy-credit-card.pdf"
+  },
+  {
+   "title": "Magnus revision notice",
+   "url": "https://www.axis.bank.in/docs/default-source/default-document-library/terms-and-conditions-for-revision-of-magnus-credit-card.pdf"
+  }
+ ],
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-02-axis-atlas-10000-se-5000",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-13T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.8,
+   "scores": {
+    "hook": 8,
+    "clarity": 7.5,
+    "accuracy": 9,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Audience premium hai; caption mein ek line 'Atlas nahi hai? Apne card ka notice aise padho'",
+    "Slide 2 ki table thodi bhari hai; 'abhi vs 1 Jan' do column mein dikhao",
+    "News 11 din purani hai: cover sub-line mein '1 Jan se pehle' urgency rakho"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "alert"
+}

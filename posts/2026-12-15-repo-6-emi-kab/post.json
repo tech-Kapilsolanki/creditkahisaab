@@ -1,0 +1,80 @@
+{
+ "id": "2026-12-15-repo-6-emi-kab",
+ "title": "Repo 6% hua. ₹30 lakh loan ki EMI kab badhegi?",
+ "pillar": "LOANS",
+ "category": "LOAN",
+ "hook_type": "deadline",
+ "tags": [
+  "Rule change",
+  "Fine Print"
+ ],
+ "why": "Top content says \"Repo 0.50% badha → ₹30 lakh loan ki EMI ₹957 badhegi.\" We add: KAB lagega yeh papers ke benchmark pe depend karta hai (EBLR 3 mahine ke andar, MCLR sirf reset date pe aur hike jud sakte hain, Fixed aur card pe asar nahi), plus RBI 2023 rule ke under EMI vs tenure choice ka cost (₹2.30 lakh vs ₹7.09 lakh). We add: KAB lagega yeh papers ke benchmark pe depend karta hai (EBLR 3 mahine ke andar, MCLR sirf reset date pe aur hike jud sakte hain, Fixed aur card pe asar nahi), plus RBI 2023 rule ke under EMI vs tenure choice ka cost (₹2.30 lakh vs ₹7.09 lakh).",
+ "viral": "Repo hike ke baad har home-loan wala 'meri EMI kab' soch raha hai; sab 'kitni' batate hain, hum 'kab' aur 'kis loan pe'. A/B/C/D comment aasaan. Note: news 11 din purani, isliye EBLR '3 mahine ke andar' angle pe zor.",
+ "sources": [
+  {
+   "title": "RBI MPC resolution 4 Dec 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+  },
+  {
+   "title": "RBI MPC resolution 7 Oct 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742"
+  },
+  {
+   "title": "RBI Interest Rates on Advances Directions 2025",
+   "url": "https://rbi.org.in/SCRIPts/BS_ViewMasDirections.aspx?id=13149"
+  },
+  {
+   "title": "RBI Reset of Floating Interest Rate on EMI loans (2023",
+   "url": "https://rbi.org.in/scripts/FS_Notification.aspx?Id=12529&fn=2&Mode=0"
+  }
+ ],
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-04-repo-6-emi-kab",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-15T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.9,
+   "scores": {
+    "hook": 8,
+    "clarity": 8,
+    "accuracy": 9,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "News purani ho gayi: caption ki pehli line 'Repo 6% (4 Dec)' rakho, 'aaj' nahi",
+    "Slide 3 table ke saath chhota icon (EBLR/MCLR/Fixed)",
+    "PSU banks ke +0.50% RLLR wali baat ek line mein jod sakte"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "alert"
+}

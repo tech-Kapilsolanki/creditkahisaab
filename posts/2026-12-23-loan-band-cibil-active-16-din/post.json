@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-23-loan-band-cibil-active-16-din",
+ "title": "Loan band, phir bhi CIBIL mein 'Active'?",
+ "pillar": "CIBIL",
+ "category": "CIBIL",
+ "hook_type": "contradiction",
+ "tags": [
+  "Template"
+ ],
+ "why": "Top content says \"Loan band karne ke baad CIBIL update mein 30-45 din lagte hain, CIBIL site pe dispute karo.\" We add: 1 Jul 2026 se mahine mein 4 report, worst case ~16 din ka hisaab, bank ko copy-ready email (ALL CICs, 21 din, likhit wajah), aur escalation ka order. We add: 1 Jul 2026 se mahine mein 4 report, worst case ~16 din ka hisaab, bank ko copy-ready email (ALL CICs, 21 din, likhit wajah), aur escalation ka order.",
+ "viral": "Loan band karke 'Active' dekhna common dard hai; number ('~16 din') '45 din' wali salah ko contradict karta hai. Email template save hoga, TEMPLATE comment se comments.",
+ "sources": [
+  {
+   "title": "RBI Credit Information Reporting Directions 2025 (updated 1 Jul 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=13154"
+  },
+  {
+   "title": "RBI CIC Amendment Directions 2025",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13189"
+  },
+  {
+   "title": "RBI CIC Directions 2025",
+   "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=12926"
+  },
+  {
+   "title": "RBI circular 8 Aug 2024",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12718"
+  }
+ ],
+ "series": "Template ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-02-loan-band-cibil-active-16-din",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-23T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 8.1,
+   "scores": {
+    "hook": 8,
+    "clarity": 8,
+    "accuracy": 9,
+    "useful": 9,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 1 ya 3 pe ek fake 'Active' report row mockup",
+    "Caption mein Hindi-script ek line search ke liye",
+    "Email text pinned comment mein"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "paper"
+}

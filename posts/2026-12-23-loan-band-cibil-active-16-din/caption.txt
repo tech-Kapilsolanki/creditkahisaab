@@ -1,0 +1,15 @@
+Loan band, phir bhi CIBIL mein 'Active'? RBI rule se ~16 din mein bureau tak data pahunchna chahiye. Template ka Hisaab.
+
+Loan close ho gaya, NOC bhi mil gayi, par credit report mein abhi bhi "Active" aur baaki amount dikh raha hai? Aksar kaha jaata hai "30-45 din ruko". Par 1 Jul 2026 se RBI ka rule hai: bank/NBFC mahine mein 4 baar (9, 16, 23 aur mahine ke aakhri din ka) data credit bureaus ko bhejte hain, aur band account bhi isme jaata hai.
+Example: account 1 Dec ko band hua. Agli report date 9 Dec, bank 13 Dec tak bheje, bureau ~3 din mein process kare = ~16 Dec. Rule ke hisaab se worst case ~16 din (account band hone ke din se).
+1 mahina beet gaya, phir bhi Active? Wait mat karo:
+1. Bank ke grievance email pe likho, NOC + aakhri receipt ke saath (slide 5 ka email copy karo).
+2. "ALL CICs" likho, taaki CIBIL, Experian, Equifax, CRIF sab mein theek ho.
+3. 21 din mein theek nahi? Bureau ki site pe dispute karo. Bank ko likhne ke 30 din baad bhi nahi? RBI Ombudsman: cms.rbi.org.in
+
+Comment karo: aapka band loan report mein kaisa dikh raha hai? A) Closed, sab theek B) Abhi bhi Active C) Kabhi check nahi kiya. Email chahiye? Likho TEMPLATE.
+Hisaab clear? Save karo, aur us dost ko bhejo jisne abhi loan chukaya hai.
+
+Sirf educational content. Financial advice nahi. Dates example hain. Source: RBI Credit Information Reporting Directions 2025 (updated 1 Jul 2026), RBI CIC Directions 2025.
+
+#cibil #cibilscore #creditreport #loanclosure #cibilupdate #rbi #creditkahisaab #hinglish

@@ -1,0 +1,79 @@
+{
+ "id": "2026-12-17-autopay-app-delete-13451",
+ "title": "App delete kiya. Autopay phir bhi chalu?",
+ "pillar": "BUDGETING",
+ "category": "BUDGET",
+ "hook_type": "contradiction",
+ "tags": [
+  "Fine Print"
+ ],
+ "why": "Top content says \"saare subscriptions list karo, jo use nahi karte cancel karo, har 3 mahine audit karo.\" We add: RBI E-mandate Framework 2026 ki fine print (24 ghante pehle alert + ek debit ya poora mandate opt-out), chhote debit bina OTP kyun nikalte hain (₹15,000 line), \"app delete ≠ cancel\", 12 mahine ki statement, aur loan EMI mandate ko subscription na samajhne ki warning. We add: RBI E-mandate Framework 2026 ki fine print (24 ghante pehle alert + ek debit ya poora mandate opt-out), chhote debit bina OTP kyun nikalte hain (₹15,000 line), \"app delete ≠ cancel\", 12 mahine ki statement, aur loan EMI mandate ko subscription na samajhne ki warning.",
+ "viral": "Lagbhag sabke 3+ autopay hain aur kai log 'app delete = cancel' samajhte hain; cover wahi galti pakadta hai. Audit checklist + 3 Golden Rules save karne layak, dost ko bhejne layak.",
+ "sources": [
+  {
+   "title": "RBI Digital Payments – E-mandate Framework 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13374"
+  },
+  {
+   "title": "Google Play Help, cancel a subscription",
+   "url": "https://support.google.com/googleplay/answer/7018481/cancel-pause-or-change-a-subscription-on-google-play-android"
+  },
+  {
+   "title": "HDFC Bank, cancel UPI AutoPay mandate",
+   "url": "https://www.hdfc.bank.in/payments/services/cancel-upi-autopay-mandate"
+  },
+  {
+   "title": "Google Pay Help, manage AutoPay",
+   "url": "https://support.google.com/pay/india/answer/10452280?hl=en"
+  }
+ ],
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-10-autopay-app-delete-13451",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-17T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 8.0,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.5,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 8,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 5 pe UPI app ke Autopay section ka generic mockup",
+    "Comment option D ko chhota karo",
+    "Story mein quiz sticker zaroor lagao"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "pastel"
+}

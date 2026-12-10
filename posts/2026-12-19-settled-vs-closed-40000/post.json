@@ -1,0 +1,75 @@
+{
+ "id": "2026-12-19-settled-vs-closed-40000",
+ "title": "Bank ne ₹40,000 maaf kiye? Report pe likha gaya: SETTLED",
+ "pillar": "CIBIL",
+ "category": "CIBIL",
+ "hook_type": "contradiction",
+ "tags": [
+  "Myth"
+ ],
+ "why": "Top content says \"settlement se score girta hai; baad mein waived amount bharke No Dues lo.\" We add: RBI cooling period (wahi bank kam se kam 12 mahine naya loan nahi, para 96), 'Closed' apne aap nahi hota (likhit amount + NOC + dispute), aur settle karna pade toh letter pehle, payment baad mein. We add: RBI cooling period (wahi bank kam se kam 12 mahine naya loan nahi, para 96), 'Closed' apne aap nahi hota (likhit amount + NOC + dispute), aur settle karna pade toh letter pehle, payment baad mein.",
+ "viral": "'Settled' high-search topic hai; cover pe rahat (₹40,000 maaf) ko daag mein badalte dikhate hain, share-to-friend trigger. RBI 12-mahine cooling period top posts mein nahi hai, isliye saves.",
+ "sources": [
+  {
+   "title": "RBI Resolution of Stressed Assets Directions 2025, para 96",
+   "url": "https://rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13145"
+  },
+  {
+   "title": "RBI Framework for Compromise Settlements, 8 Jun 2023",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12513"
+  },
+  {
+   "title": "TransUnion CIBIL, Impact of 'Settled' status",
+   "url": "https://www.cibil.com/blog/impact-of-settled-status-on-cibil-score"
+  }
+ ],
+ "series": "Myth ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-05-settled-vs-closed-40000",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-19T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 8.0,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 4 ka bar visual 12/12 full dikhta hai; label clear",
+    "Sensitive topic: comment ki jagah DM pe jawab dene ki line",
+    "Settlement letter ke 4 points ka template slide"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "pastel"
+}

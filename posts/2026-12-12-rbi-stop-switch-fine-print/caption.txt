@@ -1,0 +1,14 @@
+Ek button se sab payment band? Poora sach nahi. Fine Print ka Hisaab.
+
+RBI ka "Stop Switch" abhi sirf DRAFT hai (23 Nov 2026). Proposed start 1 July 2027, bank chahe toh pehle bhi de sakta hai. Public comments 14 Dec 2026 tak.
+Fine print 1: Stop Switch dabane ke baad bhi chal rahe autopay, standing instruction, loan EMI aur bank charges katenge (draft ke hisaab se). Paise aana band nahi hoga.
+Fine print 2: Trusted Person wala 1 ghante ka approval sirf aapki set limit se upar ke bank transfer pe. UPI, dukaan/merchant payment aur autopay pe nahi.
+Aaj kya karein: card ka on/off switch RBI ke 2020 rule se pehle se aapka haq hai. International, contactless (agar use nahi karte) off karo, online limit set karo. Bank app / net banking / ATM / IVR, 24x7.
+Phone chori ya fraud? Turant bank helpline pe UPI/net banking/card block, SIM block, 1930 ya cybercrime.gov.in.
+
+Comment karo: aapne card ka international switch kabhi band kiya? A) Haan, sab set B) Pata hi nahi tha C) Aaj karunga
+Hisaab clear? Save karo, aur us dost ko bhejo jo har "RBI ka naya rule" forward karta hai.
+
+Sirf educational content. Financial advice nahi. Source: RBI (rbi.org.in).
+
+#rbi #creditcard #upi #cyberfraud #digitalpayments #creditkahisaab #moneytips #hinglish

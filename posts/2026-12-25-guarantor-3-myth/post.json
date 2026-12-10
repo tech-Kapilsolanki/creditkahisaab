@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-25-guarantor-3-myth",
+ "title": "Dost ki EMI ruki? Bank seedha aapse maang sakta hai.",
+ "pillar": "LOANS",
+ "category": "LOAN",
+ "hook_type": "loss",
+ "tags": [
+  "Myth"
+ ],
+ "why": "Top content says \"Guarantor bane toh dost default kare to aapko bharna padega, CIBIL girega, rishte kharab.\" We add: myth ko asli kanoon se test kiya: bank ko pehle dost ke peeche jaana zaroori nahi (SC 1968), Sec 128 interest + charges bhi, guarantee loan report mein dikhta hai, notice se exit sirf continuing guarantee mein (Sec 130), aur guarantor ke haq (Sec 133, 140/145). We add: myth ko asli kanoon se test kiya: bank ko pehle dost ke peeche jaana zaroori nahi (SC 1968), Sec 128 interest + charges bhi, guarantee loan report mein dikhta hai, notice se exit sirf continuing guarantee mein (Sec 130), aur guarantor ke haq (Sec 133, 140/145).",
+ "viral": "Sabse kisi na kisi ne 'bas sign kar do' bola hai; 'Bank seedha aapse' asli darr hai jiske peeche court ruling hai. Checklist save karne layak, jisse sign maanga gaya usse share hoga.",
+ "sources": [
+  {
+   "title": "Indian Contract Act 1872, Sec 128, 130, 133, 140, 145"
+  },
+  {
+   "title": "Supreme Court, Bank of Bihar v. Damodar Prasad (1968)"
+  },
+  {
+   "title": "TransUnion CIBIL FAQ: guarantor accounts in credit report",
+   "url": "https://www.cibil.com"
+  }
+ ],
+ "series": "Myth ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-28-guarantor-3-myth",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-25T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.8,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8,
+    "accuracy": 8,
+    "useful": 8,
+    "share": 8,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Caption ke sources mein links nahi hain (kit se nahi mile); Indian Contract Act ka link jodo",
+    "Legal topic: 'lawyer se poochho' pinned comment",
+    "Christmas pe reach kam ho sakti, date badal sakte"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "pastel"
+}

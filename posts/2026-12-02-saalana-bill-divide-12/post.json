@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-07T19:30:00+05:30",
+ "suggested_at": "2026-12-30T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -37,6 +37,12 @@
    "at": "2026-12-02T00:08+05:30",
    "event": "changes_applied",
    "by": "claude"
+  },
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "redated",
+   "by": "Claude (chat)",
+   "note": "suggested 2026-12-07T19:30:00+05:30 beet gaya tha, naya 2026-12-30"
   }
  ],
  "category": "BUDGET",

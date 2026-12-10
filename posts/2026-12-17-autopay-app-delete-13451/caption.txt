@@ -1,0 +1,15 @@
+App delete kiya. Autopay phir bhi chalu? Subscription band kaise kare, sahi tareeka 👇
+
+Chhote subscriptions ka asli hisaab saal mein dikhta hai: ₹996 mahina = ₹13,451 saal ka (Example).
+App delete karne se mandate band nahi hota. Paisa mandate se katta hai, toh band bhi mandate ko karo.
+RBI ka E-mandate rule: har autopay se kam se kam 24 ghante pehle alert aana zaroori hai (merchant, amount, date/time, mandate no.). Usi alert ke baad aap woh ek debit ya poora mandate opt-out kar sakte ho (OTP/PIN se).
+₹15,000 tak ka autopay bina OTP katta hai, isliye chhote amounts chupchaap nikal jaate hain.
+Saare autopay dhoondo: UPI app ka Autopay/Mandates section + pichle 12 mahine ki card aur bank statement. Loan EMI ka mandate subscription nahi hai: use band kiya toh bounce + late mark.
+
+Aapke kitne autopay chal rahe hain? Comment karo: A) 0-2 B) 3-5 C) 6+ D) Pata nahi, abhi check karta hoon
+
+Hisaab clear? Save karo, us dost ko bhejo jiske 5 OTT chal rahe hain.
+
+#subscription #autopay #upiautopay #budgeting #moneytips #personalfinanceindia #creditkahisaab #fineprintkahisaab
+
+Sirf educational content. Financial advice nahi.

@@ -1,0 +1,16 @@
+Repo 6% hua. ₹30 lakh loan ki EMI kab badhegi? (repo rate hike EMI kab badhegi)
+
+RBI ne 4 Dec 2026 ko repo rate 0.50% badhakar 6.00% kar diya. Oct se ab tak kul +0.75%.
+Par sabki EMI ek saath nahi badhti. Papers mein ek shabd dekho:
+- Repo / EBLR linked: naya rate 3 mahine ke andar (RBI: kam se kam har 3 mahine reset)
+- MCLR linked: sirf reset date pe, aur tab tak ke saare hike ek saath aa sakte hain
+- Fixed rate: EMI same. Credit card ka interest repo se nahi judta.
+Example: ₹30 lakh, 20 saal baaki, 8.5% se 9% = EMI +₹957. Ya tenure +27 mahine (kul extra ₹7.09 lakh vs ₹2.30 lakh). Choice aapki hai: RBI 2023 rule.
+
+Aapka loan kis se linked hai? A) Repo/EBLR B) MCLR C) Fixed D) Pata nahi, papers dekhta hoon. Comment karo!
+
+Hisaab clear? Save karo, us dost ko bhejo jiska home loan chal raha hai.
+
+#repoRate #RBIPolicy #homeloan #EMI #EBLR #MCLR #CreditKaHisaab #personalfinanceindia
+
+Sirf educational content. Financial advice nahi.

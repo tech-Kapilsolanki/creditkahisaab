@@ -1,0 +1,71 @@
+{
+ "id": "2026-12-26-flat-rate-asli-18",
+ "title": "'10% flat' loan ka asli rate?",
+ "pillar": "LOANS",
+ "category": "LOAN",
+ "hook_type": "contradiction",
+ "tags": [
+  "Quiz",
+  "Myth"
+ ],
+ "why": "Top content says \"Flat rate sasta dikhta hai, par total interest zyada; kuch posts kehte almost double.\" We add: 'Guess karo' quiz exact rupee gap ke saath (₹30,000 vs ₹16,162), ulta-hisaab table (8/10/12/15% flat → reducing equivalent, double nahi 1.7–1.8 guna), aur RBI KFS/APR + NBFC sanction letter ka rule. We add: 'Guess karo' quiz exact rupee gap ke saath (₹30,000 vs ₹16,162), ulta-hisaab table (8/10/12/15% flat → reducing equivalent, double nahi 1.7–1.8 guna), aur RBI KFS/APR + NBFC sanction letter ka rule.",
+ "viral": "'10% flat' offer har car/bike/gadget loan pe sunne ko milta hai; quiz + '~18%' reveal comments aur saves laata hai. Ulta-hisaab table screenshot-worthy.",
+ "sources": [
+  {
+   "title": "RBI Commercial Banks RBC Directions 2025 (KFS, APR",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+   "title": "RBI NBFC RBC Directions 2025 (sanction letter annualised rate",
+   "url": "https://rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12942"
+  }
+ ],
+ "series": "Myth ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-29-flat-rate-asli-18",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-26T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.7,
+   "scores": {
+    "hook": 8,
+    "clarity": 8,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 4 ka bar visual 'ok' green hai jabki point warning ka hai",
+    "Ulta-hisaab table mein 5 saal ka column",
+    "Cover pe 'quiz' badge"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "paper"
+}

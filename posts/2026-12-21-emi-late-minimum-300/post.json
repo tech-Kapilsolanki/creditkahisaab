@@ -1,0 +1,82 @@
+{
+ "id": "2026-12-21-emi-late-minimum-300",
+ "title": "EMI 5 din late: ₹11 nahi, ₹300 laga.",
+ "pillar": "LOANS",
+ "category": "LOAN",
+ "hook_type": "contradiction",
+ "tags": [
+  "Fine Print"
+ ],
+ "why": "Top content says \"RBI ne penal interest band kiya, ab sirf penal charge, compounding nahi.\" We add: ek asli bank schedule ka 'minimum ₹300 per instance' clause (₹10.96 vs ₹300), penal charge pe GST payable nahi (CBIC 245/02/2025), aur KFS + har reminder mein disclosure ka haq. We add: ek asli bank schedule ka 'minimum ₹300 per instance' clause (₹10.96 vs ₹300), penal charge pe GST payable nahi (CBIC 245/02/2025), aur KFS + har reminder mein disclosure ka haq.",
+ "viral": "Lagbhag har loan wale ki EMI kabhi late hui ya darr hai; '₹11 nahi, ₹300' 2 second mein samajh aata hai. GST + KFS ke haq save karne layak.",
+ "sources": [
+  {
+   "title": "RBI Penal Charges in Loan Accounts, 18 Aug 2023",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12527"
+  },
+  {
+   "title": "RBI Commercial Banks RBC Directions 2025 (para 348, 351",
+   "url": "https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13140"
+  },
+  {
+   "title": "Axis Bank penal charge PDF",
+   "url": "https://www.axis.bank.in/docs/default-source/default-document-library/loans/personal-loan/penal-charge.pdf"
+  },
+  {
+   "title": "ThePrint/PTI, No GST on penal charges",
+   "url": "https://theprint.in/economy/no-gst-on-penal-charges-levied-by-banks-nbfcs-cbic/2467478"
+  },
+  {
+   "title": "Moneylife, GST on penal charges",
+   "url": "https://moneylife.in/article/1500-crore-gst-on-loan-penal-charges-massive-collections-no-answers-on-refunds/80229.html"
+  }
+ ],
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-11-30-emi-late-minimum-300",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-21T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 7.7,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 8.5,
+    "useful": 8,
+    "share": 7,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Axis ka naam sirf example hai, caption mein bhi saaf likho",
+    "Slide 3 table ki last row ka '*' note bada",
+    "Bounce charge wale 3 Dec post ka link comment mein"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "document"
+}

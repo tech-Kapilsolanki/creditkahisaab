@@ -1,0 +1,76 @@
+{
+ "id": "2026-12-20-emi-bhari-loan-56181",
+ "title": "₹3.24 lakh EMI bhari. Loan ghata sirf ₹56,181",
+ "pillar": "LOANS",
+ "category": "LOAN",
+ "hook_type": "contradiction",
+ "tags": [
+  "Quiz",
+  "Myth"
+ ],
+ "why": "Top content says \"Home loan ki shuru ki EMI mein interest zyada jaata hai, prepay karo.\" We add: quiz ke saath asli number (10 saal = sirf 29% loan khatam, ₹21.31 lakh baaki), 'EMI same rakho' ka ulta hisaab (pehle saal 26% kam loan ghatega), RBI quarterly statement, aur prepayment charge rule ki shart. We add: quiz ke saath asli number (10 saal = sirf 29% loan khatam, ₹21.31 lakh baaki), 'EMI same rakho' ka ulta hisaab (pehle saal 26% kam loan ghatega), RBI quarterly statement, aur prepayment charge rule ki shart.",
+ "viral": "Contradiction hook + A/B/C quiz = comments; zyaadatar log A/B guess karenge, reveal surprise karta hai. Home-loan wale dost/parents ko share karne layak. Sunday quiz slot.",
+ "sources": [
+  {
+   "title": "RBI Reset of Floating Interest Rate on EMI loans (18 Aug 2023",
+   "url": "https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=12529"
+  },
+  {
+   "title": "RBI Pre-payment Charges on Loans Directions 2025",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12878"
+  },
+  {
+   "title": "RBI MPC statement 4 Dec 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+  }
+ ],
+ "series": "Myth ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-06-emi-bhari-loan-56181",
+ "created_at": "2026-12-11T00:11+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg",
+  "08.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-20T19:30:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "draft",
+   "by": "Daily carousel (backfill 11 Dec)"
+  }
+ ],
+ "review": {
+  "claude": {
+   "score": 8.1,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.5,
+    "accuracy": 9,
+    "useful": 8,
+    "share": 7.5,
+    "design": 7.5
+   },
+   "better_hook": "",
+   "better": [
+    "Slide 5 mein 'Repo 4 Dec ko 6% hua' purana lagega; 'Repo 6% hai' likho",
+    "Quiz slide pe options bade",
+    "Amortisation ka chhota graph"
+   ],
+   "reviewed_at": "2026-12-11T00:11+05:30"
+  }
+ },
+ "look": "classic"
+}
