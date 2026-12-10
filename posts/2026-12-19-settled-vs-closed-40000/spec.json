@@ -1,9 +1,138 @@
-{"tag":"MYTH KA HISAAB • CIBIL","look":"pastel","category":"CIBIL","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Bank ne ₹40,000 maaf kiye? Report pe likha gaya:","big":"SETTLED","sub":"'Closed' nahi. Aur wahi bank kam se kam 12 mahine naya loan nahi. Example: ₹1 lakh baaki, ₹60,000 mein settle. Swipe."},
-{"type":"stat","title":"Ek hi loan, do ending","rows":[["Poora ₹1 lakh bhara","CLOSED"],["₹60,000 mein settle","SETTLED"],["Bank ne maaf kiya","₹40,000"],["Lender 'Settled' ko maante hain","Risk"]],"note":"Example numbers. 'Settled' = poore se kam bhara (TransUnion CIBIL blog: 'Impact of Settled status on CIBIL score')."},
-{"type":"tip","n":1,"title":"Myth: settle kiya = record saaf","body":"Bank ka claim khatam hota hai. Report pe 'Settled' dikhta hai, 'Closed' nahi.","visual":{"kind":"compare","items":[["Bank ka claim","Khatam",true],["Report pe record","Saaf nahi",false]]},"pro":"CIBIL ke apne example mein 'Settled' ki wajah se ek education loan reject hua tha."},
-{"type":"tip","n":2,"title":"Myth: kuch mahine baad wahi bank phir dega","body":"RBI rule: settlement ke baad 'cooling period', kam se kam 12 mahine.","visual":{"kind":"bar","label":"Wahi bank, naya loan: wait","value":12,"max":12,"ok":false,"value_label":"12+ mahine"},"pro":"RBI Resolution of Stressed Assets Directions 2025, para 96. Farm loan pe yeh floor nahi. Bank isse lamba bhi rakh sakta hai."},
-{"type":"tip","n":3,"title":"Myth: baad mein bhar do, 'Closed' apne aap","body":"Baaki amount bank se likhit mein lo. Interest bhi jud sakta hai.","visual":{"kind":"check","items":[["Baaki amount likhit mein lo",true],["Bhar ke NOC / No Dues lo",true],["Report apne aap badlegi",false]]},"pro":"Update na ho toh CIBIL pe dispute karo. CIBIL ke example mein 30 din mein 'Settled' se 'Closed' hua."},
-{"type":"tip","n":4,"title":"Settle karna hi pade, toh pehle letter","body":"Letter mein: kul amount, last date, 'full and final', aur NOC kab milega.","visual":{"kind":"check","items":[["Letter pehle, payment baad mein",true],["Payment sirf bank ke account mein",true],["Phone pe 'deal' maan lena",false]]},"pro":"Letter aur payment receipt hamesha sambhaal ke rakho. Baad mein 'Closed' karwane mein yahi kaam aate hain."},
-{"type":"rules","title":"Settlement ke 3 Golden Rules","rules":["Pehle EMI kam karwane ki baat karo","Letter pehle, payment baad mein","Paisa aaye toh baaki bharo, 'Closed' karwao"],"note":"Settlement aakhri raasta hai, pehla nahi."},
-{"type":"cta","title":"Aapki report mein koi 'Settled' hai?","body":"Comment karo: A) Haan  B) Nahi  C) Report kabhi dekhi hi nahi","hisaab":"Example: ₹1 lakh ka loan ₹60,000 mein settle = ₹40,000 maaf, par report pe 'Settled'. Wahi bank kam se kam 12 mahine naya loan nahi. 'Closed' ke liye baaki bharo + NOC."}]}
+{
+ "tag": "MYTH KA HISAAB • CIBIL",
+ "look": "pastel",
+ "category": "CIBIL",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Loan settle karke ₹40,000 bachaye? CIBIL pe daag lag gaya",
+   "big": "SETTLED",
+   "sub": "'Closed' nahi likha jaata, aur wahi bank 12 mahine naya loan nahi dega. Example: ₹1 lakh ka loan ₹60,000 mein settle."
+  },
+  {
+   "type": "stat",
+   "title": "Ek hi loan, do ending",
+   "rows": [
+    [
+     "Poora ₹1 lakh bhara",
+     "CLOSED"
+    ],
+    [
+     "₹60,000 mein settle",
+     "SETTLED"
+    ],
+    [
+     "Bank ne maaf kiya",
+     "₹40,000"
+    ],
+    [
+     "Lender 'Settled' ko maante hain",
+     "Risk"
+    ]
+   ],
+   "note": "Example numbers. 'Settled' = poore se kam bhara (TransUnion CIBIL blog: 'Impact of Settled status on CIBIL score')."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Myth: settle kiya = record saaf",
+   "body": "Bank ka claim khatam hota hai. Report pe 'Settled' dikhta hai, 'Closed' nahi.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Bank ka claim",
+      "Khatam",
+      true
+     ],
+     [
+      "Report pe record",
+      "Saaf nahi",
+      false
+     ]
+    ]
+   },
+   "pro": "CIBIL ke apne example mein 'Settled' ki wajah se ek education loan reject hua tha."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Myth: kuch mahine baad wahi bank phir dega",
+   "body": "RBI rule: settlement ke baad 'cooling period', kam se kam 12 mahine.",
+   "visual": {
+    "kind": "bar",
+    "label": "Wahi bank, naya loan: wait",
+    "value": 12,
+    "max": 12,
+    "ok": false,
+    "value_label": "12+ mahine"
+   },
+   "pro": "RBI Resolution of Stressed Assets Directions 2025, para 96. Farm loan pe yeh floor nahi. Bank isse lamba bhi rakh sakta hai."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Myth: baad mein bhar do, 'Closed' apne aap",
+   "body": "Baaki amount bank se likhit mein lo. Interest bhi jud sakta hai.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Baaki amount likhit mein lo",
+      true
+     ],
+     [
+      "Bhar ke NOC / No Dues lo",
+      true
+     ],
+     [
+      "Report apne aap badlegi",
+      false
+     ]
+    ]
+   },
+   "pro": "Update na ho toh CIBIL pe dispute karo. CIBIL ke example mein 30 din mein 'Settled' se 'Closed' hua."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Settle karna hi pade, toh pehle letter",
+   "body": "Letter mein: kul amount, last date, 'full and final', aur NOC kab milega.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Letter pehle, payment baad mein",
+      true
+     ],
+     [
+      "Payment sirf bank ke account mein",
+      true
+     ],
+     [
+      "Phone pe 'deal' maan lena",
+      false
+     ]
+    ]
+   },
+   "pro": "Letter aur payment receipt hamesha sambhaal ke rakho. Baad mein 'Closed' karwane mein yahi kaam aate hain."
+  },
+  {
+   "type": "rules",
+   "title": "Settlement ke 3 Golden Rules",
+   "rules": [
+    "Pehle EMI kam karwane ki baat karo",
+    "Letter pehle, payment baad mein",
+    "Paisa aaye toh baaki bharo, 'Closed' karwao"
+   ],
+   "note": "Settlement aakhri raasta hai, pehla nahi."
+  },
+  {
+   "type": "cta",
+   "title": "Aapki report mein koi 'Settled' hai?",
+   "body": "Comment karo: A) Haan  B) Nahi  C) Report kabhi dekhi hi nahi",
+   "hisaab": "Example: ₹1 lakh ka loan ₹60,000 mein settle = ₹40,000 maaf, par report pe 'Settled'. Wahi bank kam se kam 12 mahine naya loan nahi. 'Closed' ke liye baaki bharo + NOC."
+  }
+ ]
+}

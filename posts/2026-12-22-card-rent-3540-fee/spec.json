@@ -1,8 +1,135 @@
-{"tag":"FINE PRINT KA HISAAB • CREDIT CARD","look":"pastel","category":"CARD","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Card se rent? Saal ka ₹3,540 sirf bank fee.","big":"₹3,540","sub":"Example: ₹25,000 rent, 1% + GST wala bank. App ka fee alag. Fine Print ka Hisaab, swipe karo."},
-{"type":"tip","n":1,"title":"Ek nahi, do fees lagti hain","body":"Bank ka rent fee + app ka fee. Dono pe 18% GST.","visual":{"kind":"compare","items":[["Sirf bank 1%","₹295/mah",false],["Bank 1% + app 1%","₹590/mah",false]]},"pro":"Example: ₹25,000 rent. App sirf apna fee dikhata hai, bank ka fee alag lagta hai. Payment se pehle dono jodo."},
-{"type":"stat","title":"Fine print: har bank ka rent fee alag","rows":[["HDFC Bank","1% (max ₹3,000/txn)"],["SBI Card","₹199 flat"],["RBL (1 Dec 2026 se)","₹0"],["Flat ₹199 kab sasta?","₹19,900+ rent"]],"note":"Bank MITC, 1 Dec 2026 ko padha. GST alag. SBI ka fee refund/cancel pe bhi wapas nahi. Sirf bank fee hai, app ka fee alag. Apne card ka MITC dekho."},
-{"type":"tip","n":2,"title":"'50 din free'? Tareekh pe depend","body":"Fee wahi 1.18%. Kitne din ka udhaar mila, us hisaab se fee ka saalana rate:","visual":{"kind":"compare","items":[["Statement se 2 din pehle","~19%/saal",false],["Statement ke agle din","~9%/saal",true]]},"pro":"Example (HDFC MITC): statement 4 ko, due 24 ko. 2 May ka kharch = 23 din, 5 Apr ka = 50 din. Bill poora na bhara toh zyaadatar cards pe 45%/saal + GST interest."},
-{"type":"tip","n":3,"title":"Points aur fee-waiver: maan ke mat chalo","body":"Kai cards rent pe points nahi dete. Kuch waiver/milestone mein bhi nahi ginte.","visual":{"kind":"check","items":[["T&C mein 'rent' exclusion padha",true],["Maan liya rent waiver mein ginega",false],["Statement mein fee line check ki",true]]},"pro":"Fee-waiver ke liye rent card pe daal rahe ho? Pehle card ki T&C ya customer care se likhit mein confirm karo."},
-{"type":"tip","n":4,"title":"Card se rent kab theek hai?","body":"Jab fee ka faayda saaf dikhe, aur poora bill time pe bhar sako:","visual":{"kind":"check","items":[["Rent date aur salary mein gap",true],["Waiver ke paas, aur rent ginta hai",true],["Sirf points ke liye",false]]},"pro":"Baaki mahino mein UPI / bank transfer: bank fee ₹0. Rent limit ka bada hissa hai? Statement se pehle thoda bhar do."},
-{"type":"cta","title":"Aap rent kaise bharte ho?","body":"Comment karo: A) UPI/bank transfer B) Card se C) Card, fee pata nahi tha D) Rent nahi deta","hisaab":"Card se rent = bank fee + app fee + GST. Example ₹25,000/mahina, 1% bank = ₹3,540/saal. Flat ₹199 wala ₹19,900+ rent pe sasta. RBL pe 1 Dec se bank fee ₹0 (app fee alag)."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • CREDIT CARD",
+ "look": "pastel",
+ "category": "CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Credit card se rent bharte ho? Saal ka ₹3,540 fee mein gaya",
+   "big": "₹3,540",
+   "sub": "Example: ₹25,000 rent, 1% + GST wala bank. App ka fee alag. Fine Print ka Hisaab, swipe karo."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Ek nahi, do fees lagti hain",
+   "body": "Bank ka rent fee + app ka fee. Dono pe 18% GST.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Sirf bank 1%",
+      "₹295/mah",
+      false
+     ],
+     [
+      "Bank 1% + app 1%",
+      "₹590/mah",
+      false
+     ]
+    ]
+   },
+   "pro": "Example: ₹25,000 rent. App sirf apna fee dikhata hai, bank ka fee alag lagta hai. Payment se pehle dono jodo."
+  },
+  {
+   "type": "stat",
+   "title": "Fine print: har bank ka rent fee alag",
+   "rows": [
+    [
+     "HDFC Bank",
+     "1% (max ₹3,000/txn)"
+    ],
+    [
+     "SBI Card",
+     "₹199 flat"
+    ],
+    [
+     "RBL (1 Dec 2026 se)",
+     "₹0"
+    ],
+    [
+     "Flat ₹199 kab sasta?",
+     "₹19,900+ rent"
+    ]
+   ],
+   "note": "Bank MITC, 1 Dec 2026 ko padha. GST alag. SBI ka fee refund/cancel pe bhi wapas nahi. Sirf bank fee hai, app ka fee alag. Apne card ka MITC dekho."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "'50 din free'? Tareekh pe depend",
+   "body": "Fee wahi 1.18%. Kitne din ka udhaar mila, us hisaab se fee ka saalana rate:",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Statement se 2 din pehle",
+      "~19%/saal",
+      false
+     ],
+     [
+      "Statement ke agle din",
+      "~9%/saal",
+      true
+     ]
+    ]
+   },
+   "pro": "Example (HDFC MITC): statement 4 ko, due 24 ko. 2 May ka kharch = 23 din, 5 Apr ka = 50 din. Bill poora na bhara toh zyaadatar cards pe 45%/saal + GST interest."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Points aur fee-waiver: maan ke mat chalo",
+   "body": "Kai cards rent pe points nahi dete. Kuch waiver/milestone mein bhi nahi ginte.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "T&C mein 'rent' exclusion padha",
+      true
+     ],
+     [
+      "Maan liya rent waiver mein ginega",
+      false
+     ],
+     [
+      "Statement mein fee line check ki",
+      true
+     ]
+    ]
+   },
+   "pro": "Fee-waiver ke liye rent card pe daal rahe ho? Pehle card ki T&C ya customer care se likhit mein confirm karo."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Card se rent kab theek hai?",
+   "body": "Jab fee ka faayda saaf dikhe, aur poora bill time pe bhar sako:",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Rent date aur salary mein gap",
+      true
+     ],
+     [
+      "Waiver ke paas, aur rent ginta hai",
+      true
+     ],
+     [
+      "Sirf points ke liye",
+      false
+     ]
+    ]
+   },
+   "pro": "Baaki mahino mein UPI / bank transfer: bank fee ₹0. Rent limit ka bada hissa hai? Statement se pehle thoda bhar do."
+  },
+  {
+   "type": "cta",
+   "title": "Aap rent kaise bharte ho?",
+   "body": "Comment karo: A) UPI/bank transfer B) Card se C) Card, fee pata nahi tha D) Rent nahi deta",
+   "hisaab": "Card se rent = bank fee + app fee + GST. Example ₹25,000/mahina, 1% bank = ₹3,540/saal. Flat ₹199 wala ₹19,900+ rent pe sasta. RBL pe 1 Dec se bank fee ₹0 (app fee alag)."
+  }
+ ]
+}

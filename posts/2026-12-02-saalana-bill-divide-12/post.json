@@ -1,6 +1,6 @@
 {
  "id": "2026-12-02-saalana-bill-divide-12",
- "title": "₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega",
+ "title": "₹30,000 ka bill 4 mahine mein? Har mahine ₹2,500 kaafi nahi",
  "pillar": "BUDGET",
  "series": "Myth ka Hisaab",
  "style": "brand",
@@ -43,10 +43,17 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-12-07T19:30:00+05:30 beet gaya tha, naya 2026-12-30"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: ₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega"
   }
  ],
  "category": "BUDGET",
  "tags": [
+  "OLD",
   "Myth"
  ],
  "why": "Top content kehta hai: 'Saalana kharche ko 12 se divide karo (sinking fund).' Hum jodte hain: late shuru kiya toh ÷12 nahi chalta, monthly premium pe 2-4% loading lag sakti hai, aur card pe daal ke 3 mahine mein chukaya toh ~₹2,600 extra.",
@@ -145,5 +152,7 @@
    "done_at": "2026-12-02T00:08+05:30",
    "done_note": "Cover hook badla, slide 2 pe 'Aapka bill' khaali line, slide 5 pe ~₹2,250 + GST ₹405 = ~₹2,650 saaf, caption update, suggested date Mon 7 Dec 19:30"
   }
- ]
+ ],
+ "priority": "old",
+ "priority_why": "Evergreen budgeting"
 }

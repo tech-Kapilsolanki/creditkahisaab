@@ -37,6 +37,7 @@
  ],
  "category": "BUDGET",
  "tags": [
+  "OLD",
   "Travel"
  ],
  "why": "Aapki apni trip ki photos hain (coffee, juice, nariyal, ice cream). Top content 'budget tips' deta hai, hum ek asli trip ka chhota-chhota hisaab dikhate hain: ~₹5,000, yaani ek extra raat ka hotel.",
@@ -78,5 +79,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "old",
+ "priority_why": "Rating 6.8; slide 2 pe 7-Eleven logo hatao pehle"
 }

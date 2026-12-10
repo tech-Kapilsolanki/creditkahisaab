@@ -1,8 +1,139 @@
-{"tag":"FINE PRINT KA HISAAB • NEWS","look":"alert","category":"CARD","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Atlas ke 10,000 miles: aaj 20,000, 1 Jan se 5,000","big":"-75%","sub":"Group A partners (Marriott chhodkar), 1 Jan 2027 se (Axis notice). Transfer se pehle 4 fine print. Swipe."},
-{"type":"stat","title":"Axis notice: Atlas mein kya badla","rows":[["Abhi (31 Dec tak): 1 EDGE Mile","2 miles"],["1 Jan 2027, Group A: 2 EDGE Miles","1 mile"],["1 Jan 2027, Group B: 1 EDGE Mile","1 mile"],["Fee, abhi","₹5,000 + GST"],["Fee, renewal 1 Jul 2027+","₹10,000 + GST"]],"note":"Partner miles/points. Marriott abhi bhi 2 EDGE Miles = 1 point. Source: Axis Atlas revision notice + Atlas T&C."},
-{"type":"tip","n":1,"title":"Renewal July 2027 se pehle? Ek saal ₹5,000","body":"Renewal 1 Jul 2027 se pehle: ₹5,000 + GST. Us din ya baad: ₹10,000 + GST.","visual":{"kind":"compare","items":[["Renewal Jun 2027","₹5,900",true],["Renewal Jul 2027+","₹11,800",false]]},"pro":"Card app / statement mein apna renewal month dekho. Amount mein 18% GST joda hai."},
-{"type":"tip","n":2,"title":"31 Dec tak transfer? Pehle Group A limit dekho","body":"Group A: saal ka max 30,000 EDGE Miles. 2026 ka quota bhar gaya? Toh aur nahi.","visual":{"kind":"compare","items":[["30,000 EDGE Miles, 2026","60,000",true],["Same, 1 Jan se","15,000",false]]},"pro":"Quota calendar year (1 Jan-31 Dec) ka hai. 2027 ka Group A cap notice mein nahi likha; 15,000 tab, jab cap 30,000 hi rahe. Marriott: dono mein 15,000."},
-{"type":"tip","n":3,"title":"Darr se sab miles mat bhejo","body":"Transfer ke baad partner ke niyam laagu. Booking plan ho, tabhi bhejo.","visual":{"kind":"check","items":[["Seat/room pehle dekho, phir transfer",true],["Partner ka expiry rule padha",true],["Bina plan, sab points ek saath",false]]},"pro":"Axis notice: bank partners aur ratio bina pehle bataye bhi badal sakta hai. Plan wahi jo aaj book ho sake."},
-{"type":"tip","n":4,"title":"Magnus for Burgundy: ₹0 fee wale bhi","body":"1 Jul 2027 se ₹40,000 + GST. Waiver sirf ₹75 lakh TRV, 12 mein se 9 mahine.","visual":{"kind":"check","items":[["1 Jan se transfer: A 5:2, B 5:3",false],["1 Apr 2027 se pooling band",false],["₹0 fee wale bhi naye niyam mein",false]]},"pro":"TRV = Axis mein account + deposit + investment (demat nahi). Magnus (non-Burgundy) fee 1 Jul 2027 se: ₹15,000 + GST."},
-{"type":"cta","title":"Aapke paas kaunsa Axis card hai?","body":"Comment karo: A) Atlas  B) Magnus / Burgundy  C) Koi nahi, bas padh raha","hisaab":"Atlas: 10,000 EDGE Miles = aaj 20,000 partner miles, 1 Jan 2027 se Group A mein 5,000 (Marriott alag). Fee ₹5,900 se ₹11,800 (renewal 1 Jul 2027+). Plan ho tabhi transfer."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • NEWS",
+ "look": "alert",
+ "category": "CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Axis Atlas card hai? 1 Jan se miles ki value 75% kam",
+   "big": "-75%",
+   "sub": "10,000 EDGE Miles = aaj 20,000 partner miles, 1 Jan 2027 se 5,000 (Group A). Transfer se pehle 4 fine print."
+  },
+  {
+   "type": "stat",
+   "title": "Axis notice: Atlas mein kya badla",
+   "rows": [
+    [
+     "Abhi (31 Dec tak): 1 EDGE Mile",
+     "2 miles"
+    ],
+    [
+     "1 Jan 2027, Group A: 2 EDGE Miles",
+     "1 mile"
+    ],
+    [
+     "1 Jan 2027, Group B: 1 EDGE Mile",
+     "1 mile"
+    ],
+    [
+     "Fee, abhi",
+     "₹5,000 + GST"
+    ],
+    [
+     "Fee, renewal 1 Jul 2027+",
+     "₹10,000 + GST"
+    ]
+   ],
+   "note": "Partner miles/points. Marriott abhi bhi 2 EDGE Miles = 1 point. Source: Axis Atlas revision notice + Atlas T&C."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Renewal July 2027 se pehle? Ek saal ₹5,000",
+   "body": "Renewal 1 Jul 2027 se pehle: ₹5,000 + GST. Us din ya baad: ₹10,000 + GST.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Renewal Jun 2027",
+      "₹5,900",
+      true
+     ],
+     [
+      "Renewal Jul 2027+",
+      "₹11,800",
+      false
+     ]
+    ]
+   },
+   "pro": "Card app / statement mein apna renewal month dekho. Amount mein 18% GST joda hai."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "31 Dec tak transfer? Pehle Group A limit dekho",
+   "body": "Group A: saal ka max 30,000 EDGE Miles. 2026 ka quota bhar gaya? Toh aur nahi.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "30,000 EDGE Miles, 2026",
+      "60,000",
+      true
+     ],
+     [
+      "Same, 1 Jan se",
+      "15,000",
+      false
+     ]
+    ]
+   },
+   "pro": "Quota calendar year (1 Jan-31 Dec) ka hai. 2027 ka Group A cap notice mein nahi likha; 15,000 tab, jab cap 30,000 hi rahe. Marriott: dono mein 15,000."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Darr se sab miles mat bhejo",
+   "body": "Transfer ke baad partner ke niyam laagu. Booking plan ho, tabhi bhejo.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Seat/room pehle dekho, phir transfer",
+      true
+     ],
+     [
+      "Partner ka expiry rule padha",
+      true
+     ],
+     [
+      "Bina plan, sab points ek saath",
+      false
+     ]
+    ]
+   },
+   "pro": "Axis notice: bank partners aur ratio bina pehle bataye bhi badal sakta hai. Plan wahi jo aaj book ho sake."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Magnus for Burgundy: ₹0 fee wale bhi",
+   "body": "1 Jul 2027 se ₹40,000 + GST. Waiver sirf ₹75 lakh TRV, 12 mein se 9 mahine.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "1 Jan se transfer: A 5:2, B 5:3",
+      false
+     ],
+     [
+      "1 Apr 2027 se pooling band",
+      false
+     ],
+     [
+      "₹0 fee wale bhi naye niyam mein",
+      false
+     ]
+    ]
+   },
+   "pro": "TRV = Axis mein account + deposit + investment (demat nahi). Magnus (non-Burgundy) fee 1 Jul 2027 se: ₹15,000 + GST."
+  },
+  {
+   "type": "cta",
+   "title": "Aapke paas kaunsa Axis card hai?",
+   "body": "Comment karo: A) Atlas  B) Magnus / Burgundy  C) Koi nahi, bas padh raha",
+   "hisaab": "Atlas: 10,000 EDGE Miles = aaj 20,000 partner miles, 1 Jan 2027 se Group A mein 5,000 (Marriott alag). Fee ₹5,900 se ₹11,800 (renewal 1 Jul 2027+). Plan ho tabhi transfer."
+  }
+ ]
+}

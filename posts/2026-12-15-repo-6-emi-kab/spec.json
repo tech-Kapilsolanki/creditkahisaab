@@ -1,9 +1,154 @@
-{"tag":"FINE PRINT KA HISAAB • LOANS","look":"alert","category":"LOAN","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Repo 6% hua. ₹30 lakh loan ki EMI kab badhegi?","big":"+₹957","sub":"Example: 20 saal, 8.5% se 9%. Kab lagega, yeh papers ka ek shabd batata hai. Swipe."},
-{"type":"stat","title":"RBI, 4 Dec 2026: repo rate kahan pahuncha","rows":[["Oct 2026 se pehle","5.25%"],["7 Oct 2026","5.50%"],["4 Dec 2026","6.00%"],["2 mahine mein kul","+0.75%"],["Agli MPC meeting","3-5 Feb 2027"]],"note":"Source: RBI MPC resolution, 4 Dec 2026 (6 mein se 5 members ne +0.50% ko vote diya) aur 7 Oct 2026."},
-{"type":"stat","title":"Aapki EMI kab badlegi? Loan ke type pe","rows":[["Repo / EBLR linked","3 mahine ke andar"],["MCLR linked","Reset date pe"],["Fixed rate","Nahi badlegi"],["Credit card interest","Repo se nahi"]],"note":"RBI Interest Rates on Advances Directions 2025: EBLR rate kam se kam har 3 mahine reset (para 38), MCLR reset 1 saal ya kam (para 36)."},
-{"type":"tip","n":1,"title":"Repo / EBLR loan: naya rate 3 mahine ke andar","body":"Rate = repo + bank ka spread. Repo badha, toh agle reset pe rate bhi.","visual":{"kind":"compare","items":[["8.50% pe EMI","₹26,035",true],["9.00% pe EMI","₹26,992",false]]},"pro":"Example: ₹30 lakh baaki, 20 saal, poora 0.50% pass hua. Reset ki tareekh bank ki policy / sanction letter mein hoti hai."},
-{"type":"tip","n":2,"title":"MCLR loan: EMI same hai toh chain mat lo","body":"Rate sirf reset date pe badalta hai. Tab tak ke saare hike ek saath aa sakte hain.","visual":{"kind":"check","items":[["Statement mein next reset date dekho",true],["Aaj EMI same = hike laga hi nahi",false]]},"pro":"MCLR bank khud tay karta hai, repo jitna exactly nahi badhta. Purana MCLR loan? EBLR pe switch ka option bank se poocho."},
-{"type":"tip","n":3,"title":"Fixed rate loan aur card: repo ka seedha asar nahi","body":"Papers mein 'Fixed' likha hai toh EMI wahi. Card ka interest bank ki MITC se.","visual":{"kind":"check","items":[["Fixed rate loan: EMI same",true],["Card interest repo se linked",false]]},"pro":"Kuch home loan sirf shuru ke kuch saal fixed hote hain, phir floating. Sanction letter ki yeh shart zaroor padho."},
-{"type":"tip","n":4,"title":"Rate badhe toh choice aapki: EMI ya tenure","body":"RBI 2023 rule: bank turant batayega, aur EMI / tenure / dono ka option dega.","visual":{"kind":"compare","items":[["EMI +₹957: extra","₹2.30 L",true],["Tenure +27 mah: extra","₹7.09 L",false]]},"pro":"Example upar wala hi (₹30 lakh, 20 saal, 9%). Har quarter statement milna chahiye: EMI, baaki EMIs, rate. Na mile toh maango."},
-{"type":"cta","title":"Aapka loan kis se linked hai?","body":"Comment karo: A) Repo/EBLR  B) MCLR  C) Fixed  D) Pata nahi, papers dekhta hoon","hisaab":"Repo 6% (4 Dec). EBLR loan: 3 mahine ke andar naya rate. MCLR: reset date pe. Fixed: same. Example ₹30 lakh, 20 saal: EMI +₹957, ya tenure +27 mahine."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • LOANS",
+ "look": "alert",
+ "category": "LOAN",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Home loan wale dhyan do: EMI ₹957 badhegi, par kab?",
+   "big": "+₹957",
+   "sub": "Repo 6% (4 Dec). Example: ₹30 lakh, 20 saal, 8.5% se 9%. Aapke papers ka ek shabd batata hai kab. Swipe."
+  },
+  {
+   "type": "stat",
+   "title": "RBI, 4 Dec 2026: repo rate kahan pahuncha",
+   "rows": [
+    [
+     "Oct 2026 se pehle",
+     "5.25%"
+    ],
+    [
+     "7 Oct 2026",
+     "5.50%"
+    ],
+    [
+     "4 Dec 2026",
+     "6.00%"
+    ],
+    [
+     "2 mahine mein kul",
+     "+0.75%"
+    ],
+    [
+     "Agli MPC meeting",
+     "3-5 Feb 2027"
+    ]
+   ],
+   "note": "Source: RBI MPC resolution, 4 Dec 2026 (6 mein se 5 members ne +0.50% ko vote diya) aur 7 Oct 2026."
+  },
+  {
+   "type": "stat",
+   "title": "Aapki EMI kab badlegi? Loan ke type pe",
+   "rows": [
+    [
+     "Repo / EBLR linked",
+     "3 mahine ke andar"
+    ],
+    [
+     "MCLR linked",
+     "Reset date pe"
+    ],
+    [
+     "Fixed rate",
+     "Nahi badlegi"
+    ],
+    [
+     "Credit card interest",
+     "Repo se nahi"
+    ]
+   ],
+   "note": "RBI Interest Rates on Advances Directions 2025: EBLR rate kam se kam har 3 mahine reset (para 38), MCLR reset 1 saal ya kam (para 36)."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Repo / EBLR loan: naya rate 3 mahine ke andar",
+   "body": "Rate = repo + bank ka spread. Repo badha, toh agle reset pe rate bhi.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "8.50% pe EMI",
+      "₹26,035",
+      true
+     ],
+     [
+      "9.00% pe EMI",
+      "₹26,992",
+      false
+     ]
+    ]
+   },
+   "pro": "Example: ₹30 lakh baaki, 20 saal, poora 0.50% pass hua. Reset ki tareekh bank ki policy / sanction letter mein hoti hai."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "MCLR loan: EMI same hai toh chain mat lo",
+   "body": "Rate sirf reset date pe badalta hai. Tab tak ke saare hike ek saath aa sakte hain.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Statement mein next reset date dekho",
+      true
+     ],
+     [
+      "Aaj EMI same = hike laga hi nahi",
+      false
+     ]
+    ]
+   },
+   "pro": "MCLR bank khud tay karta hai, repo jitna exactly nahi badhta. Purana MCLR loan? EBLR pe switch ka option bank se poocho."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Fixed rate loan aur card: repo ka seedha asar nahi",
+   "body": "Papers mein 'Fixed' likha hai toh EMI wahi. Card ka interest bank ki MITC se.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Fixed rate loan: EMI same",
+      true
+     ],
+     [
+      "Card interest repo se linked",
+      false
+     ]
+    ]
+   },
+   "pro": "Kuch home loan sirf shuru ke kuch saal fixed hote hain, phir floating. Sanction letter ki yeh shart zaroor padho."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Rate badhe toh choice aapki: EMI ya tenure",
+   "body": "RBI 2023 rule: bank turant batayega, aur EMI / tenure / dono ka option dega.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "EMI +₹957: extra",
+      "₹2.30 L",
+      true
+     ],
+     [
+      "Tenure +27 mah: extra",
+      "₹7.09 L",
+      false
+     ]
+    ]
+   },
+   "pro": "Example upar wala hi (₹30 lakh, 20 saal, 9%). Har quarter statement milna chahiye: EMI, baaki EMIs, rate. Na mile toh maango."
+  },
+  {
+   "type": "cta",
+   "title": "Aapka loan kis se linked hai?",
+   "body": "Comment karo: A) Repo/EBLR  B) MCLR  C) Fixed  D) Pata nahi, papers dekhta hoon",
+   "hisaab": "Repo 6% (4 Dec). EBLR loan: 3 mahine ke andar naya rate. MCLR: reset date pe. Fixed: same. Example ₹30 lakh, 20 saal: EMI +₹957, ya tenure +27 mahine."
+  }
+ ]
+}

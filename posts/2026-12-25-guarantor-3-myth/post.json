@@ -1,10 +1,11 @@
 {
  "id": "2026-12-25-guarantor-3-myth",
- "title": "Dost ki EMI ruki? Bank seedha aapse maang sakta hai.",
+ "title": "Dost ne bola 'bas sign kar do'? EMI ruki toh bill aapka",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "loss",
  "tags": [
+  "OLD",
   "Myth"
  ],
  "why": "Top content says \"Guarantor bane toh dost default kare to aapko bharna padega, CIBIL girega, rishte kharab.\" We add: myth ko asli kanoon se test kiya: bank ko pehle dost ke peeche jaana zaroori nahi (SC 1968), Sec 128 interest + charges bhi, guarantee loan report mein dikhta hai, notice se exit sirf continuing guarantee mein (Sec 130), aur guarantor ke haq (Sec 133, 140/145).",
@@ -35,7 +36,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-25T19:30:00+05:30",
+ "suggested_at": "2026-12-28T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -46,6 +47,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Dost ki EMI ruki? Bank seedha aapse maang sakta hai."
   }
  ],
  "review": {
@@ -68,5 +75,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel"
+ "look": "pastel",
+ "priority": "old",
+ "priority_why": "Evergreen myth; legal topic"
 }

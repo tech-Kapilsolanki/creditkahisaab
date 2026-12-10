@@ -1,9 +1,161 @@
-{"tag":"FINE PRINT KA HISAAB • BUDGETING","look":"pastel","category":"BUDGET","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"App delete kiya. Autopay phir bhi chalu?","big":"₹13,451","sub":"Example: 5 chhote subscriptions + 1 saalana = 1 saal. RBI rule se band karne ka sahi tareeka, swipe karo."},
-{"type":"tip","n":1,"title":"App delete karna = cancel nahi","body":"Paisa app nahi, aapka mandate kaatta hai. Band mandate ko karo.","visual":{"kind":"compare","items":[["Sirf app delete","Debit chalu",false],["Mandate cancel","Debit band",true]]},"pro":"Google Play ki help page bhi yahi kehti hai: app uninstall karne se subscription cancel nahi hota."},
-{"type":"stat","title":"₹996 mahina = saal ka kitna? (Example)","rows":[["OTT app ₹299 × 12","₹3,588"],["Doosra OTT ₹199 × 12","₹2,388"],["Music ₹119 × 12","₹1,428"],["Cloud storage ₹130 × 12","₹1,560"],["Fitness app ₹249 × 12","₹2,988"],["Saalana membership","₹1,499"],["Kul, 1 saal","₹13,451"]],"note":"Example numbers, kisi brand ke rate nahi. Apne asli amounts statement se likho."},
-{"type":"tip","n":2,"title":"24 ghante pehle wala alert padho","body":"RBI rule: har autopay se kam se kam 24 ghante pehle alert aana zaroori.","visual":{"kind":"check","items":[["Merchant ka naam",true],["Kitna katega",true],["Kis din, kis time",true],["Mandate ka reference no.",true]]},"pro":"Bank ko opt-out ka option dena hota hai: sirf woh ek debit ya poora mandate (OTP/PIN se). FASTag, NCMC top-up pe yeh alert zaroori nahi."},
-{"type":"tip","n":3,"title":"Saare autopay kahan milenge?","body":"Pichle 12 mahine ki card + bank statement mein repeat entries dhoondo.","visual":{"kind":"check","items":[["UPI app: Autopay / Mandates",true],["Card statement: same merchant",true],["Sirf yaad ke bharose list",false]]},"pro":"Saalana renewal saal mein ek hi baar dikhta hai, isliye 12 mahine dekho. Loan EMI ka mandate subscription nahi: band kiya toh bounce + late mark."},
-{"type":"tip","n":4,"title":"Chhota amount chupchaap kyun katta hai?","body":"₹15,000 tak ka autopay bina OTP katta hai. Usse upar har baar OTP.","visual":{"kind":"compare","items":[["₹299 OTT","Bina OTP",false],["₹18,000 renewal","OTP",true]]},"pro":"Insurance premium, mutual fund aur card bill ke autopay: bina OTP limit ₹1 lakh. Autopay facility ka koi charge bank aapse nahi le sakta."},
-{"type":"rules","title":"Subscription audit ke 3 Golden Rules","rules":["12 mahine ki statement, har repeat entry likho","Pre-debit alert aaye toh 10 second ruko","Band karna hai? Mandate cancel, sirf app nahi"],"note":"Cancel ke baad agle mahine statement check karo ki debit sach mein ruka."},
-{"type":"cta","title":"Aapke kitne autopay chal rahe hain?","body":"Comment karo: A) 0-2  B) 3-5  C) 6+  D) Pata nahi, abhi check karta hoon","hisaab":"₹996/mahina = ₹13,451/saal (example). Band mandate se karo, sirf app delete se nahi."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • BUDGETING",
+ "look": "pastel",
+ "category": "BUDGET",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "OTT app delete kar diya, par paise ab bhi kat rahe?",
+   "big": "₹13,451",
+   "sub": "Example: 5 chhote subscriptions + 1 saalana = saal ka itna. RBI rule se band karne ka sahi tareeka, swipe."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "App delete karna = cancel nahi",
+   "body": "Paisa app nahi, aapka mandate kaatta hai. Band mandate ko karo.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Sirf app delete",
+      "Debit chalu",
+      false
+     ],
+     [
+      "Mandate cancel",
+      "Debit band",
+      true
+     ]
+    ]
+   },
+   "pro": "Google Play ki help page bhi yahi kehti hai: app uninstall karne se subscription cancel nahi hota."
+  },
+  {
+   "type": "stat",
+   "title": "₹996 mahina = saal ka kitna? (Example)",
+   "rows": [
+    [
+     "OTT app ₹299 × 12",
+     "₹3,588"
+    ],
+    [
+     "Doosra OTT ₹199 × 12",
+     "₹2,388"
+    ],
+    [
+     "Music ₹119 × 12",
+     "₹1,428"
+    ],
+    [
+     "Cloud storage ₹130 × 12",
+     "₹1,560"
+    ],
+    [
+     "Fitness app ₹249 × 12",
+     "₹2,988"
+    ],
+    [
+     "Saalana membership",
+     "₹1,499"
+    ],
+    [
+     "Kul, 1 saal",
+     "₹13,451"
+    ]
+   ],
+   "note": "Example numbers, kisi brand ke rate nahi. Apne asli amounts statement se likho."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "24 ghante pehle wala alert padho",
+   "body": "RBI rule: har autopay se kam se kam 24 ghante pehle alert aana zaroori.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Merchant ka naam",
+      true
+     ],
+     [
+      "Kitna katega",
+      true
+     ],
+     [
+      "Kis din, kis time",
+      true
+     ],
+     [
+      "Mandate ka reference no.",
+      true
+     ]
+    ]
+   },
+   "pro": "Bank ko opt-out ka option dena hota hai: sirf woh ek debit ya poora mandate (OTP/PIN se). FASTag, NCMC top-up pe yeh alert zaroori nahi."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Saare autopay kahan milenge?",
+   "body": "Pichle 12 mahine ki card + bank statement mein repeat entries dhoondo.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "UPI app: Autopay / Mandates",
+      true
+     ],
+     [
+      "Card statement: same merchant",
+      true
+     ],
+     [
+      "Sirf yaad ke bharose list",
+      false
+     ]
+    ]
+   },
+   "pro": "Saalana renewal saal mein ek hi baar dikhta hai, isliye 12 mahine dekho. Loan EMI ka mandate subscription nahi: band kiya toh bounce + late mark."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Chhota amount chupchaap kyun katta hai?",
+   "body": "₹15,000 tak ka autopay bina OTP katta hai. Usse upar har baar OTP.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "₹299 OTT",
+      "Bina OTP",
+      false
+     ],
+     [
+      "₹18,000 renewal",
+      "OTP",
+      true
+     ]
+    ]
+   },
+   "pro": "Insurance premium, mutual fund aur card bill ke autopay: bina OTP limit ₹1 lakh. Autopay facility ka koi charge bank aapse nahi le sakta."
+  },
+  {
+   "type": "rules",
+   "title": "Subscription audit ke 3 Golden Rules",
+   "rules": [
+    "12 mahine ki statement, har repeat entry likho",
+    "Pre-debit alert aaye toh 10 second ruko",
+    "Band karna hai? Mandate cancel, sirf app nahi"
+   ],
+   "note": "Cancel ke baad agle mahine statement check karo ki debit sach mein ruka."
+  },
+  {
+   "type": "cta",
+   "title": "Aapke kitne autopay chal rahe hain?",
+   "body": "Comment karo: A) 0-2  B) 3-5  C) 6+  D) Pata nahi, abhi check karta hoon",
+   "hisaab": "₹996/mahina = ₹13,451/saal (example). Band mandate se karo, sirf app delete se nahi."
+  }
+ ]
+}

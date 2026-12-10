@@ -37,6 +37,7 @@
  ],
  "category": "CARD",
  "tags": [
+  "OLD",
   "Travel"
  ],
  "why": "Aapki travel photos thi, aur December-January trip season hai. Top content kehta hai: 'foreign trip pe forex card le lo.' Hum jodte hain: 5 galtiyan jo card wale khud karte hain (international usage OFF, INR chunna/DCC, 3.5% markup + GST, ATM cash advance, hotel block) aur ₹1 lakh pe ₹4,130 ka example.",
@@ -82,5 +83,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "old",
+ "priority_why": "Rating 6.9, sabse kamzor"
 }

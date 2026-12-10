@@ -1,10 +1,11 @@
 {
  "id": "2026-12-20-emi-bhari-loan-56181",
- "title": "₹3.24 lakh EMI bhari. Loan ghata sirf ₹56,181",
+ "title": "Saal bhar mein ₹3.24 lakh EMI bhari. Loan kitna ghata?",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "contradiction",
  "tags": [
+  "WARM",
   "Quiz",
   "Myth"
  ],
@@ -50,6 +51,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: ₹3.24 lakh EMI bhari. Loan ghata sirf:"
   }
  ],
  "review": {
@@ -72,5 +79,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "classic"
+ "look": "classic",
+ "priority": "warm",
+ "priority_why": "Quiz + repo hike ke baad home-loan wale interested"
 }

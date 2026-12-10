@@ -1,8 +1,119 @@
-{"tag":"FINE PRINT KA HISAAB • CREDIT CARD","look":"alert","category":"CARD","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Card fraud hua? Sirf ₹25,000 nahi, poora paisa.","big":"5 DIN","sub":"Shart: galti aapki nahi + 5 din mein report. 1 Jan 2027 se. Swipe karo."},
-{"type":"stat","title":"₹25,000 wala rule: jab galti aapki ho (OTP/PIN diya)","rows":[["Fraud ₹20,000 (Example)","₹17,000"],["Fraud ₹40,000 (Example)","₹25,000"],["Fraud ₹60,000 (Example)","₹0*"]],"note":"85% ya ₹25,000, jo kam ho. Sirf ₹50,000 tak ke loss pe, zindagi mein 1 baar, 1 Jan–31 Dec 2027 ke fraud. *Is scheme se nahi; bank chahe toh maaf kar sakta hai. RBI Directions 2026, para 76T."},
-{"type":"tip","n":1,"title":"Galti aapki nahi? Toh ₹25,000 ki limit nahi","body":"Bank ki galti ya bahar data leak: poora paisa wapas, ₹0 aapka nuksaan.","visual":{"kind":"check","items":[["Bank ki galti: poora wapas",true],["Leak + 5 din mein report: poora",true],["Leak + 5 din ke baad: bank policy",false]]},"pro":"OTP/PIN share karna ya fraud app download karna 'aapki galti' gina jaata hai."},
-{"type":"tip","n":2,"title":"Card fraud: 5 din mein 'shadow reversal'","body":"Report ke 5 din mein bank fraud amount ka temporary credit dega.","visual":{"kind":"compare","items":[["Credit milega","5 DIN",true],["Us pe interest","₹0",true]]},"pro":"Yeh credit kharch nahi kar sakte. Jaanch ke baad final faisla hoga."},
-{"type":"tip","n":3,"title":"Clock: 5 calendar din, weekend bhi gina","body":"Bank ko turant batao. ₹25,000 claim ke liye 1930 pe bhi report zaroori.","visual":{"kind":"check","items":[["Bank app / helpline pe report",true],["1930 ya cybercrime.gov.in",true],["'Monday ko dekhenge'",false]]},"pro":"Complaint number + screenshot save karo. Bank ka faisla max 45 din (videsh fraud: 60)."},
-{"type":"rules","title":"Card fraud ke 3 Golden Rules","rules":["OTP, PIN, CVV kabhi share mat karo","Fraud dikhe? 5 din ke andar report","Bill mein fraud? Shadow reversal maango"],"note":"Rule 1 Jan 2027 ya uske baad ke transactions pe lagega."},
-{"type":"cta","title":"Aapke card pe kabhi fraud hua?","body":"Comment karo: A) Haan, paisa wapas mila  B) Haan, nahi mila  C) Kabhi nahi","hisaab":"Galti aapki nahi + 5 din mein report = ₹0 nuksaan. ₹25,000 wala rule sirf OTP-galti ke liye, zindagi mein 1 baar."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • CREDIT CARD",
+ "look": "alert",
+ "category": "CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Card se paise kat gaye? Galti aapki nahi toh poora paisa wapas",
+   "big": "5 DIN",
+   "sub": "Shart: 5 din mein bank ko report karo. Naya RBI rule, 1 Jan 2027 se. Swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "₹25,000 wala rule: jab galti aapki ho (OTP/PIN diya)",
+   "rows": [
+    [
+     "Fraud ₹20,000 (Example)",
+     "₹17,000"
+    ],
+    [
+     "Fraud ₹40,000 (Example)",
+     "₹25,000"
+    ],
+    [
+     "Fraud ₹60,000 (Example)",
+     "₹0*"
+    ]
+   ],
+   "note": "85% ya ₹25,000, jo kam ho. Sirf ₹50,000 tak ke loss pe, zindagi mein 1 baar, 1 Jan–31 Dec 2027 ke fraud. *Is scheme se nahi; bank chahe toh maaf kar sakta hai. RBI Directions 2026, para 76T."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Galti aapki nahi? Toh ₹25,000 ki limit nahi",
+   "body": "Bank ki galti ya bahar data leak: poora paisa wapas, ₹0 aapka nuksaan.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Bank ki galti: poora wapas",
+      true
+     ],
+     [
+      "Leak + 5 din mein report: poora",
+      true
+     ],
+     [
+      "Leak + 5 din ke baad: bank policy",
+      false
+     ]
+    ]
+   },
+   "pro": "OTP/PIN share karna ya fraud app download karna 'aapki galti' gina jaata hai."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Card fraud: 5 din mein 'shadow reversal'",
+   "body": "Report ke 5 din mein bank fraud amount ka temporary credit dega.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Credit milega",
+      "5 DIN",
+      true
+     ],
+     [
+      "Us pe interest",
+      "₹0",
+      true
+     ]
+    ]
+   },
+   "pro": "Yeh credit kharch nahi kar sakte. Jaanch ke baad final faisla hoga."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Clock: 5 calendar din, weekend bhi gina",
+   "body": "Bank ko turant batao. ₹25,000 claim ke liye 1930 pe bhi report zaroori.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Bank app / helpline pe report",
+      true
+     ],
+     [
+      "1930 ya cybercrime.gov.in",
+      true
+     ],
+     [
+      "'Monday ko dekhenge'",
+      false
+     ]
+    ]
+   },
+   "pro": "Complaint number + screenshot save karo. Bank ka faisla max 45 din (videsh fraud: 60)."
+  },
+  {
+   "type": "rules",
+   "title": "Card fraud ke 3 Golden Rules",
+   "rules": [
+    "OTP, PIN, CVV kabhi share mat karo",
+    "Fraud dikhe? 5 din ke andar report",
+    "Bill mein fraud? Shadow reversal maango"
+   ],
+   "note": "Rule 1 Jan 2027 ya uske baad ke transactions pe lagega."
+  },
+  {
+   "type": "cta",
+   "title": "Aapke card pe kabhi fraud hua?",
+   "body": "Comment karo: A) Haan, paisa wapas mila  B) Haan, nahi mila  C) Kabhi nahi",
+   "hisaab": "Galti aapki nahi + 5 din mein report = ₹0 nuksaan. ₹25,000 wala rule sirf OTP-galti ke liye, zindagi mein 1 baar."
+  }
+ ]
+}

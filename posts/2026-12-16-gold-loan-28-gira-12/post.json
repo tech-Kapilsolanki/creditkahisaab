@@ -1,10 +1,11 @@
 {
  "id": "2026-12-16-gold-loan-28-gira-12",
- "title": "Gold 28% gira. Aapka gold loan kab khatre mein?",
+ "title": "Ghar ka gold girvi rakha hai? Bhav 28% gir gaya",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "loss",
  "tags": [
+  "🔥 HOT",
   "Fine Print"
  ],
  "why": "Top content says \"Gold gira → margin call / auction ho sakta hai, max LTV mat lo, part pay karo.\" We add: apna danger % nikaalne ka formula, bullet loan ka LTV byaaj samet ginta hai (22% vs 12% cushion), aur auction/release ke haq numbers ke saath (90% reserve, 2 akhbaar, 7 working din, ₹5,000/din).",
@@ -49,6 +50,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Gold 28% gira. Aapka gold loan kab khatre mein?"
   }
  ],
  "review": {
@@ -71,5 +78,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "document"
+ "look": "document",
+ "priority": "hot",
+ "priority_why": "Gold crash + auction news abhi; bhav badla toh post se pehle check karo"
 }

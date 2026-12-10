@@ -1,8 +1,141 @@
-{"tag":"FINE PRINT KA HISAAB • RULE CHANGE","look":"alert","category":"CARD","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Ek button se sab payment band? Poora sach nahi","big":"2027?","sub":"Abhi sirf RBI draft (proposed 1 July 2027). Card switch aaj aapke haath."},
-{"type":"stat","title":"RBI draft, 23 Nov 2026: kya proposed hai","rows":[["Stop Switch","Naye debit band"],["Har channel on/off + limit","Proposed"],["Trusted Person approval","1 ghanta"],["Public comments","14 Dec 2026 tak"],["Proposed start","1 July 2027"]],"note":"Draft hai, final nahi. Bank pehle bhi de sakta hai. Source: RBI PR 2026-2027/1548."},
-{"type":"tip","n":1,"title":"Stop Switch dabaya, phir bhi ye katega","body":"Draft: chal raha autopay, standing instruction, EMI, bank charges bahar.","visual":{"kind":"check","items":[["Naya UPI / card / transfer: band",true],["Chal raha autopay / SI: katega",false],["Loan EMI, bank charges: katega",false]]},"pro":"Anjaan autopay ya mandate dikhe toh alag se cancel karo. Stop Switch se paise aana (credit) band nahi hota."},
-{"type":"tip","n":2,"title":"Trusted Person: UPI pe laagu nahi","body":"Aapki khud ki set limit se upar ka bank transfer: 1 ghante mein approve, warna reject.","visual":{"kind":"check","items":[["Bank transfer, limit se upar",true],["UPI payment",false],["Dukaan / merchant payment",false]]},"pro":"Optional hai, 24 ghante baad active. Trusted person balance nahi dekh sakta, na paisa bhej sakta."},
-{"type":"tip","n":3,"title":"Card ka on/off switch 2020 se hai","body":"RBI circular (15 Jan 2020): card ka online, international, contactless on/off + limit.","visual":{"kind":"compare","items":[["Stop Switch","2027?",false],["Card controls","AAJ",true]]},"pro":"Debit aur credit dono cards pe, 24x7: bank app, net banking, ATM ya IVR. Menu ka naam bank ke hisaab se alag."},
-{"type":"tip","n":4,"title":"Aaj ka 5 minute ka kaam","body":"Stop Switch ka intezaar mat karo. Ye sab abhi ho sakta hai:","visual":{"kind":"check","items":[["Use nahi? International off",true],["Contactless off (agar use nahi)",true],["Online limit set (Example ₹10,000)",true]]},"pro":"Phone chori? Bank helpline pe UPI/net banking/card block, SIM block, sancharsaathi.gov.in pe IMEI block, 1930."},
-{"type":"cta","title":"Aapne card ka international switch kabhi band kiya?","body":"Comment karo: A) Haan, sab set  B) Pata hi nahi tha  C) Aaj karunga","hisaab":"Stop Switch abhi sirf RBI draft (proposed 1 July 2027). Draft ke hisaab se autopay/EMI tab bhi katenge. Card on/off + limit aaj hi set karo: RBI rule, 2020 se."}]}
+{
+ "tag": "FINE PRINT KA HISAAB • RULE CHANGE",
+ "look": "alert",
+ "category": "CARD",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "WhatsApp pe 'RBI Stop Switch' ka forward aaya? Abhi lagu nahi",
+   "big": "DRAFT",
+   "sub": "Proposed 1 July 2027. Tab bhi autopay aur EMI katenge. Aaj kya kar sakte ho, swipe karo."
+  },
+  {
+   "type": "stat",
+   "title": "RBI draft, 23 Nov 2026: kya proposed hai",
+   "rows": [
+    [
+     "Stop Switch",
+     "Naye debit band"
+    ],
+    [
+     "Har channel on/off + limit",
+     "Proposed"
+    ],
+    [
+     "Trusted Person approval",
+     "1 ghanta"
+    ],
+    [
+     "Public comments",
+     "14 Dec 2026 tak"
+    ],
+    [
+     "Proposed start",
+     "1 July 2027"
+    ]
+   ],
+   "note": "Draft hai, final nahi. Bank pehle bhi de sakta hai. Source: RBI PR 2026-2027/1548."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Stop Switch dabaya, phir bhi ye katega",
+   "body": "Draft: chal raha autopay, standing instruction, EMI, bank charges bahar.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Naya UPI / card / transfer: band",
+      true
+     ],
+     [
+      "Chal raha autopay / SI: katega",
+      false
+     ],
+     [
+      "Loan EMI, bank charges: katega",
+      false
+     ]
+    ]
+   },
+   "pro": "Anjaan autopay ya mandate dikhe toh alag se cancel karo. Stop Switch se paise aana (credit) band nahi hota."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Trusted Person: UPI pe laagu nahi",
+   "body": "Aapki khud ki set limit se upar ka bank transfer: 1 ghante mein approve, warna reject.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Bank transfer, limit se upar",
+      true
+     ],
+     [
+      "UPI payment",
+      false
+     ],
+     [
+      "Dukaan / merchant payment",
+      false
+     ]
+    ]
+   },
+   "pro": "Optional hai, 24 ghante baad active. Trusted person balance nahi dekh sakta, na paisa bhej sakta."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Card ka on/off switch 2020 se hai",
+   "body": "RBI circular (15 Jan 2020): card ka online, international, contactless on/off + limit.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Stop Switch",
+      "2027?",
+      false
+     ],
+     [
+      "Card controls",
+      "AAJ",
+      true
+     ]
+    ]
+   },
+   "pro": "Debit aur credit dono cards pe, 24x7: bank app, net banking, ATM ya IVR. Menu ka naam bank ke hisaab se alag."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Aaj ka 5 minute ka kaam",
+   "body": "Stop Switch ka intezaar mat karo. Ye sab abhi ho sakta hai:",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Use nahi? International off",
+      true
+     ],
+     [
+      "Contactless off (agar use nahi)",
+      true
+     ],
+     [
+      "Online limit set (Example ₹10,000)",
+      true
+     ]
+    ]
+   },
+   "pro": "Phone chori? Bank helpline pe UPI/net banking/card block, SIM block, sancharsaathi.gov.in pe IMEI block, 1930."
+  },
+  {
+   "type": "cta",
+   "title": "Aapne card ka international switch kabhi band kiya?",
+   "body": "Comment karo: A) Haan, sab set  B) Pata hi nahi tha  C) Aaj karunga",
+   "hisaab": "Stop Switch abhi sirf RBI draft (proposed 1 July 2027). Draft ke hisaab se autopay/EMI tab bhi katenge. Card on/off + limit aaj hi set karo: RBI rule, 2020 se."
+  }
+ ]
+}

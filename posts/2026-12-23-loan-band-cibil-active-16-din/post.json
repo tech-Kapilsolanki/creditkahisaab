@@ -1,10 +1,11 @@
 {
  "id": "2026-12-23-loan-band-cibil-active-16-din",
- "title": "Loan band, phir bhi CIBIL mein 'Active'?",
+ "title": "Loan chuka diya, phir bhi CIBIL mein 'Active' dikh raha?",
  "pillar": "CIBIL",
  "category": "CIBIL",
  "hook_type": "contradiction",
  "tags": [
+  "WARM",
   "Template"
  ],
  "why": "Top content says \"Loan band karne ke baad CIBIL update mein 30-45 din lagte hain, CIBIL site pe dispute karo.\" We add: 1 Jul 2026 se mahine mein 4 report, worst case ~16 din ka hisaab, bank ko copy-ready email (ALL CICs, 21 din, likhit wajah), aur escalation ka order.",
@@ -42,7 +43,7 @@
   "08.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-23T19:30:00+05:30",
+ "suggested_at": "2026-12-21T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -53,6 +54,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Loan band, phir bhi CIBIL mein 'Active'?"
   }
  ],
  "review": {
@@ -75,5 +82,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "paper"
+ "look": "paper",
+ "priority": "warm",
+ "priority_why": "Rating 8.1, template + common dard"
 }

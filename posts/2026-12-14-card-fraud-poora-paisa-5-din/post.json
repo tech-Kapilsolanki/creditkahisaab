@@ -1,10 +1,11 @@
 {
  "id": "2026-12-14-card-fraud-poora-paisa-5-din",
- "title": "Card fraud hua? Sirf ₹25,000 nahi, poora paisa.",
+ "title": "Card se paise kat gaye? Galti aapki nahi toh poora paisa wapas",
  "pillar": "CARDS",
  "category": "CARD",
  "hook_type": "contradiction",
  "tags": [
+  "🔥 HOT",
   "Fine Print",
   "Rule change"
  ],
@@ -49,6 +50,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Card fraud hua? Sirf ₹25,000 nahi, poora paisa."
   }
  ],
  "review": {
@@ -71,5 +78,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "alert"
+ "look": "alert",
+ "priority": "hot",
+ "priority_why": "Naya rule 1 Jan 2027 se; ₹25,000 wali reels trend par"
 }

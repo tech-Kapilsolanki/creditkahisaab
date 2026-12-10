@@ -1,10 +1,11 @@
 {
  "id": "2026-12-19-settled-vs-closed-40000",
- "title": "Bank ne ₹40,000 maaf kiye? Report pe likha gaya: SETTLED",
+ "title": "Loan settle karke ₹40,000 bachaye? CIBIL pe daag lag gaya",
  "pillar": "CIBIL",
  "category": "CIBIL",
  "hook_type": "contradiction",
  "tags": [
+  "WARM",
   "Myth"
  ],
  "why": "Top content says \"settlement se score girta hai; baad mein waived amount bharke No Dues lo.\" We add: RBI cooling period (wahi bank kam se kam 12 mahine naya loan nahi, para 96), 'Closed' apne aap nahi hota (likhit amount + NOC + dispute), aur settle karna pade toh letter pehle, payment baad mein.",
@@ -49,6 +50,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Bank ne ₹40,000 maaf kiye? Report pe likha gaya:"
   }
  ],
  "review": {
@@ -71,5 +78,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel"
+ "look": "pastel",
+ "priority": "warm",
+ "priority_why": "High-search topic, RBI 12-mahine rule naya angle"
 }

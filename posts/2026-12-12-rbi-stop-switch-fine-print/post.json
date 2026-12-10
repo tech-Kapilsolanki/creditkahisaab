@@ -1,10 +1,11 @@
 {
  "id": "2026-12-12-rbi-stop-switch-fine-print",
- "title": "Ek button se sab payment band? Poora sach nahi",
+ "title": "WhatsApp pe 'RBI Stop Switch' ka forward aaya? Abhi lagu nahi",
  "pillar": "CARDS",
  "category": "CARD",
  "hook_type": "myth",
  "tags": [
+  "🔥 HOT",
   "Rule change",
   "Fine Print"
  ],
@@ -44,6 +45,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Ek button se sab payment band? Poora sach nahi"
   }
  ],
  "review": {
@@ -66,5 +73,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "alert"
+ "look": "alert",
+ "priority": "hot",
+ "priority_why": "RBI draft pe comments 14 Dec tak; forwards abhi chal rahe"
 }

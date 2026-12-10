@@ -1,6 +1,6 @@
 {
  "id": "2026-11-29-cibil-dispute-100-roz",
- "title": "CIBIL galti 30 din mein theek nahi? Roz ₹100 aapke",
+ "title": "CIBIL mein galti 30 din se theek nahi? Har din ₹100 aapke",
  "pillar": "CIBIL",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-28T19:30:00+05:30",
+ "suggested_at": "2026-12-24T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -33,10 +33,17 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-11-29T19:30:00+05:30 beet gaya tha, naya 2026-12-28"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: CIBIL galti 30 din mein theek nahi? Roz ₹100 aapke"
   }
  ],
  "category": "CIBIL",
  "tags": [
+  "WARM",
   "Fine Print"
  ],
  "why": "Top content (reels) kehta hai: 'CIBIL galti 30 din mein theek nahi hui toh ₹100 roz milega.' Hum jodte hain: paisa sirf form mein diye account/UPI pe aata hai, reject hone pe bhi deri ka paisa milta hai, kin cases mein nahi milta, aur ₹1,500 ka example.",
@@ -82,5 +89,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "warm",
+ "priority_why": "Rating 8.2, '₹100 roz' trend"
 }

@@ -1,6 +1,6 @@
 {
  "id": "2026-12-01-card-band-500-roz",
- "title": "Bank card band nahi kar raha? Roz ₹500 aapke",
+ "title": "Card band karne bola, bank tal raha hai? Roz ₹500 aapke",
  "pillar": "CARDS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-29T19:30:00+05:30",
+ "suggested_at": "2026-12-25T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -33,10 +33,17 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-12-01T19:30:00+05:30 beet gaya tha, naya 2026-12-29"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Bank card band nahi kar raha? Roz ₹500 aapke"
   }
  ],
  "category": "CARD",
  "tags": [
+  "WARM",
   "Fine Print"
  ],
  "why": "Top content kehta hai: 'Card 7 din mein band nahi kiya toh ₹500 roz.' Hum jodte hain: ye tabhi milta hai jab dues ₹0 ho, bank letter bhejne ki zid nahi kar sakta, unused card bank khud band kar sakta hai, aur ek card band karne se utilisation 15% se 30% ho jaata hai.",
@@ -82,5 +89,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "warm",
+ "priority_why": "Rating 8.0, aapka haq wala post"
 }

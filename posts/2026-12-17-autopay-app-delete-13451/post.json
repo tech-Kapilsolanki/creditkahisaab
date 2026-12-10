@@ -1,10 +1,11 @@
 {
  "id": "2026-12-17-autopay-app-delete-13451",
- "title": "App delete kiya. Autopay phir bhi chalu?",
+ "title": "OTT app delete kar diya, par paise ab bhi kat rahe?",
  "pillar": "BUDGETING",
  "category": "BUDGET",
  "hook_type": "contradiction",
  "tags": [
+  "WARM",
   "Fine Print"
  ],
  "why": "Top content says \"saare subscriptions list karo, jo use nahi karte cancel karo, har 3 mahine audit karo.\" We add: RBI E-mandate Framework 2026 ki fine print (24 ghante pehle alert + ek debit ya poora mandate opt-out), chhote debit bina OTP kyun nikalte hain (₹15,000 line), \"app delete ≠ cancel\", 12 mahine ki statement, aur loan EMI mandate ko subscription na samajhne ki warning.",
@@ -53,6 +54,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: App delete kiya. Autopay phir bhi chalu?"
   }
  ],
  "review": {
@@ -75,5 +82,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel"
+ "look": "pastel",
+ "priority": "warm",
+ "priority_why": "Dec = saal ka budget clean-up; sabse relatable"
 }

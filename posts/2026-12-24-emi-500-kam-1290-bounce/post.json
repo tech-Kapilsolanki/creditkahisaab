@@ -1,10 +1,11 @@
 {
  "id": "2026-12-24-emi-500-kam-1290-bounce",
- "title": "EMI ke liye ₹500 kam? Kat sakte hain ₹1,290.",
+ "title": "₹500 kam pade, EMI bounce. Charge lag sakta ₹1,290",
  "pillar": "BUDGETING",
  "category": "BUDGET",
  "hook_type": "loss",
  "tags": [
+  "WARM",
   "Fine Print"
  ],
  "why": "Top content says \"EMI bounce charge ₹250–₹1,500, balance rakho; 2–3 bank accounts rakho, bills alag.\" We add: ek ₹500 ki kami pe bank + lender + penal ka stacked bill (₹1,290+), khaali/lean bills account ka ulta hisaab, aur buffer formula (saare auto-debit + 10%).",
@@ -38,7 +39,7 @@
   "08.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-24T19:30:00+05:30",
+ "suggested_at": "2026-12-22T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -49,6 +50,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: EMI ke liye ₹500 kam? Kat sakte hain ₹1,290."
   }
  ],
  "review": {
@@ -71,5 +78,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel"
+ "look": "pastel",
+ "priority": "warm",
+ "priority_why": "Salary-gap wale sabko lagta hai"
 }

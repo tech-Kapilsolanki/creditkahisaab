@@ -1,9 +1,133 @@
-{"tag":"MYTH KA HISAAB • LOANS","look":"classic","category":"LOAN","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"₹3.24 lakh EMI bhari. Loan ghata sirf:","big":"₹56,181","sub":"Example: ₹30 lakh home loan, 20 saal, 9%. Quiz andar hai. Swipe karo."},
-{"type":"tip","n":1,"title":"Pehli EMI ka asli hisaab","body":"₹26,992 ki EMI mein ₹22,500 interest. Loan ghata sirf ₹4,492.","visual":{"kind":"bar","label":"EMI ka loan-wala hissa (Example)","value":17,"max":100,"ok":false,"value_label":"17%"},"pro":"Interest poore baaki loan pe lagta hai: ₹30 lakh × 9% ÷ 12 = ₹22,500 har mahine shuru mein."},
-{"type":"stat","title":"GUESS KARO: 10 saal (120 EMI) ke baad kitna loan baaki?","rows":[["A","₹10 lakh"],["B","₹15 lakh"],["C","₹21 lakh"]],"note":"Comment mein A / B / C likho, phir swipe karo. Example: ₹30 lakh, 20 saal, 9% (rate same maana)."},
-{"type":"stat","title":"Jawab: C. Aadha tenure, par 71% loan baaki","rows":[["10 saal mein bhara","₹32.39 lakh"],["Usme interest","₹23.70 lakh"],["Loan ghata sirf","₹8.69 lakh"],["Abhi bhi baaki","₹21.31 lakh"]],"note":"Myth: 'aadhi EMI = aadha loan khatam'. Sach: pehle 10 saal mein sirf 29% loan ghata (Example)."},
-{"type":"tip","n":2,"title":"Rate badha, EMI same rakhi?","body":"Example: ₹30 lakh, 8.5% se 9% hua, EMI ₹26,035 same. Saal 1 mein loan ghata:","visual":{"kind":"compare","items":[["8.5% pe","₹59,707",true],["9%, EMI same","₹44,211",false]]},"pro":"Pehle saal 26% kam loan ghatega, tenure lamba hoga. Repo 4 Dec ko 6% hua: bank ka message padho."},
-{"type":"tip","n":3,"title":"Yeh number bank ko batana padta hai","body":"RBI rule: floating-rate EMI loan pe har quarter ke end mein statement.","visual":{"kind":"check","items":[["Ab tak principal + interest",true],["Kitni EMI baaki",true],["Saalana rate / APR",true]]},"pro":"Statement nahi mila? Bank se maango. RBI circular 18 Aug 2023 (reset of floating rate)."},
-{"type":"rules","title":"Home loan ke 3 Golden Rules","rules":["Har quarter baaki loan khud check karo","Rate badhe toh EMI vs tenure khud chuno","Prepay jitna jaldi, utna zyada interest bachta"],"note":"Prepay se pehle emergency fund aur mehnga karz (card) pehle. Floating-rate, non-business personal loan (1 Jan 2026 se sanction/renew): prepayment charge nahi (RBI)."},
-{"type":"cta","title":"Aapke loan ka kitna hissa abhi baaki hai?","body":"Comment karo: A) 75% se zyada  B) 50-75%  C) 50% se kam. Statement dekh ke batao!","hisaab":"10 saal EMI = sirf 29% loan khatam (Example ₹30 lakh, 9%). Quarterly statement check karo."}]}
+{
+ "tag": "MYTH KA HISAAB • LOANS",
+ "look": "classic",
+ "category": "LOAN",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Saal bhar mein ₹3.24 lakh EMI bhari. Loan kitna ghata?",
+   "big": "₹56,181",
+   "sub": "Sirf itna! Example: ₹30 lakh home loan, 20 saal, 9%. Quiz andar hai, swipe karo."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Pehli EMI ka asli hisaab",
+   "body": "₹26,992 ki EMI mein ₹22,500 interest. Loan ghata sirf ₹4,492.",
+   "visual": {
+    "kind": "bar",
+    "label": "EMI ka loan-wala hissa (Example)",
+    "value": 17,
+    "max": 100,
+    "ok": false,
+    "value_label": "17%"
+   },
+   "pro": "Interest poore baaki loan pe lagta hai: ₹30 lakh × 9% ÷ 12 = ₹22,500 har mahine shuru mein."
+  },
+  {
+   "type": "stat",
+   "title": "GUESS KARO: 10 saal (120 EMI) ke baad kitna loan baaki?",
+   "rows": [
+    [
+     "A",
+     "₹10 lakh"
+    ],
+    [
+     "B",
+     "₹15 lakh"
+    ],
+    [
+     "C",
+     "₹21 lakh"
+    ]
+   ],
+   "note": "Comment mein A / B / C likho, phir swipe karo. Example: ₹30 lakh, 20 saal, 9% (rate same maana)."
+  },
+  {
+   "type": "stat",
+   "title": "Jawab: C. Aadha tenure, par 71% loan baaki",
+   "rows": [
+    [
+     "10 saal mein bhara",
+     "₹32.39 lakh"
+    ],
+    [
+     "Usme interest",
+     "₹23.70 lakh"
+    ],
+    [
+     "Loan ghata sirf",
+     "₹8.69 lakh"
+    ],
+    [
+     "Abhi bhi baaki",
+     "₹21.31 lakh"
+    ]
+   ],
+   "note": "Myth: 'aadhi EMI = aadha loan khatam'. Sach: pehle 10 saal mein sirf 29% loan ghata (Example)."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Rate badha, EMI same rakhi?",
+   "body": "Example: ₹30 lakh, 8.5% se 9% hua, EMI ₹26,035 same. Saal 1 mein loan ghata:",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "8.5% pe",
+      "₹59,707",
+      true
+     ],
+     [
+      "9%, EMI same",
+      "₹44,211",
+      false
+     ]
+    ]
+   },
+   "pro": "Pehle saal 26% kam loan ghatega, tenure lamba hoga. Repo 4 Dec ko 6% hua: bank ka message padho."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Yeh number bank ko batana padta hai",
+   "body": "RBI rule: floating-rate EMI loan pe har quarter ke end mein statement.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Ab tak principal + interest",
+      true
+     ],
+     [
+      "Kitni EMI baaki",
+      true
+     ],
+     [
+      "Saalana rate / APR",
+      true
+     ]
+    ]
+   },
+   "pro": "Statement nahi mila? Bank se maango. RBI circular 18 Aug 2023 (reset of floating rate)."
+  },
+  {
+   "type": "rules",
+   "title": "Home loan ke 3 Golden Rules",
+   "rules": [
+    "Har quarter baaki loan khud check karo",
+    "Rate badhe toh EMI vs tenure khud chuno",
+    "Prepay jitna jaldi, utna zyada interest bachta"
+   ],
+   "note": "Prepay se pehle emergency fund aur mehnga karz (card) pehle. Floating-rate, non-business personal loan (1 Jan 2026 se sanction/renew): prepayment charge nahi (RBI)."
+  },
+  {
+   "type": "cta",
+   "title": "Aapke loan ka kitna hissa abhi baaki hai?",
+   "body": "Comment karo: A) 75% se zyada  B) 50-75%  C) 50% se kam. Statement dekh ke batao!",
+   "hisaab": "10 saal EMI = sirf 29% loan khatam (Example ₹30 lakh, 9%). Quarterly statement check karo."
+  }
+ ]
+}

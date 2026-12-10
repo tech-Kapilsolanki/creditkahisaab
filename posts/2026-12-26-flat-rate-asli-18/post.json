@@ -1,10 +1,11 @@
 {
  "id": "2026-12-26-flat-rate-asli-18",
- "title": "'10% flat' loan ka asli rate?",
+ "title": "Dealer ne bola '10% flat byaaj'? Asli rate lagbhag 18%",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "contradiction",
  "tags": [
+  "OLD",
   "Quiz",
   "Myth"
  ],
@@ -34,7 +35,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-26T19:30:00+05:30",
+ "suggested_at": "2026-12-29T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -45,6 +46,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: '10% flat' loan ka asli rate?"
   }
  ],
  "review": {
@@ -67,5 +74,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "paper"
+ "look": "paper",
+ "priority": "old",
+ "priority_why": "Evergreen quiz"
 }

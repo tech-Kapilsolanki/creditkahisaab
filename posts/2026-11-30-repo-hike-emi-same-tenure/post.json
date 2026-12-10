@@ -1,6 +1,6 @@
 {
  "id": "2026-11-30-repo-hike-emi-same-tenure",
- "title": "Home loan EMI nahi badhi? Asli jhatka",
+ "title": "Home loan EMI same hai? Khush mat ho, 12 EMI badh gayi",
  "pillar": "LOANS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -43,10 +43,17 @@
    "at": "2026-12-11T00:15+05:30",
    "event": "changes_applied",
    "by": "auto"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Home loan EMI nahi badhi? Asli jhatka"
   }
  ],
  "category": "LOAN",
  "tags": [
+  "OLD",
   "Fine Print",
   "Quiz"
  ],
@@ -239,5 +246,7 @@
     "(Gemini) Slide 4 ke pro tip box mein font size thoda bada karein - design engine change: Claude chat mein karega"
    ]
   }
- ]
+ ],
+ "priority": "old",
+ "priority_why": "Naye 'Repo 6%' post ne isse cover kar liya: skip karna theek"
 }

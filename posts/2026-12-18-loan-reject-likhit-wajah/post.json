@@ -1,10 +1,11 @@
 {
  "id": "2026-12-18-loan-reject-likhit-wajah",
- "title": "Loan reject? Bank ko wajah likh ke deni hogi.",
+ "title": "Bank ne loan reject karke bas 'policy' bola?",
  "pillar": "CIBIL",
  "category": "CIBIL",
  "hook_type": "owed",
  "tags": [
+  "WARM",
   "Template"
  ],
  "why": "Top content says \"CIBIL check karo, 3 mahine ruko, EMI kam karo, har jagah apply mat karo.\" We add: RBI rule ki bank ko reject ki main wajah likhit mein deni hai (loan + credit card, para 331), ready email, NBFC caveat, aur RB-IOS 2026 timeline (30 din, phir 90 din).",
@@ -53,6 +54,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Loan reject? Bank ko wajah likh ke deni hogi."
   }
  ],
  "review": {
@@ -75,5 +82,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "paper"
+ "look": "paper",
+ "priority": "warm",
+ "priority_why": "Template post, saves zyada"
 }

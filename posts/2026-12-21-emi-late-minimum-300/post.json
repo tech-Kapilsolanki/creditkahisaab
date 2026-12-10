@@ -1,10 +1,11 @@
 {
  "id": "2026-12-21-emi-late-minimum-300",
- "title": "EMI 5 din late: ₹11 nahi, ₹300 laga.",
+ "title": "Salary late aayi, EMI 5 din late. Byaaj ₹11, charge ₹300!",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "contradiction",
  "tags": [
+  "OLD",
   "Fine Print"
  ],
  "why": "Top content says \"RBI ne penal interest band kiya, ab sirf penal charge, compounding nahi.\" We add: ek asli bank schedule ka 'minimum ₹300 per instance' clause (₹10.96 vs ₹300), penal charge pe GST payable nahi (CBIC 245/02/2025), aur KFS + har reminder mein disclosure ka haq.",
@@ -45,7 +46,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-21T19:30:00+05:30",
+ "suggested_at": "2026-12-26T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -56,6 +57,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: EMI 5 din late: ₹11 nahi, ₹300 laga."
   }
  ],
  "review": {
@@ -78,5 +85,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "document"
+ "look": "document",
+ "priority": "old",
+ "priority_why": "Evergreen fine print"
 }

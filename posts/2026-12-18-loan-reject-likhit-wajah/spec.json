@@ -1,9 +1,127 @@
-{"tag":"TEMPLATE KA HISAAB • CIBIL","look":"paper","category":"CIBIL","slides":[
-{"type":"cover","kicker":"CREDIT KA HISAAB","title":"Loan reject? Bank ko wajah likh ke deni hogi.","big":"WAJAH","sub":"Credit card pe bhi. Copy karne wala email andar. Swipe karo."},
-{"type":"tip","n":1,"title":"RBI ka niyam: wajah likhit mein","body":"Loan ho ya credit card, bank ko reject ki main wajah likh ke batani hai.","visual":{"kind":"compare","items":[["Bank bole","\"Policy\"",false],["RBI bole","Likhit",true]]},"pro":"Yeh niyam banks ka hai (RBI para 331). NBFC/app loan pe bhi email se maango."},
-{"type":"tip","n":2,"title":"Turant dusri jagah apply mat karo","body":"Har application pe lender report check karta hai = report mein enquiry.","visual":{"kind":"check","items":[["1 hafte mein 4 jagah apply",false],["Pehle wajah jaano",true],["Wajah theek karo, phir apply",true]]},"pro":"CIBIL ke mutabik kam samay mein baar-baar enquiry score pe asar daal sakti hai."},
-{"type":"stat","title":"Wajah mili, toh agla step saaf","rows":[["Score kam","Report dekho"],["Report mein galti","Dispute karo"],["EMI bahut zyada","Karz ghatao"],["Income proof kam","Papers do"]],"note":"Example wajah. Asli wajah aapke bank ke letter/email mein hogi."},
-{"type":"template","title":"Copy karo: bank ko email","to":"Bank ke grievance email / customer care pe bhejo:","message":"Subject: Request for reasons - rejected application\nApplication no. XXXX dated DD/MM/YYYY (loan / credit card).\nMy application has been rejected. As per RBI Directions, please share the main reason(s) for rejection in writing.\nIf the decision used my credit report, please mention which credit bureau.\nName: ________   Mobile: XXXXXXXXXX","pro":"Email ka screenshot aur date sambhaal ke rakho."},
-{"type":"tip","n":3,"title":"Jawab nahi aaya? 30 din, phir RBI","body":"30 din mein reply nahi, ya jawab theek nahi: cms.rbi.org.in pe complaint karo.","visual":{"kind":"compare","items":[["Bank ko email","Din 0",true],["RBI complaint","Din 30+",true]]},"pro":"Example: 10 Dec ko email, 9 Jan tak reply nahi? Agle 90 din, yaani 9 Apr 2027 tak RBI complaint."},
-{"type":"rules","title":"Reject ke baad 3 Golden Rules","rules":["Pehle likhit wajah maango","Wajah theek karo, tab apply","Ek saath kai jagah apply mat karo"]},
-{"type":"cta","title":"Aapka loan/card kabhi reject hua?","body":"Comment karo: A) Wajah batayi  B) Sirf \"policy\" bola  C) Kuch nahi bataya. Email chahiye toh TEMPLATE likho.","hisaab":"Bank ne loan/card reject kiya? Likhit wajah maango, phir hi dobara apply."}]}
+{
+ "tag": "TEMPLATE KA HISAAB • CIBIL",
+ "look": "paper",
+ "category": "CIBIL",
+ "slides": [
+  {
+   "type": "cover",
+   "kicker": "CREDIT KA HISAAB",
+   "title": "Bank ne loan reject karke bas 'policy' bola?",
+   "big": "WAJAH",
+   "sub": "RBI rule: reject ki wajah likh ke deni hogi. Credit card pe bhi. Copy karne wala email andar. Swipe."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "RBI ka niyam: wajah likhit mein",
+   "body": "Loan ho ya credit card, bank ko reject ki main wajah likh ke batani hai.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Bank bole",
+      "\"Policy\"",
+      false
+     ],
+     [
+      "RBI bole",
+      "Likhit",
+      true
+     ]
+    ]
+   },
+   "pro": "Yeh niyam banks ka hai (RBI para 331). NBFC/app loan pe bhi email se maango."
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Turant dusri jagah apply mat karo",
+   "body": "Har application pe lender report check karta hai = report mein enquiry.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "1 hafte mein 4 jagah apply",
+      false
+     ],
+     [
+      "Pehle wajah jaano",
+      true
+     ],
+     [
+      "Wajah theek karo, phir apply",
+      true
+     ]
+    ]
+   },
+   "pro": "CIBIL ke mutabik kam samay mein baar-baar enquiry score pe asar daal sakti hai."
+  },
+  {
+   "type": "stat",
+   "title": "Wajah mili, toh agla step saaf",
+   "rows": [
+    [
+     "Score kam",
+     "Report dekho"
+    ],
+    [
+     "Report mein galti",
+     "Dispute karo"
+    ],
+    [
+     "EMI bahut zyada",
+     "Karz ghatao"
+    ],
+    [
+     "Income proof kam",
+     "Papers do"
+    ]
+   ],
+   "note": "Example wajah. Asli wajah aapke bank ke letter/email mein hogi."
+  },
+  {
+   "type": "template",
+   "title": "Copy karo: bank ko email",
+   "to": "Bank ke grievance email / customer care pe bhejo:",
+   "message": "Subject: Request for reasons - rejected application\nApplication no. XXXX dated DD/MM/YYYY (loan / credit card).\nMy application has been rejected. As per RBI Directions, please share the main reason(s) for rejection in writing.\nIf the decision used my credit report, please mention which credit bureau.\nName: ________   Mobile: XXXXXXXXXX",
+   "pro": "Email ka screenshot aur date sambhaal ke rakho."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Jawab nahi aaya? 30 din, phir RBI",
+   "body": "30 din mein reply nahi, ya jawab theek nahi: cms.rbi.org.in pe complaint karo.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Bank ko email",
+      "Din 0",
+      true
+     ],
+     [
+      "RBI complaint",
+      "Din 30+",
+      true
+     ]
+    ]
+   },
+   "pro": "Example: 10 Dec ko email, 9 Jan tak reply nahi? Agle 90 din, yaani 9 Apr 2027 tak RBI complaint."
+  },
+  {
+   "type": "rules",
+   "title": "Reject ke baad 3 Golden Rules",
+   "rules": [
+    "Pehle likhit wajah maango",
+    "Wajah theek karo, tab apply",
+    "Ek saath kai jagah apply mat karo"
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Aapka loan/card kabhi reject hua?",
+   "body": "Comment karo: A) Wajah batayi  B) Sirf \"policy\" bola  C) Kuch nahi bataya. Email chahiye toh TEMPLATE likho.",
+   "hisaab": "Bank ne loan/card reject kiya? Likhit wajah maango, phir hi dobara apply."
+  }
+ ]
+}

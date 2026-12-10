@@ -1,10 +1,11 @@
 {
  "id": "2026-12-22-card-rent-3540-fee",
- "title": "Card se rent? Saal ka ₹3,540 sirf bank fee.",
+ "title": "Credit card se rent bharte ho? Saal ka ₹3,540 fee mein gaya",
  "pillar": "CARDS",
  "category": "CARD",
  "hook_type": "loss",
  "tags": [
+  "OLD",
   "Fine Print"
  ],
  "why": "Top content says \"Rent card se bharo: 45–50 din interest-free + rewards\" ya \"Mat bharo, 1% fee lagti hai.\" We add: fee ko saalana rate mein badla jo tareekh pe depend karta hai (~19% vs ~9%), har bank ka rent fee structure MITC se (HDFC, SBI Card, RBL), aur rent waiver/milestone mein na ginne ki fine print.",
@@ -41,7 +42,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-22T19:30:00+05:30",
+ "suggested_at": "2026-12-27T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -52,6 +53,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Card se rent? Saal ka ₹3,540 sirf bank fee."
   }
  ],
  "review": {
@@ -74,5 +81,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel"
+ "look": "pastel",
+ "priority": "old",
+ "priority_why": "Evergreen; card se rent wale kam log"
 }

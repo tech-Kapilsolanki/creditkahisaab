@@ -1,10 +1,11 @@
 {
  "id": "2026-12-15-repo-6-emi-kab",
- "title": "Repo 6% hua. ₹30 lakh loan ki EMI kab badhegi?",
+ "title": "Home loan wale dhyan do: EMI ₹957 badhegi, par kab?",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "deadline",
  "tags": [
+  "🔥 HOT",
   "Rule change",
   "Fine Print"
  ],
@@ -54,6 +55,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Repo 6% hua. ₹30 lakh loan ki EMI kab badhegi?"
   }
  ],
  "review": {
@@ -76,5 +83,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "alert"
+ "look": "alert",
+ "priority": "hot",
+ "priority_why": "Repo hike ki news taaza; EBLR reset 3 mahine mein"
 }

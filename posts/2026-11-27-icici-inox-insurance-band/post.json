@@ -1,6 +1,6 @@
 {
  "id": "2026-11-27-icici-inox-insurance-band",
- "title": "ICICI card hai? 15 Dec se ye 2 cheezein band",
+ "title": "ICICI card walo, 15 Dec se movie offer aur insurance band",
  "pillar": "NEWS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -34,10 +34,17 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-11-27T13:00:00+05:30 beet gaya tha, naya 2026-12-11"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: ICICI card hai? 15 Dec se ye 2 cheezein band"
   }
  ],
  "category": "CARD",
  "tags": [
+  "🔥 HOT",
   "News"
  ],
  "why": "Card Radar ne 26 Nov subah ICICI ka official notice pakda. Top content kehta hai: 'ICICI card ke 6 badlav' (sirf list). Hum jodte hain: official PDF as proof, GST ke saath ₹ amount, BookMyShow offer abhi bhi live hai par ₹25,000/quarter ki shart ke saath, aur Coral pe ₹2,400/saal ka example.",
@@ -83,5 +90,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "hot",
+ "priority_why": "15 Dec se badlav: usse pehle post karo"
 }

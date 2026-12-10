@@ -1,6 +1,6 @@
 {
  "id": "2026-11-27-card-98-percent-interest",
- "title": "98% bill bhara. Phir bhi ₹2,325 interest?",
+ "title": "Card bill ka 98% bhar diya, phir bhi ₹2,325 byaaj kyun?",
  "pillar": "CARDS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-27T19:30:00+05:30",
+ "suggested_at": "2026-12-23T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -33,10 +33,17 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-11-27T19:30:00+05:30 beet gaya tha, naya 2026-12-27"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: 98% bill bhara. Phir bhi ₹2,325 interest?"
   }
  ],
  "category": "CARD",
  "tags": [
+  "WARM",
   "Quiz"
  ],
  "why": "Top content kehta hai: 'Minimum due mat bharo, debt trap hai.' Hum jodte hain: 98% bill bharne pe bhi interest-free period khatam ho jaata hai, interest poore ₹50,000 pe kharche ki date se lagta hai, aur example mein ₹2,325 banta hai.",
@@ -78,5 +85,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "warm",
+ "priority_why": "Rating 8.1, quiz format, evergreen"
 }

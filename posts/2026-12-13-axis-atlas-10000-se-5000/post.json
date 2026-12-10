@@ -1,10 +1,11 @@
 {
  "id": "2026-12-13-axis-atlas-10000-se-5000",
- "title": "Atlas ke 10,000 miles: aaj 20,000, 1 Jan se 5,000",
+ "title": "Axis Atlas card hai? 1 Jan se miles ki value 75% kam",
  "pillar": "CARDS",
  "category": "CARD",
  "hook_type": "loss",
  "tags": [
+  "🔥 HOT",
   "News",
   "Fine Print"
  ],
@@ -53,6 +54,12 @@
    "at": "2026-12-11T00:11+05:30",
    "event": "draft",
    "by": "Daily carousel (backfill 11 Dec)"
+  },
+  {
+   "at": "2026-12-11T00:23+05:30",
+   "event": "cover hook rewritten",
+   "by": "Claude (chat)",
+   "note": "pehle: Atlas ke 10,000 miles: aaj 20,000, 1 Jan se 5,000"
   }
  ],
  "review": {
@@ -75,5 +82,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "alert"
+ "look": "alert",
+ "priority": "hot",
+ "priority_why": "1 Jan 2027 se devaluation; card walon ko pehle pata chalna chahiye"
 }

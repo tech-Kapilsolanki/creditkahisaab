@@ -37,6 +37,7 @@
  ],
  "category": "BUDGET",
  "tags": [
+  "OLD",
   "Travel",
   "X vs Y"
  ],
@@ -71,5 +72,7 @@
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
   }
- }
+ },
+ "priority": "old",
+ "priority_why": "Tweetcard, rating 7.6"
 }

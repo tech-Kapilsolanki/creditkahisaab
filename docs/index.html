@@ -145,7 +145,7 @@ const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.
 const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
 const CAT={CIBIL:'CIBIL Score',CARD:'Credit Card',LOAN:'Loan',BUDGET:'Budgeting',OTHER:'Other'};
 const catChip=c=>`<span class="cat c-${esc(c||'OTHER')}">${esc(CAT[c]||c||'Other')}</span>`;
-const tagChips=p=>(p.tags||[]).map(t=>`<span class="chip s-skipped">${esc(t)}</span>`).join(' ');
+const tagChips=p=>(p.tags||[]).map(t=>`<span class="chip s-skipped"${t==='🔥 HOT'?' style="background:#ff4d4f;color:#fff"':t==='WARM'?' style="background:#f5a623;color:#111"':''}${p.priority_why&&['🔥 HOT','WARM','OLD'].includes(t)?` title="${esc(p.priority_why)}"`:''}>${esc(t)}</span>`).join(' ');
 const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const PILLAR={LOANS:'Mon',CARDS:'Tue',CIBIL:'Wed',BUDGET:'Thu',NEWS:'Fri'};
 
@@ -203,7 +203,7 @@ function render(){
  counts();
  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===view()));
  const v=view();
- if(v==='drafts')return renderGrid(posts.filter(p=>p.status==='draft').sort(by('suggested_at')),'Koi draft nahi. Scheduled tasks naye posts yahan daalenge.',true);
+ if(v==='drafts')return renderGrid(posts.filter(p=>p.status==='draft').sort((a,b)=>({hot:0,warm:1,old:2}[a.priority]??1)-({hot:0,warm:1,old:2}[b.priority]??1)||String(a.suggested_at).localeCompare(String(b.suggested_at))),'Koi draft nahi. Scheduled tasks naye posts yahan daalenge.',true);
  if(v==='stats')return renderStats();
  if(v==='growth')return renderGrowth();
  if(v==='reels')return renderReels();
