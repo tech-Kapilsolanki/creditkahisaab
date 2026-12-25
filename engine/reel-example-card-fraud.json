@@ -1,0 +1,19 @@
+{"tag": "CREDIT CARD · RBI · 1 JAN 2027", "category": "CARD", "scenes": [
+ {"kind": "hook", "dur": 7, "lines": ["Card fraud?", "Galti aapki", "nahi toh"], "hl": [1], "was": "₹25,000 limit", "big": ["Poora", "paisa wapas"],
+  "subs": ["Card se paise *kat gaye?*", "Agar galti *aapki nahi*,", "toh *poora paisa* wapas."]},
+ {"kind": "facts", "dur": 10, "chapter": "1/3  NAYA RULE", "title": "1 Jan 2027", "title2": "se lagu", "source": "Source: RBI Directions, 24 Jun 2026",
+  "rows": [["Bank ki galti", "₹0", true], ["Leak + 5 din mein report", "₹0", true], ["Leak + 5 din ke baad", "Bank policy", false]], "highlight": 1,
+  "subs": ["RBI ka naya rule", "*1 January 2027* se lagu.", "Bank ki galti, ya data leak", "aur aapne *5 din* mein report kiya:", "toh aapka nuksaan *zero*."]},
+ {"kind": "table", "dur": 12, "chapter": "2/3  ₹25,000 WALA RULE", "title": "Jab galti aapki ho", "title2": "(OTP/PIN diya)", "head": ["Fraud (example)", "Milega"],
+  "rows": [["₹20,000", 17000, ""], ["₹40,000", 25000, ""], ["₹60,000", 0, "*"]],
+  "notes": ["85% ya ₹25,000, jo kam · zindagi mein 1 baar", "*₹50,000 se upar ka loss is scheme mein nahi"],
+  "subs": ["₹25,000 wala rule tab hai", "jab galti *aapki* ho,", "jaise OTP de diya.", "Tab *85%* ya *₹25,000*, jo kam ho.", "Zindagi mein *sirf ek baar*,", "₹50,000 tak ke loss pe."]},
+ {"kind": "count", "dur": 10, "chapter": "2/3  SHADOW REVERSAL", "title": "Bank ko dena hoga", "from": 1, "to": 5, "unit": "DIN",
+  "compare": [["Temporary credit", "5 DIN", true], ["Us pe interest", "₹0", true]],
+  "subs": ["Credit card fraud pe", "bank ko *5 din* mein", "utna amount temporary credit", "dena hoga, *bina interest*."]},
+ {"kind": "check", "dur": 12, "chapter": "3/3  KYA KARO", "title": "Fraud dikhe toh",
+  "items": [["Bank app / helpline pe report", true], ["1930 ya cybercrime.gov.in", true], ["5 calendar din (weekend bhi)", true], ["'Monday ko dekhenge'", false]],
+  "subs": ["Fraud dikhe toh *turant* bank ko batao.", "*1930* ya cybercrime.gov.in pe bhi report.", "*5 calendar din*, weekend bhi gina.", "Complaint number *save* karo."]},
+ {"kind": "cta", "dur": 9, "chapter": "AAJ KA HISAAB", "receipt": ["Galti aapki nahi", "+ 5 din mein report", "= ₹0 nuksaan"], "source": "Source: RBI Directions (24 Jun 2026).",
+  "subs": ["Galti aapki nahi + 5 din mein report", "= nuksaan *zero*.", "*Hisaab clear?*", "Card wale dost ko *bhejo*."]}
+]}
