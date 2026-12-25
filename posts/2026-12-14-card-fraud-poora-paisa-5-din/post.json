@@ -61,6 +61,12 @@
    "at": "2026-12-25T21:40+05:30",
    "by": "claude",
    "what": "date 2026-12-14 -> 2026-12-27 (Kapil: purani date nikal gayi)"
+  },
+  {
+   "at": "2026-12-25T22:55+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "look -> bold (Kapil 25 Dec); facts re-checked"
   }
  ],
  "review": {
@@ -105,7 +111,9 @@
    "reviewed_at": "2026-12-11T01:19+05:30"
   }
  },
- "look": "alert",
+ "look": "bold",
  "priority": "hot",
- "priority_why": "Naya rule 1 Jan 2027 se; ₹25,000 wali reels trend par"
+ "priority_why": "Naya rule 1 Jan 2027 se; ₹25,000 wali reels trend par",
+ "shelf": "policy",
+ "expires_at": null
 }

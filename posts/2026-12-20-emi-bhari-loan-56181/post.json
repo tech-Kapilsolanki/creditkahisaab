@@ -62,6 +62,12 @@
    "at": "2026-12-25T21:40+05:30",
    "by": "claude",
    "what": "date 2026-12-20 -> 2027-01-10 (Kapil: purani date nikal gayi)"
+  },
+  {
+   "at": "2026-12-25T22:55+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "look -> paper (Kapil 25 Dec); facts re-checked"
   }
  ],
  "review": {
@@ -84,7 +90,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "classic",
+ "look": "paper",
  "priority": "warm",
  "priority_why": "Quiz + repo hike ke baad home-loan wale interested"
 }

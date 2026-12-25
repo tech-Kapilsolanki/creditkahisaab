@@ -49,6 +49,12 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: ₹30,000 ka bill, 4 mahine baaki? ÷12 nahi chalega"
+  },
+  {
+   "at": "2026-12-25T22:55+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "look -> paper (Kapil 25 Dec); facts re-checked"
   }
  ],
  "category": "BUDGET",
@@ -68,7 +74,7 @@
    "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
   }
  ],
- "look": "pastel",
+ "look": "paper",
  "hook_type": "myth",
  "review": {
   "claude": {

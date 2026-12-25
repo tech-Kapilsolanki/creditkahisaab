@@ -1,14 +1,15 @@
 {
- "tag": "FINE PRINT KA HISAAB • BUDGETING",
- "look": "pastel",
+ "tag": "BUDGET · AUTOPAY",
+ "look": "bold",
  "category": "BUDGET",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "OTT app delete kar diya, par paise ab bhi kat rahe?",
-   "big": "₹13,451",
-   "sub": "Example: 5 chhote subscriptions + 1 saalana = saal ka itna. RBI rule se band karne ka sahi tareeka, swipe."
+   "title": "App delete kiya, paise ab bhi kat rahe?",
+   "big": "₹13,451/SAAL",
+   "sub": "Example: 5 chhote subscriptions + 1 saalana = saal ka itna. RBI rule se band karne ka sahi tareeka, swipe.",
+   "hl": "KAT RAHE?"
   },
   {
    "type": "tip",

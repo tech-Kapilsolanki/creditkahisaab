@@ -1,14 +1,15 @@
 {
- "tag": "FINE PRINT KA HISAAB • CREDIT CARD",
- "look": "pastel",
+ "tag": "CREDIT CARD · FEES",
+ "look": "bold",
  "category": "CARD",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Credit card se rent bharte ho? Saal ka ₹3,540 fee mein gaya",
-   "big": "₹3,540",
-   "sub": "Example: ₹25,000 rent, 1% + GST wala bank. App ka fee alag. Fine Print ka Hisaab, swipe karo."
+   "title": "Card se rent bharte ho?",
+   "big": "₹3,540/SAAL",
+   "sub": "Example: ₹25,000 rent, 1% + GST wala bank. App ka fee alag. Fine Print ka Hisaab, swipe karo.",
+   "hl": "RENT"
   },
   {
    "type": "tip",

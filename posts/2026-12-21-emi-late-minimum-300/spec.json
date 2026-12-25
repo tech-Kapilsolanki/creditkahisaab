@@ -1,14 +1,16 @@
 {
- "tag": "FINE PRINT KA HISAAB • LOANS",
- "look": "document",
+ "tag": "LOAN · FINE PRINT",
+ "look": "bold",
  "category": "LOAN",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Salary late aayi, EMI 5 din late. Byaaj ₹11, charge ₹300!",
-   "big": "₹300",
-   "sub": "Example: ₹10,000 EMI, ek bank ka 'minimum ₹300' clause. RBI ke hisaab se aapke 3 haq, swipe karo."
+   "title": "Salary late, EMI 5 din late?",
+   "big": "₹300 CHARGE",
+   "sub": "Example: ₹10,000 EMI, ek bank ka 'minimum ₹300' clause. RBI ke hisaab se aapke 3 haq, swipe karo.",
+   "hl": "5 DIN LATE?",
+   "was": "₹11 byaaj"
   },
   {
    "type": "tip",

@@ -1,12 +1,13 @@
 {
- "tag": "FINE PRINT KA HISAAB • CIBIL",
+ "tag": "CIBIL · RBI RULE",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "CIBIL mein galti 30 din se theek nahi? Har din ₹100 aapke",
-   "big": "₹100",
-   "sub": "Reject hua tab bhi mil sakta hai. Par 4 shartein jo reels nahi batate. Swipe karo."
+   "title": "CIBIL galti 30 din se theek nahi?",
+   "big": "₹100/DIN",
+   "sub": "Reject hua tab bhi mil sakta hai. Par 4 shartein jo reels nahi batate. Swipe karo.",
+   "hl": "30 DIN"
   },
   {
    "type": "tip",
@@ -123,5 +124,6 @@
    "body": "Comment karo: A) Galat loan/card  B) Galat late payment  C) Abhi check nahi kiya",
    "hisaab": "30 din mein resolve nahi = 31ve din se ₹100/din. Form mein bank/UPI bharo, dispute ID save karo. Example: 15 din deri = ₹1,500."
   }
- ]
+ ],
+ "look": "bold"
 }

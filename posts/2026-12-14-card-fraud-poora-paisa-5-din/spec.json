@@ -1,14 +1,16 @@
 {
- "tag": "FINE PRINT KA HISAAB • CREDIT CARD",
- "look": "alert",
+ "tag": "CREDIT CARD · RBI · 1 JAN 2027",
+ "look": "bold",
  "category": "CARD",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Card se paise kat gaye? Galti aapki nahi toh poora paisa wapas",
-   "big": "5 DIN",
-   "sub": "Shart: 5 din mein bank ko report karo. Naya RBI rule, 1 Jan 2027 se. Swipe karo."
+   "title": "Card fraud? Galti aapki nahi toh",
+   "big": "POORA PAISA",
+   "sub": "Shart: 5 din mein bank ko report karo. Naya RBI rule, 1 Jan 2027 se. Swipe karo.",
+   "hl": "GALTI AAPKI NAHI",
+   "was": "₹25,000 limit"
   },
   {
    "type": "stat",

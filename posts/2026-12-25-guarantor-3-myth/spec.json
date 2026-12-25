@@ -1,14 +1,15 @@
 {
- "tag": "MYTH KA HISAAB • LOANS",
- "look": "pastel",
+ "tag": "LOAN · MYTH KA HISAAB",
+ "look": "bold",
  "category": "LOAN",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Dost ne bola 'bas sign kar do'? EMI ruki toh bill aapka",
-   "big": "₹3.56L",
-   "sub": "Bank pehle dost ke peeche jaaye, zaroori nahi. Example: ₹5 lakh loan, 12 EMI ke baad ruka. 3 myth, swipe."
+   "title": "Dost ne bola 'bas sign kar do'?",
+   "big": "₹3.56 LAKH",
+   "sub": "Bank pehle dost ke peeche jaaye, zaroori nahi. Example: ₹5 lakh loan, 12 EMI ke baad ruka. 3 myth, swipe.",
+   "hl": "SIGN KAR DO"
   },
   {
    "type": "stat",

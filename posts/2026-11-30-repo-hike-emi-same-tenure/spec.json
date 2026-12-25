@@ -1,46 +1,48 @@
 {
- "tag": "FINE PRINT KA HISAAB • LOANS",
+ "tag": "HOME LOAN · REPO 6%",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Home loan EMI same hai? Khush mat ho, 12 EMI badh gayi",
-   "big": "+12 EMI",
-   "sub": "Example: ₹40 lakh home loan. Kai banks EMI nahi, chupchaap tenure badhate hain. Swipe karo."
+   "title": "EMI same hai? Khush mat ho",
+   "big": "283 EMI",
+   "sub": "Example: ₹40 lakh, 20 saal. Repo Oct +0.25%, Dec +0.50%: rate 8% se 8.75%. Kai banks chupchaap tenure badhate hain. Swipe karo.",
+   "hl": "KHUSH MAT HO",
+   "was": "240 EMI"
   },
   {
    "type": "stat",
-   "title": "Rate 0.25% badha. Aapke 2 raaste. Mehenga kaun?",
+   "title": "Rate 0.75% badha. Aapke 2 raaste. Mehenga kaun?",
    "rows": [
     [
      "A)  EMI badhao",
-     "+₹625/mahina"
+     "+₹1,891/mahina"
     ],
     [
      "B)  EMI same, tenure badhao",
-     "+12 EMI"
+     "+43 EMI"
     ]
    ],
-   "note": "Example: ₹40 lakh baaki, 20 saal (240 EMI), repo-linked loan 8% se 8.25%. 7 Oct 2026 ko RBI ne repo 5.25% se 5.50% kiya. Comment mein A ya B likho, phir swipe karo."
+   "note": "Example: ₹40 lakh baaki, 20 saal (240 EMI), repo-linked loan 8% se 8.75%. RBI ne repo 7 Oct 2026 ko 5.50% aur 4 Dec 2026 ko 6.00% kiya. Comment mein A ya B likho, phir swipe karo."
   },
   {
    "type": "stat",
-   "title": "Answer: B. ₹2.47 lakh zyada interest",
+   "title": "Answer: B. ₹9.74 lakh zyada interest",
    "rows": [
     [
      "A)  Extra interest",
-     "₹1.50 lakh"
+     "₹4.54 lakh"
     ],
     [
      "B)  Extra interest",
-     "₹3.97 lakh"
+     "₹14.28 lakh"
     ],
     [
      "B mein zyada",
-     "₹2.47 lakh"
+     "₹9.74 lakh"
     ]
    ],
-   "note": "Example: 8.25% poore bache loan tak maana. A: EMI ₹33,458 se ₹34,083. B: EMI ₹33,458 hi, par 240 ki jagah ~252 EMI."
+   "note": "Example: 8.75% poore bache loan tak maana. A: EMI ₹33,458 se ₹35,348. B: EMI ₹33,458 hi, par 240 ki jagah ~283 EMI. Bank ka reset 3 mahine tak late ho sakta hai."
   },
   {
    "type": "tip",
@@ -116,7 +118,8 @@
    "type": "cta",
    "title": "Rate badhne ke baad aapke loan mein kya hua?",
    "body": "Comment karo: A) EMI badhi, B) Tenure badha, ya C) Pata nahi",
-   "hisaab": "Rate +0.25%: EMI same rakhi = ~12 EMI extra = ₹3.97 lakh zyada interest (example). Bache EMI check karo."
+   "hisaab": "Rate +0.75% (8% se 8.75%): EMI same rakhi = ~43 EMI extra = ₹14.28 lakh zyada interest (example). Bache EMI check karo, choice aapki hai."
   }
- ]
+ ],
+ "look": "bold"
 }

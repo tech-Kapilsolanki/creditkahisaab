@@ -53,6 +53,12 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: Dost ki EMI ruki? Bank seedha aapse maang sakta hai."
+  },
+  {
+   "at": "2026-12-25T22:55+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "look -> bold (Kapil 25 Dec); facts re-checked"
   }
  ],
  "review": {
@@ -75,7 +81,7 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   }
  },
- "look": "pastel",
+ "look": "bold",
  "priority": "old",
  "priority_why": "Evergreen myth; legal topic"
 }

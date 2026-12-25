@@ -44,6 +44,12 @@
    "at": "2026-12-25T21:40+05:30",
    "by": "claude",
    "what": "date 2026-12-24 -> 2027-01-13 (Kapil: purani date nikal gayi)"
+  },
+  {
+   "at": "2026-12-25T22:55+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "look -> bold (Kapil 25 Dec); facts re-checked"
   }
  ],
  "category": "CIBIL",
@@ -71,7 +77,7 @@
    "url": "https://cms.rbi.org.in"
   }
  ],
- "look": "paper",
+ "look": "bold",
  "hook_type": "owed",
  "review": {
   "claude": {

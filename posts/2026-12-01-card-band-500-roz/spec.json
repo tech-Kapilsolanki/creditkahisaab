@@ -1,12 +1,13 @@
 {
- "tag": "FINE PRINT KA HISAAB • CARD",
+ "tag": "CREDIT CARD · RBI RULE",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Card band karne bola, bank tal raha hai? Roz ₹500 aapke",
-   "big": "₹500",
-   "sub": "RBI rule: 7 working din. Shart: card pe dues ₹0. 3 aur fine print, swipe karo."
+   "title": "Card band karne bola, bank tal raha?",
+   "big": "₹500/DIN",
+   "sub": "RBI rule: 7 working din. Shart: card pe dues ₹0. 3 aur fine print, swipe karo.",
+   "hl": "TAL RAHA?"
   },
   {
    "type": "tip",
@@ -123,5 +124,6 @@
    "body": "Comment karo: A) Turant ho gaya  B) Bank ne ghumaya  C) Kabhi nahi",
    "hisaab": "Dues ₹0, phir app/email se request, proof save. 7 working din ke baad ₹500 har din aapka. Ulta hisaab: 2 mein se 1 card band = utilisation 15% se 30% (Example)."
   }
- ]
+ ],
+ "look": "bold"
 }

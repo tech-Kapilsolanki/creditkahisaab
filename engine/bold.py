@@ -19,6 +19,8 @@ W, H, M = 1080, 1350, 80
 F = R.F
 _HERE = os.path.dirname(os.path.abspath(__file__))
 _DF = os.path.join(_HERE, "fonts", "RobotoFlex-Cond.ttf")
+if not os.path.exists(_DF):  # cloud sessions: system copy of the same OFL font
+    _DF = "/usr/share/fonts/truetype/google-fonts/ofl/roboto/Roboto[wdth,wght].ttf"
 _dc = {}
 def D(sz, wght=800, wdth=75):
     k = (int(sz), wght, wdth)
@@ -30,7 +32,8 @@ def D(sz, wght=800, wdth=75):
     return _dc[k]
 
 NAVY, NAVY2 = (10, 17, 40), (16, 27, 60)
-WHITE, MUTED = (244, 247, 255), (160, 174, 210)
+WHITE, MUTED = (244, 247, 255), (184, 196, 217)  # #B8C4D9: brighter small text (Gemini, 25 Dec)
+RAD = 14
 YEL, INK = (255, 204, 41), (18, 18, 24)
 G, RD = (52, 214, 138), (255, 92, 92)
 CAT = {"CIBIL": (31, 157, 99), "CARD": (214, 51, 74), "LOAN": (47, 99, 216), "BUDGET": (201, 138, 0)}
@@ -38,7 +41,7 @@ CAT = {"CIBIL": (31, 157, 99), "CARD": (214, 51, 74), "LOAN": (47, 99, 216), "BU
 
 def theme(cat):
     return dict(bg=NAVY, ink=WHITE, mute=MUTED, accent=CAT.get(cat, (214, 51, 74)), hl=YEL,
-                box=NAVY2, line=(44, 58, 98), big=YEL)
+                box=NAVY2, line=(52, 68, 112), big=YEL)
 
 
 def base(t):
@@ -81,7 +84,7 @@ def arrow(d, x, y, w, col, th=8):
 def chrome(d, t, spec, i, n):
     tag = spec.get("tag") or "CREDIT KA HISAAB"
     f = D(30, 700, 90); w = d.textlength(tag, font=f) + 34
-    d.rectangle([M, 58, M + w, 104], fill=t["accent"])
+    d.rounded_rectangle([M, 58, M + w, 104], 8, fill=t["accent"])
     d.text((M + 17, 81), tag, font=f, fill=WHITE, anchor="lm")
     d.text((W - M, 81), f"{i:02d} / {n:02d}", font=D(30, 600, 90), fill=MUTED, anchor="rm")
     fy = H - 72
@@ -119,18 +122,22 @@ def tip(im, d, t, s):
     if "pro" in s:
         lines = C.wrap(d, "Pro tip: " + s["pro"], F(34, "Medium"), W - 2 * M - 60)
         h = 44 + len(lines) * 34 * 1.3
-        d.rectangle([M, y, W - M, y + h], fill=YEL)
+        d.rounded_rectangle([M, y, W - M, y + h], RAD, fill=YEL)
         L.para(d, (M + 30, y + 22), "Pro tip: " + s["pro"], F(34, "Medium"), INK, W - 2 * M - 60, 1.3)
 
 
 def stat(im, d, t, s):
     y = headline(d, (M, 170), s["title"], D(84), W - 2 * M, s.get("hl")) + 30
     rows = s["rows"]; h = 40 + 130 * len(rows)
-    d.rectangle([M, y, W - M, y + h], fill=NAVY2); yy = y + 76
+    d.rounded_rectangle([M, y, W - M, y + h], RAD, fill=NAVY2, outline=t["line"], width=2); yy = y + 76
     for j, (lab, val) in enumerate(rows):
         if j: d.line([(M + 30, yy - 65), (W - M - 30, yy - 65)], fill=t["line"], width=2)
-        d.text((M + 36, yy), lab, font=F(38, "Medium"), fill=WHITE, anchor="lm")
-        d.text((W - M - 36, yy), val, font=D(84), fill=YEL, anchor="rm"); yy += 130
+        fl = F(38, "Medium"); lw = d.textlength(lab, font=fl)
+        fv = D(84)
+        while d.textlength(val, font=fv) + lw > W - 2 * M - 110 and fv.size > 40: fv = D(fv.size - 4)
+        while d.textlength(val, font=fv) + d.textlength(lab, font=fl) > W - 2 * M - 110 and fl.size > 28: fl = F(fl.size - 2)
+        d.text((M + 36, yy), lab, font=fl, fill=WHITE, anchor="lm")
+        d.text((W - M - 36, yy), val, font=fv, fill=YEL, anchor="rm"); yy += 130
     if s.get("note"): L.para(d, (M, y + h + 26), s["note"], F(29, "Regular"), MUTED, W - 2 * M)
 
 
@@ -140,8 +147,8 @@ def rules(im, d, t, s):
     for j, r in enumerate(s["rules"][:3], 1):
         lines = C.wrap(d, r, F(42, "Medium"), W - 2 * M - 190)
         h = max(170, 64 + len(lines) * 42 * 1.3)
-        d.rectangle([M, y, W - M, y + h], fill=NAVY2)
-        d.rectangle([M, y, M + 10, y + h], fill=YEL)
+        d.rounded_rectangle([M, y, W - M, y + h], RAD, fill=NAVY2)
+        d.rounded_rectangle([M, y, M + 12, y + h], 6, fill=YEL)
         d.text((M + 52, y + h / 2), str(j), font=D(110), fill=YEL, anchor="lm")
         L.para(d, (M + 160, y + h / 2 - len(lines) * 42 * 1.3 / 2 + 4), r, F(42, "Medium"), WHITE, W - 2 * M - 190, 1.3)
         y += h + 22
@@ -157,7 +164,7 @@ def cta(im, d, t, s):
     bw = (W - 2 * M - 40) / 3
     for j, (lab, col, fg) in enumerate([("SAVE KARO", WHITE, INK), ("SHARE KARO", YEL, INK), ("FOLLOW", t["accent"], WHITE)]):
         x0 = M + j * (bw + 20)
-        d.rectangle([x0, y, x0 + bw, y + 84], fill=col)
+        d.rounded_rectangle([x0, y, x0 + bw, y + 84], RAD, fill=col)
         d.text((x0 + bw / 2, y + 42), lab, font=D(36, 700, 90), fill=fg, anchor="mm")
     L.para(d, (M, y + 110), "Sirf educational content. Financial advice nahi.", F(24, "Regular"), MUTED, W - 2 * M)
 

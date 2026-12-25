@@ -1,12 +1,14 @@
 {
- "tag": "FINE PRINT KA HISAAB • CARD",
+ "tag": "CREDIT CARD · FINE PRINT",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Card bill ka 98% bhar diya, phir bhi ₹2,325 byaaj kyun?",
+   "title": "98% bill bhara, phir bhi byaaj?",
    "big": "₹2,325",
-   "sub": "Example: ₹50,000 ka bill, sirf ₹1,000 baaki chhoda. Ye fine print bank ka SMS nahi batata. Swipe karo."
+   "sub": "Example: ₹50,000 ka bill, sirf ₹1,000 baaki chhoda. Ye fine print bank ka SMS nahi batata. Swipe karo.",
+   "hl": "BYAAJ?",
+   "was": "₹0 socha"
   },
   {
    "type": "stat",
@@ -124,5 +126,6 @@
    "body": "Comment karo: POORA / KABHI-KABHI / MINIMUM DUE",
    "hisaab": "Bill ka ₹1 bhi baaki = poore kharche pe, kharche ki date se interest."
   }
- ]
+ ],
+ "look": "bold"
 }

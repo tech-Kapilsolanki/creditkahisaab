@@ -1,14 +1,15 @@
 {
- "tag": "FINE PRINT KA HISAAB • BUDGETING",
- "look": "pastel",
+ "tag": "BUDGET · BOUNCE CHARGE",
+ "look": "bold",
  "category": "BUDGET",
  "slides": [
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "₹500 kam pade, EMI bounce. Charge lag sakta ₹1,290",
+   "title": "₹500 kam pade, EMI bounce?",
    "big": "₹1,290",
-   "sub": "Example (HDFC + Bajaj Finance): bank ₹590 + lender ₹700. Kaise bachein, swipe karo."
+   "sub": "Example (HDFC + Bajaj Finance): bank ₹590 + lender ₹700. Kaise bachein, swipe karo.",
+   "hl": "EMI BOUNCE?"
   },
   {
    "type": "tip",
