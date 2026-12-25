@@ -155,6 +155,42 @@ const PILLAR={LOANS:'Mon',CARDS:'Tue',CIBIL:'Wed',BUDGET:'Thu',NEWS:'Fri'};
 function toast(t){const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(e._t);e._t=setTimeout(()=>e.style.display='none',3500)}
 const b64e=s=>btoa(String.fromCharCode(...new TextEncoder().encode(s)));
 const b64d=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
+// ---- download all slides of a post (ZIP folder, or phone share sheet) ----
+async function fileBytes(id,f){
+ try{const r=await fetch(raw(id,f),{cache:'no-store'});if(r.ok)return new Uint8Array(await r.arrayBuffer())}catch(e){}
+ const j=await gh(`contents/posts/${id}/${f}?ref=${cfg.branch}`);const b=atob(j.content.replace(/\n/g,''));
+ const u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u}
+const CRCT=(()=>{const t=new Uint32Array(256);for(let n=0;n<256;n++){let c=n;for(let k=0;k<8;k++)c=c&1?0xEDB88320^(c>>>1):c>>>1;t[n]=c}return t})();
+const crc32=u=>{let c=0xFFFFFFFF;for(let i=0;i<u.length;i++)c=CRCT[(c^u[i])&255]^(c>>>8);return (c^0xFFFFFFFF)>>>0};
+function makeZip(files){ // files: [{name, data:Uint8Array}] -> Blob (stored, no compression; JPEGs are already compressed)
+ const enc=new TextEncoder(),parts=[],cen=[];let off=0;
+ const w16=(a,v)=>a.push(v&255,(v>>8)&255),w32=(a,v)=>a.push(v&255,(v>>8)&255,(v>>16)&255,(v>>>24)&255);
+ for(const f of files){const n=enc.encode(f.name),c=crc32(f.data),h=[];
+  w32(h,0x04034b50);w16(h,20);w16(h,0x0800);w16(h,0);w16(h,0);w16(h,0x21);w32(h,c);w32(h,f.data.length);w32(h,f.data.length);w16(h,n.length);w16(h,0);
+  parts.push(new Uint8Array(h),n,f.data);
+  const d=[];w32(d,0x02014b50);w16(d,20);w16(d,20);w16(d,0x0800);w16(d,0);w16(d,0);w16(d,0x21);w32(d,c);w32(d,f.data.length);w32(d,f.data.length);
+  w16(d,n.length);w16(d,0);w16(d,0);w16(d,0);w16(d,0);w32(d,0);w32(d,off);cen.push(new Uint8Array(d),n);
+  off+=h.length+n.length+f.data.length}
+ const cl=cen.reduce((a,b)=>a+b.length,0),e=[];w32(e,0x06054b50);w16(e,0);w16(e,0);w16(e,files.length);w16(e,files.length);w32(e,cl);w32(e,off);w16(e,0);
+ return new Blob([...parts,...cen,new Uint8Array(e)],{type:'application/zip'})}
+async function downloadPost(p,mode){
+ const msg=$('#dlMsg'),btn=mode==='zip'?$('#bDl'):$('#bShare');btn.disabled=true;
+ try{const files=[];let i=0;
+  for(const s of p.slides){i++;msg.textContent=`Image ${i}/${p.slides.length} la raha hoon...`;
+   files.push({name:`${p.id}/${String(i).padStart(2,'0')}.jpg`,data:await fileBytes(p.id,s)})}
+  let cap='';try{cap=new TextDecoder().decode(await fileBytes(p.id,'caption.txt'))}catch(e){}
+  if(mode==='share'){
+   const fs=files.map(f=>new File([f.data],f.name.split('/').pop(),{type:'image/jpeg'}));
+   if(cap&&navigator.clipboard)try{await navigator.clipboard.writeText(cap)}catch(e){}
+   if(!navigator.canShare({files:fs}))throw new Error('Ye browser images share nahi karta; ZIP wala button use karo');
+   await navigator.share({files:fs,title:p.title});
+   msg.textContent=`Ho gaya.${cap?' Caption bhi copy ho gaya, Instagram mein paste kar dena.':''}`}
+  else{if(cap)files.push({name:`${p.id}/caption.txt`,data:new TextEncoder().encode(cap)});
+   const a=document.createElement('a');a.href=URL.createObjectURL(makeZip(files));a.download=`${p.id}.zip`;
+   document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);
+   msg.textContent=`${p.id}.zip download ho gaya: kholte hi "${p.id}" folder mein saari images + caption.txt milengi.`}
+ }catch(e){if(e.name!=='AbortError')msg.textContent='Download nahi hua: '+(e.message||e)}
+ finally{btn.disabled=false}}
 async function gh(path,opt={}){
  if(DEMO){const [p0]=path.replace(/^contents\//,'').split('?');const pth=decodeURIComponent(p0).replace(/\/$/,'');
   if(opt.method==='PUT'){const b=JSON.parse(opt.body);DEMO.files[pth]=b64d(b.content);return {content:{sha:String(Date.now())}}}
@@ -372,6 +408,7 @@ function openPost(id){
  const d=base?dayKey(base):todayKey(),t=base?hhmm(base):'19:30';
  $('#sheetIn').innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><div><div>${catChip(p.category)} ${chip(p)} ${tagChips(p)} <span class="small">${esc(p.series||'')} · ${p.slides.length} slides</span></div><h2 style="font-size:22px;margin-top:6px">${esc(p.title)}</h2></div><button id="x" aria-label="Band karo">✕</button></div>
   <div class="slides">${p.slides.map(s=>`<img alt="" src="${raw(p.id,s)}">`).join('')}</div>
+  <div class="btns" style="margin-top:8px"><button id="bDl">⬇ Saari images download (${p.slides.length} + caption)</button>${navigator.canShare?'<button id="bShare">📱 Phone mein save / share</button>':''}</div><p class="small" id="dlMsg"></p>
   ${p.why?`<div class="box"><h3>Kyun banaya</h3><p>${esc(p.why)}</p></div>`:''}
   ${reviewBox(p)}
   ${p.viral?`<div class="box"><h3>Kyun chal sakta hai</h3><p>${esc(p.viral)}</p></div>`:''}
@@ -391,6 +428,8 @@ function openPost(id){
   <p class="small">Kit: ${esc(p.source||'—')} · Bana: ${esc(nice(p.created_at))}</p>`;
  $('#sheet').classList.add('open');
  $('#x').onclick=()=>$('#sheet').classList.remove('open');
+ $('#bDl').onclick=()=>downloadPost(p,'zip');
+ if($('#bShare'))$('#bShare').onclick=()=>downloadPost(p,'share');
  if(p.status==='published')return;
  let capSha=null;
  gh(`contents/posts/${p.id}/caption.txt?ref=${cfg.branch}`).then(j=>{capSha=j.sha;$('#fC').value=b64d(j.content);cnt()}).catch(()=>{$('#fC').value=''});
