@@ -89,26 +89,26 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 8.2,
+   "score": 8.0,
    "scores": {
-    "hook": 8.5,
+    "hook": 7.4,
     "clarity": 8.5,
     "accuracy": 8.8,
-    "useful": 8.5,
-    "share": 7.8,
-    "design": 7.8
+    "useful": 8.6,
+    "share": 7.6,
+    "design": 8.2
    },
-   "better_hook": "₹40,000 bachane ke chakkar mein CIBIL pe daag lag gaya",
+   "better_hook": "Loan settle karke ₹40,000 bachaye? CIBIL pe bada daag!",
    "better": [
-    "Slide 4 par plain red bar ke andar timeline label daalo ya use simple text card banao.",
-    "Slide 1 ke bottom se lamba subtext hatao taaki cover slide clutter-free dikhe.",
-    "Slide 5 par saaf karo ki baaki amount bharne ke liye pehle bank se fresh agreement lena padta hai.",
-    "Slide 7 par Rule 1 mein 'EMI kam' ki jagah tenure badhane ya restructuring ka clear shabd use karo."
+    "Slide 1 se lamba sub-text aur example hatao, sirf hook aur 'Closed vs Settled' visual rakho.",
+    "Slide 4 ke timeline bar mein start date aur 12 mahine ka end mark clearly dikhao.",
+    "Slide 5 mein step clear karo ki balance bharke No Dues Certificate lene ke baad hi CIBIL dispute daalein.",
+    "Recovery agents ke fake letter se bachne ke liye bank branch verification ki warning jodo."
    ],
-   "risk": "RBI 2025 directions abhi draft stage mein hain, isliye June 2023 circular ko primary notification manna zyada safe hai.",
+   "risk": "Baaki amount bharne ke baad bhi bank turant CIBIL update nahi karta, isliye bank se written NDC milna mandatory clarify karna zaroori hai.",
    "model": "gemini-3.8-flash",
-   "fp": "6a07ecda1194aef2",
-   "reviewed_at": "2026-12-25T22:29+05:30"
+   "fp": "1e6b0d92fdf7f5da",
+   "reviewed_at": "2026-12-25T23:03+05:30"
   }
  },
  "look": "bold",

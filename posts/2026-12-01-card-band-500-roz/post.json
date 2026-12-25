@@ -99,6 +99,27 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 8.5,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.5,
+    "accuracy": 9.0,
+    "useful": 8.5,
+    "share": 8.5,
+    "design": 8.5
+   },
+   "better_hook": "Card band karne mein deri? Bank dega ₹500 roz",
+   "better": [
+    "Slide 2 ya caption mein clarify karo ki ₹500 roz bank voluntarily nahi deta, dispute ya Ombudsman complaint karni pad sakti hai.",
+    "Slide 3 mein mention karo ki card band karne se pehle pending reward points redeem kar lena zaroori hai.",
+    "Slide 6 mein note daalo ki sabse puraana card band karne se credit history length kam ho sakti hai."
+   ],
+   "risk": "Banks rarely credit the ₹500 per day penalty automatically upon delay; users usually need to file a formal complaint with the bank's Nodal Officer or RBI Ombudsman to enforce the payout.",
+   "model": "gemini-3.8-flash",
+   "fp": "ed4867c20eb4128e",
+   "reviewed_at": "2026-12-25T23:11+05:30"
   }
  },
  "priority": "warm",

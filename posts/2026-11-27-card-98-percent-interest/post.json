@@ -95,6 +95,28 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 8.2,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 7.5,
+    "accuracy": 9.0,
+    "useful": 8.8,
+    "share": 8.5,
+    "design": 8.0
+   },
+   "better_hook": "₹1,000 chhodne pe ₹2,325 byaaj? Fine print samjho.",
+   "better": [
+    "Slide 3 ke math calculation ko dates ke bajaye simple language mein samjhao ki interest poori transaction date se laga.",
+    "Slide 5 ke tick aur cross wale box mein adhoore phrases ki jagah clear, complete sentence likho.",
+    "Slide 1 par ₹50,000 ka total bill amount headline ya visual mein turant dikhao taaki context foran samajh aaye.",
+    "Slide 6 par clarify karo ki Minimum Due bharne se CIBIL bach sakta hai, par byaaj ka meter chalu rehta hai."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "cfd6fa46b2553a7a",
+   "reviewed_at": "2026-12-25T23:01+05:30"
   }
  },
  "priority": "warm",
