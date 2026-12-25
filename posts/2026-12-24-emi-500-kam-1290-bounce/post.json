@@ -39,7 +39,7 @@
   "08.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-22T19:30:00+05:30",
+ "suggested_at": "2027-01-11T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -56,6 +56,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: EMI ke liye ₹500 kam? Kat sakte hain ₹1,290."
+  },
+  {
+   "at": "2026-12-25T21:40+05:30",
+   "by": "claude",
+   "what": "date 2026-12-22 -> 2027-01-11 (Kapil: purani date nikal gayi)"
   }
  ],
  "review": {

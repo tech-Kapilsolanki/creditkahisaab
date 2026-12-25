@@ -40,7 +40,7 @@
   "08.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-20T19:30:00+05:30",
+ "suggested_at": "2027-01-10T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -57,6 +57,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: ₹3.24 lakh EMI bhari. Loan ghata sirf:"
+  },
+  {
+   "at": "2026-12-25T21:40+05:30",
+   "by": "claude",
+   "what": "date 2026-12-20 -> 2027-01-10 (Kapil: purani date nikal gayi)"
   }
  ],
  "review": {

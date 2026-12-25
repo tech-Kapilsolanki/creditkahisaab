@@ -16,7 +16,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-23T19:30:00+05:30",
+ "suggested_at": "2027-01-05T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -39,6 +39,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: 98% bill bhara. Phir bhi ₹2,325 interest?"
+  },
+  {
+   "at": "2026-12-25T21:40+05:30",
+   "by": "claude",
+   "what": "date 2026-12-23 -> 2027-01-05 (Kapil: purani date nikal gayi)"
   }
  ],
  "category": "CARD",

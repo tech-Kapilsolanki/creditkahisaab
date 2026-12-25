@@ -42,7 +42,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-27T19:30:00+05:30",
+ "suggested_at": "2027-01-12T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -59,6 +59,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: Card se rent? Saal ka ₹3,540 sirf bank fee."
+  },
+  {
+   "at": "2026-12-25T21:40+05:30",
+   "by": "claude",
+   "what": "date 2026-12-27 -> 2027-01-12 (Kapil: purani date nikal gayi)"
   }
  ],
  "review": {

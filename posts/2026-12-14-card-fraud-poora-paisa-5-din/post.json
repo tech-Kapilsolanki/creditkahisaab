@@ -39,7 +39,7 @@
   "07.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-14T19:30:00+05:30",
+ "suggested_at": "2026-12-27T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -56,6 +56,11 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: Card fraud hua? Sirf ₹25,000 nahi, poora paisa."
+  },
+  {
+   "at": "2026-12-25T21:40+05:30",
+   "by": "claude",
+   "what": "date 2026-12-14 -> 2026-12-27 (Kapil: purani date nikal gayi)"
   }
  ],
  "review": {
