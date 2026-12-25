@@ -1,0 +1,148 @@
+{
+ "updated": "2026-12-25T22:02+05:30",
+ "waiting": 20,
+ "wip_cap": 5,
+ "make_new_evergreen": false,
+ "drafts": [
+  {
+   "id": "2026-12-13-axis-atlas-10000-se-5000",
+   "title": "Axis Atlas card hai? 1 Jan se miles ki value 75% kam",
+   "suggested_at": "2026-12-26T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-14-card-fraud-poora-paisa-5-din",
+   "title": "Card se paise kat gaye? Galti aapki nahi toh poora paisa wapas",
+   "suggested_at": "2026-12-27T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-25-guarantor-3-myth",
+   "title": "Dost ne bola 'bas sign kar do'? EMI ruki toh bill aapka",
+   "suggested_at": "2026-12-28T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-26-flat-rate-asli-18",
+   "title": "Dealer ne bola '10% flat byaaj'? Asli rate lagbhag 18%",
+   "suggested_at": "2026-12-29T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-02-saalana-bill-divide-12",
+   "title": "₹30,000 ka bill 4 mahine mein? Har mahine ₹2,500 kaafi nahi",
+   "suggested_at": "2026-12-30T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-11-28-trip-emi-vs-saving",
+   "title": "Trip EMI pe gaye? ₹21,000 zyada diye",
+   "suggested_at": "2026-12-31T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-03-trip-chhote-kharche",
+   "title": "Trip ka ₹5,000 sirf coffee-juice mein gaya",
+   "suggested_at": "2027-01-01T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-11-24-foreign-trip-card-galtiyan",
+   "title": "Foreign trip pe card ki 5 galtiyan",
+   "suggested_at": "2027-01-02T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-11-30-repo-hike-emi-same-tenure",
+   "title": "Home loan EMI same hai? Khush mat ho, 12 EMI badh gayi",
+   "suggested_at": "2027-01-03T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-21-emi-late-minimum-300",
+   "title": "Salary late aayi, EMI 5 din late. Byaaj ₹11, charge ₹300!",
+   "suggested_at": "2027-01-04T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-11-27-card-98-percent-interest",
+   "title": "Card bill ka 98% bhar diya, phir bhi ₹2,325 byaaj kyun?",
+   "suggested_at": "2027-01-05T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-19-settled-vs-closed-40000",
+   "title": "Loan settle karke ₹40,000 bachaye? CIBIL pe daag lag gaya",
+   "suggested_at": "2027-01-06T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-17-autopay-app-delete-13451",
+   "title": "OTT app delete kar diya, par paise ab bhi kat rahe?",
+   "suggested_at": "2027-01-07T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-01-card-band-500-roz",
+   "title": "Card band karne bola, bank tal raha hai? Roz ₹500 aapke",
+   "suggested_at": "2027-01-08T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-23-loan-band-cibil-active-16-din",
+   "title": "Loan chuka diya, phir bhi CIBIL mein 'Active' dikh raha?",
+   "suggested_at": "2027-01-09T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-20-emi-bhari-loan-56181",
+   "title": "Saal bhar mein ₹3.24 lakh EMI bhari. Loan kitna ghata?",
+   "suggested_at": "2027-01-10T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-24-emi-500-kam-1290-bounce",
+   "title": "₹500 kam pade, EMI bounce. Charge lag sakta ₹1,290",
+   "suggested_at": "2027-01-11T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-22-card-rent-3540-fee",
+   "title": "Credit card se rent bharte ho? Saal ka ₹3,540 fee mein gaya",
+   "suggested_at": "2027-01-12T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-11-29-cibil-dispute-100-roz",
+   "title": "CIBIL mein galti 30 din se theek nahi? Har din ₹100 aapke",
+   "suggested_at": "2027-01-13T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  },
+  {
+   "id": "2026-12-18-loan-reject-likhit-wajah",
+   "title": "Bank ne loan reject karke bas 'policy' bola?",
+   "suggested_at": "2027-01-14T19:30:00+05:30",
+   "shelf": "evergreen",
+   "expires_at": null
+  }
+ ]
+}

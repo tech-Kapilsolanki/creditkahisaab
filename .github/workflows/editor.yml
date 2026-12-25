@@ -1,0 +1,23 @@
+name: Editor (nightly clean-up)
+on:
+  schedule:
+    - cron: "37 18 * * *"   # 00:07 IST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: posts-write
+jobs:
+  editor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/editor.py
+      - name: Save
+        run: |
+          git config user.name "editor"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A posts stats
+          git diff --cached --quiet || (git commit -m "editor: nightly clean-up [skip ci]" && git pull --rebase && git push)

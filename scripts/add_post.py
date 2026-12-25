@@ -71,7 +71,13 @@ def main():
     a.add_argument("--tags", default="", help="comma list, e.g. News,Quiz,Travel,Myth,Fine Print")
     a.add_argument("--why", default="", help="why we made it: 'Top content says X. We add Y.' (defaults to the X/Y lines in caption.md)")
     a.add_argument("--viral", required=True, help="why it can get saves/shares/comments, in plain Hinglish")
+    a.add_argument("--shelf", default="evergreen", choices=["evergreen", "policy", "news"],
+                   help="evergreen = kabhi bhi chalega; policy = rule/rate par tika; news = taaza khabar")
+    a.add_argument("--expires", default=None, help="YYYY-MM-DD: is din ke baad post bekaar (news/policy ke liye zaroori)")
+    a.add_argument("--checks", default=None, help="JSON file: pass/fail checklist {source_date, y_real, hook_rule, compliance, math} -> true/false")
     o = a.parse_args()
+    if o.shelf != "evergreen" and not o.expires:
+        raise SystemExit("--shelf news/policy ke saath --expires YYYY-MM-DD do")
 
     folder = os.path.join(ROOT, "posts", o.id)
     if os.path.exists(os.path.join(folder, "post.json")):
@@ -98,8 +104,11 @@ def main():
             "why": o.why or why_from(full), "viral": o.viral, "sources": sources_from(full), "series": o.series, "style": o.style,
             "source": o.source, "created_at": datetime.now(IST).isoformat(timespec="minutes"),
             "slides": slides, "status": "draft", "suggested_at": sug, "scheduled_at": None,
+            "shelf": o.shelf, "expires_at": o.expires,
             "order": 0, "ig_media_id": None, "permalink": None, "error": None,
             "history": [{"at": datetime.now(IST).isoformat(timespec="minutes"), "event": "draft", "by": o.task}]}
+    if o.checks:
+        post["checks"] = json.load(open(o.checks, encoding="utf-8"))
     if o.review:
         rv = json.load(open(o.review, encoding="utf-8"))
         rv.setdefault("reviewed_at", datetime.now(IST).isoformat(timespec="minutes"))
