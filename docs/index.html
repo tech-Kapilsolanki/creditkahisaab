@@ -179,6 +179,7 @@ async function downloadPost(p,mode){
   for(const s of p.slides){i++;msg.textContent=`Image ${i}/${p.slides.length} la raha hoon...`;
    files.push({name:`${p.id}/${String(i).padStart(2,'0')}.jpg`,data:await fileBytes(p.id,s)})}
   let cap='';try{cap=new TextDecoder().decode(await fileBytes(p.id,'caption.txt'))}catch(e){}
+  if(p.reel&&mode==='zip'){for(const [f,n] of [[p.reel.video,'reel.mp4'],[p.reel.cover,'thumbnail.jpg'],[p.reel.voiceover||'voiceover.txt','voiceover.txt']]){msg.textContent=n+' la raha hoon...';try{files.push({name:`${p.id}/${n}`,data:await fileBytes(p.id,f)})}catch(e){}}}
   if(mode==='share'){
    const fs=files.map(f=>new File([f.data],f.name.split('/').pop(),{type:'image/jpeg'}));
    if(cap&&navigator.clipboard)try{await navigator.clipboard.writeText(cap)}catch(e){}
@@ -253,7 +254,7 @@ function render(){
 }
 const by=k=>(a,b)=>String(a[k]||'9').localeCompare(String(b[k]||'9'));
 
-function chip(p){return `<span class="chip s-${esc(p.status)}">${({draft:'Draft',approved:'Scheduled',published:'Live',failed:'Fail',missed:'Miss',skipped:'Skip'})[p.status]||esc(p.status)}</span>`}
+function chip(p){return `<span class="chip s-${esc(p.status)}">${({draft:'Draft',approved:'Scheduled',published:'Live',failed:'Fail',missed:'Miss',skipped:'Skip'})[p.status]||esc(p.status)}</span>${p.reel?' <span class="chip">🎬 Reel</span>':''}`}
 function renderBoard(){
  const start=nowIST();start.setHours(0,0,0,0);
  const days=[...Array(14)].map((_,i)=>{const d=new Date(start);d.setDate(d.getDate()+i);return d});
@@ -408,7 +409,14 @@ function openPost(id){
  const d=base?dayKey(base):todayKey(),t=base?hhmm(base):'19:30';
  $('#sheetIn').innerHTML=`<div style="display:flex;justify-content:space-between;gap:10px;align-items:start"><div><div>${catChip(p.category)} ${chip(p)} ${tagChips(p)} <span class="small">${esc(p.series||'')} · ${p.slides.length} slides</span></div><h2 style="font-size:22px;margin-top:6px">${esc(p.title)}</h2></div><button id="x" aria-label="Band karo">✕</button></div>
   <div class="slides">${p.slides.map(s=>`<img alt="" src="${raw(p.id,s)}">`).join('')}</div>
-  <div class="btns" style="margin-top:8px"><button id="bDl">⬇ Saari images download (${p.slides.length} + caption)</button>${navigator.canShare?'<button id="bShare">📱 Phone mein save / share</button>':''}</div><p class="small" id="dlMsg"></p>
+  ${p.reel?`<div class="box" id="reelBox"><h3>🎬 Explainer Reel (${p.reel.seconds||''}s) + thumbnail</h3>
+   <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:flex-start">
+    <video controls playsinline preload="metadata" poster="${raw(p.id,p.reel.cover)}" src="${raw(p.id,p.reel.video)}" style="width:min(220px,46%);aspect-ratio:9/16;border-radius:10px;background:#000"></video>
+    <div style="flex:1;min-width:180px"><img alt="Thumbnail" src="${raw(p.id,p.reel.cover)}" style="width:110px;aspect-ratio:9/16;object-fit:cover;border-radius:8px"><p class="small">Thumbnail (cover)</p>
+     <div class="btns"><button id="bVid">⬇ Video</button><button id="bCov">⬇ Thumbnail</button><button id="bVo">📋 Voiceover copy</button><button id="bCap">📋 Caption copy</button></div>
+     <p class="small" id="reelMsg">Instagram mein reel upload karo → Voiceover → neeche wali script padho → cover mein ye thumbnail lagao.</p></div></div>
+   <details style="margin-top:8px"><summary>Voiceover script</summary><pre id="voTxt" style="white-space:pre-wrap;font:inherit;font-size:14px">...</pre></details></div>`:''}
+  <div class="btns" style="margin-top:8px"><button id="bDl">⬇ Saari images download (${p.slides.length} + caption${p.reel?' + reel':''})</button>${navigator.canShare?'<button id="bShare">📱 Phone mein save / share</button>':''}</div><p class="small" id="dlMsg"></p>
   ${p.why?`<div class="box"><h3>Kyun banaya</h3><p>${esc(p.why)}</p></div>`:''}
   ${reviewBox(p)}
   ${p.viral?`<div class="box"><h3>Kyun chal sakta hai</h3><p>${esc(p.viral)}</p></div>`:''}
@@ -429,6 +437,16 @@ function openPost(id){
  $('#sheet').classList.add('open');
  $('#x').onclick=()=>$('#sheet').classList.remove('open');
  $('#bDl').onclick=()=>downloadPost(p,'zip');
+ if(p.reel){
+  const msg=$('#reelMsg');
+  fileBytes(p.id,p.reel.voiceover||'voiceover.txt').then(b=>$('#voTxt').textContent=new TextDecoder().decode(b)).catch(()=>$('#voTxt').textContent='(script nahi mila)');
+  const one=async(f,name,type)=>{try{msg.textContent='Download ho raha hai...';const b=await fileBytes(p.id,f);const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([b],{type}));a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);msg.textContent=name+' download ho gaya.'}catch(e){msg.textContent='Download nahi hua: '+(e.message||e)}};
+  $('#bVid').onclick=()=>one(p.reel.video,`${p.id}-reel.mp4`,'video/mp4');
+  $('#bCov').onclick=()=>one(p.reel.cover,`${p.id}-thumbnail.jpg`,'image/jpeg');
+  const copy=async(f,label)=>{try{const t=new TextDecoder().decode(await fileBytes(p.id,f));await navigator.clipboard.writeText(t);msg.textContent=label+' copy ho gaya.'}catch(e){msg.textContent='Copy nahi hua: '+(e.message||e)}};
+  $('#bVo').onclick=()=>copy(p.reel.voiceover||'voiceover.txt','Voiceover script');
+  $('#bCap').onclick=()=>copy('caption.txt','Caption');
+ }
  if($('#bShare'))$('#bShare').onclick=()=>downloadPost(p,'share');
  if(p.status==='published')return;
  let capSha=null;

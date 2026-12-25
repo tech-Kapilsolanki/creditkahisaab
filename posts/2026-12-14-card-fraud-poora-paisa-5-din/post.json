@@ -67,6 +67,12 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2026-12-25T23:25+05:30",
+   "event": "reel",
+   "by": "claude",
+   "note": "explainer reel 60s"
   }
  ],
  "review": {
@@ -114,5 +120,12 @@
  "priority": "hot",
  "priority_why": "Naya rule 1 Jan 2027 se; ₹25,000 wali reels trend par",
  "shelf": "policy",
- "expires_at": null
+ "expires_at": null,
+ "reel": {
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "voiceover": "voiceover.txt",
+  "seconds": 60,
+  "made_at": "2026-12-25T23:25+05:30"
+ }
 }
