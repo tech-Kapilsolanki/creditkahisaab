@@ -42,7 +42,7 @@
   "06.jpg",
   "07.jpg"
  ],
- "status": "draft",
+ "status": "published",
  "suggested_at": "2026-12-26T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
@@ -85,6 +85,11 @@
    "at": "2026-12-25T21:40+05:30",
    "by": "claude",
    "what": "date 2026-12-13 -> 2026-12-26 (Kapil: purani date nikal gayi)"
+  },
+  {
+   "at": "2026-12-26T06:11:14.167Z",
+   "event": "manual published",
+   "by": "panel"
   }
  ],
  "review": {
@@ -116,12 +121,12 @@
   "gemini": {
    "score": 6.8,
    "scores": {
-    "hook": 8.0,
+    "hook": 8,
     "clarity": 6.5,
-    "accuracy": 6.0,
+    "accuracy": 6,
     "useful": 7.5,
     "share": 7.5,
-    "design": 8.0
+    "design": 8
    },
    "better_hook": "Axis Atlas holders: 1 Jan se miles 75% down?",
    "better": [
@@ -209,5 +214,8 @@
   }
  ],
  "shelf": "news",
- "expires_at": "2026-12-31"
+ "expires_at": "2026-12-31",
+ "published_at": "2026-12-26T06:11:00.000Z",
+ "manual": true,
+ "posted_as": "carousel"
 }
