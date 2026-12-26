@@ -101,25 +101,25 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 8.0,
+   "score": 8.2,
    "scores": {
-    "hook": 8.2,
-    "clarity": 8.3,
-    "accuracy": 7.4,
+    "hook": 8.5,
+    "clarity": 8.1,
+    "accuracy": 8.4,
     "useful": 8.5,
-    "share": 8.1,
-    "design": 8.2
+    "share": 8.2,
+    "design": 8.0
    },
-   "better_hook": "Card fraud hua? ₹25,000 nahi, poora paisa wapas milega",
+   "better_hook": "Card fraud hua? Galti nahi toh poora paisa wapas",
    "better": [
-    "Clarify karo ki no-fault zero liability aaj bhi valid hai, 2027 se sirf naye shadow reversal aur safety-net rules aayenge.",
-    "Slide 4 pe 'shadow reversal' ko bracket mein turant aasan bhasha ('temporary adjustment') mein samjhao.",
-    "Slide 1 ka subtext chhota karo taaki cover glanceable rahe aur scroll turant ruke."
+    "Slide 1 par '1 Jan 2027 se' ko thoda aur highlight karo taaki log aaj ke fraud par yeh claim na dhoondhein.",
+    "Slide 2 ke bottom footnote ka font size bada karo, phone par padhna kaafi mushkil hai.",
+    "Slide 5 mein clear likho ki 1930 complaint acknowledgement number bank dispute form mein dalna zaroori hai."
    ],
-   "risk": "Post se galat message ja sakta hai ki no-fault refund sirf 2027 ke baad milega, jabki RBI ke maujuda 2017 rules ke tehat zero liability aaj bhi milti hai.",
+   "risk": "Rule 1 Jan 2027 se effective hai, agar user ne date miss ki toh woh aaj ke fraud par 5-din shadow reversal maang kar confuse ho sakta hai.",
    "model": "gemini-3.8-flash",
-   "fp": "cd595a1546c4bce1",
-   "reviewed_at": "2026-12-25T22:56+05:30"
+   "fp": "14c14727d063dbbd",
+   "reviewed_at": "2026-12-26T19:57+05:30"
   }
  },
  "look": "bold",
