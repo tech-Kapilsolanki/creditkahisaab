@@ -56,6 +56,12 @@ def metrics(mid):
     return {}
 
 
+def sc(url):
+    """Instagram shortcode from a /p/ or /reel/ link."""
+    m = re.search(r"instagram\.com/(?:p|reels?)/([A-Za-z0-9_-]+)", url or "")
+    return m.group(1) if m else ""
+
+
 def main():
     uid = os.environ["IG_USER_ID"]
     ours = {}
@@ -64,11 +70,12 @@ def main():
         cap = open(os.path.join(os.path.dirname(pj), "caption.txt"), encoding="utf-8").read()
         info = {"post_id": p["id"], "category": p.get("category"), "style": p.get("style"), "tags": p.get("tags", [])}
         if p.get("ig_media_id"): ours[p["ig_media_id"]] = info
+        if p.get("permalink"): ours["pl:" + sc(p["permalink"])] = info  # manually posted (panel "khud post kiya")
         ours["fp:" + fp(cap)] = info
     media = get(f"{uid}/media", fields="id,caption,media_type,timestamp,permalink,like_count,comments_count", limit=50).get("data", [])
     out = []
     for m in media:
-        info = ours.get(m["id"]) or ours.get("fp:" + fp(m.get("caption"))) or {}
+        info = ours.get(m["id"]) or ours.get("pl:" + sc(m.get("permalink"))) or ours.get("fp:" + fp(m.get("caption"))) or {}
         mt = metrics(m["id"])
         mt.setdefault("likes", m.get("like_count")); mt.setdefault("comments", m.get("comments_count"))
         out.append({"id": m["id"], "permalink": m.get("permalink"), "timestamp": m.get("timestamp"),

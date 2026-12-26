@@ -422,7 +422,9 @@ function openPost(id){
   ${p.viral?`<div class="box"><h3>Kyun chal sakta hai</h3><p>${esc(p.viral)}</p></div>`:''}
   ${(p.sources||[]).length?`<div class="box"><h3>Sources (${p.sources.length})</h3><ul class="src">${p.sources.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}</li>`).join('')}</ul></div>`:'<div class="box"><h3>Sources</h3><p class="small">Is post ke saath source nahi jode gaye.</p></div>'}
   ${p.error?`<div class="msg err">${esc(p.error)}</div>`:''}
-  ${p.status==='published'?`<div class="msg">Live: ${nice(p.published_at)} ${p.permalink?`· <a href="${esc(p.permalink)}" target="_blank" rel="noopener">Instagram pe dekho</a>`:''}</div>`:`
+  ${p.status==='published'?`<div class="msg">Live: ${nice(p.published_at)}${p.manual?' · khud post kiya'+(p.posted_as?' ('+esc(p.posted_as)+')':''):''} ${p.permalink?`· <a href="${esc(p.permalink)}" target="_blank" rel="noopener">Instagram pe dekho</a>`:''}</div>
+   ${p.manual?`<div class="box"><label>Instagram link ${p.permalink?'(badlo)':'(jodo, taaki stats mil sakein)'}<input id="mLink" placeholder="https://www.instagram.com/p/..." value="${esc(p.permalink||'')}"></label>
+   <div class="btns"><button id="mLinkSave">Link save karo</button><button class="bad" id="mUndo">Galti se mark kiya: wapas draft</button></div></div>`:''}`:`
   <div class="two"><label>Din<input type="date" id="fD" value="${d}"></label><label>Time (IST)<input type="time" id="fT" value="${t}" step="300"></label></div>
   <div id="warn" class="small"></div>
   <label>Caption <span id="cc" class="small"></span><textarea id="fC">Load ho raha hai…</textarea></label>
@@ -432,6 +434,12 @@ function openPost(id){
    ${p.status==='approved'?'<button id="bDraft">Wapas draft</button>':''}
    ${p.status!=='skipped'?'<button class="bad" id="bSkip">Skip (post nahi karna)</button>':''}
   </div>
+  <div class="box" style="margin-top:10px"><h3>✅ Maine khud post kar diya</h3>
+   <p class="small">Instagram app / Meta Business Suite se khud daala? Yahan mark karo: post "Post ho gaye" mein chala jayega aur publisher ise dobara nahi daalega.</p>
+   <div class="two"><label>Kab daala (IST)<input type="datetime-local" id="mWhen" value="${toLocalInput(new Date())}"></label>
+   <label>Kya daala<select id="mAs"><option value="carousel">Carousel</option>${p.reel?'<option value="reel" selected>Reel</option><option value="carousel + reel">Carousel + Reel</option>':''}</select></label></div>
+   <label>Instagram link (optional, baad mein bhi jod sakte ho)<input id="mLink" placeholder="https://www.instagram.com/p/..."></label>
+   <div class="btns"><button class="pri" id="mDone">Haan, post ho gaya</button></div></div>
   ${blockApprove(p)?`<p class="small" style="color:var(--red)">${esc(blockApprove(p))}</p>`:''}<p class="small">"Haan" dabate hi ye post approved ho jaata hai aur aapka GitHub Action usi time pe Instagram pe daal dega. Uske baad caption ya slides badalni ho toh pehle "Wapas draft" karo.</p>`}
   <p class="small">Kit: ${esc(p.source||'—')} · Bana: ${esc(nice(p.created_at))}</p>`;
  $('#sheet').classList.add('open');
@@ -472,6 +480,13 @@ function openPost(id){
  $('#bApprove').onclick=e=>act(e.target,async()=>{await saveCap();await savePost(p,{status:'approved',scheduled_at:toISO($('#fD').value,$('#fT').value),error:null},'approved')},'Approved. Tay time pe post ho jayega.');
  $('#bNow').onclick=e=>act(e.target,async()=>{await saveCap();const n=new Date(Date.now()+60000).toISOString();await savePost(p,{status:'approved',scheduled_at:n,error:null},'approved (now)')},'Approved. Agle 15-20 minute mein live hoga.');
  if($('#bDraft'))$('#bDraft').onclick=e=>act(e.target,()=>savePost(p,{status:'draft',scheduled_at:null},'back to draft'),'Draft mein wapas.');
+ const igOk=u=>!u||/^https:\/\/(www\.)?instagram\.com\/(p|reel|reels)\/[A-Za-z0-9_-]+/.test(u);
+ if($('#mDone'))$('#mDone').onclick=e=>{const link=$('#mLink').value.trim();if(!igOk(link)){toast('Link instagram.com/p/... ya /reel/... wala hona chahiye');return}
+  const w=$('#mWhen').value?new Date($('#mWhen').value).toISOString():new Date().toISOString();
+  act(e.target,()=>savePost(p,{status:'published',published_at:w,manual:true,posted_as:$('#mAs').value,permalink:link||null,scheduled_at:null,error:null},'manual published'),'Badhai! "Post ho gaye" mein chala gaya.')};
+ if($('#mLinkSave'))$('#mLinkSave').onclick=e=>{const link=$('#mLink').value.trim();if(!igOk(link)||!link){toast('Sahi Instagram link daalo');return}
+  act(e.target,()=>savePost(p,{permalink:link},'manual link',true),'Link save ho gaya.')};
+ if($('#mUndo'))$('#mUndo').onclick=e=>act(e.target,()=>savePost(p,{status:'draft',published_at:null,manual:false,posted_as:null,permalink:null},'manual undo',true),'Wapas draft kar diya.');
  if($('#bSkip'))$('#bSkip').onclick=e=>act(e.target,()=>savePost(p,{status:'skipped',scheduled_at:null},'skipped'),'Skip kar diya.');
 }
 
@@ -522,11 +537,12 @@ async function geminiNow(p,caption,say){
  const rv={score:cl(out.score),scores:Object.fromEntries(CRIT.map(([k])=>[k,cl((out.scores||{})[k]||0)])),better_hook:String(out.better_hook||'').slice(0,120),
   better:(out.better||[]).map(x=>String(x).slice(0,220)).slice(0,5),risk:String(out.risk||'').slice(0,300),model,fp,reviewed_at:new Date().toISOString(),via:'panel'};
  return rv}
-async function savePost(p,patch,event){
+function toLocalInput(d){const z=new Date(d.getTime()-d.getTimezoneOffset()*60000);return z.toISOString().slice(0,16)}
+async function savePost(p,patch,event,manualEdit){
  if(!cfg.tok)throw new Error('Settings mein token daalo');
  const fresh=await gh(`contents/posts/${p.id}/post.json?ref=${cfg.branch}`);
  const cur=JSON.parse(b64d(fresh.content));
- if(cur.status==='published')throw new Error('Ye post pehle hi live ho chuka hai');
+ if(cur.status==='published'&&!(manualEdit&&cur.manual))throw new Error('Ye post pehle hi live ho chuka hai');
  Object.assign(cur,patch);(cur.history=cur.history||[]).push({at:new Date().toISOString(),event,by:'panel'});
  await gh(`contents/posts/${p.id}/post.json`,{method:'PUT',body:JSON.stringify({message:`panel: ${event} ${p.id}`,content:b64e(JSON.stringify(cur,null,1)),sha:fresh.sha,branch:cfg.branch})});
 }
