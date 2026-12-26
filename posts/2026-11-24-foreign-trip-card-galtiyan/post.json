@@ -1,139 +1,144 @@
 {
-  "id": "2026-11-24-foreign-trip-card-galtiyan",
-  "title": "Foreign trip pe card ki 5 galtiyan",
-  "pillar": "CARDS",
-  "series": "Kitne hain?",
-  "style": "tweetcard",
-  "source": "carousel-kits/2026-11-24-foreign-trip-card-galtiyan",
-  "created_at": "2026-11-26T21:17+05:30",
-  "slides": [
-    "01.jpg",
-    "02.jpg",
-    "03.jpg",
-    "04.jpg",
-    "05.jpg",
-    "06.jpg",
-    "07.jpg"
-  ],
-  "status": "draft",
-  "suggested_at": "2027-01-02T19:30:00+05:30",
-  "scheduled_at": null,
-  "order": 0,
-  "ig_media_id": null,
-  "permalink": null,
-  "error": null,
-  "history": [
-    {
-      "at": "2026-11-26T21:17+05:30",
-      "event": "draft",
-      "by": "chat"
-    },
-    {
-      "at": "2026-12-11T00:11+05:30",
-      "event": "redated",
-      "by": "Claude (chat)",
-      "note": "suggested None beet gaya tha, naya 2027-01-02"
-    },
-    {
-      "at": "2026-12-26T20:10+05:30",
-      "event": "gap check",
-      "by": "claude",
-      "note": "caption: card controls"
-    },
-    {
-      "at": "2026-12-26T20:15:21+05:30",
-      "by": "claude",
-      "what": "Slide 4 photo badli (Golden Bridge -> Turtle building, peeli t-shirt): slide 4 aur 5 mein same kapde the"
-    }
-  ],
-  "category": "CARD",
-  "tags": [
-    "OLD",
-    "Travel"
-  ],
-  "why": "Aapki travel photos thi, aur December-January trip season hai. Top content kehta hai: 'foreign trip pe forex card le lo.' Hum jodte hain: 5 galtiyan jo card wale khud karte hain (international usage OFF, INR chunna/DCC, 3.5% markup + GST, ATM cash advance, hotel block) aur ₹1 lakh pe ₹4,130 ka example.",
-  "viral": "'Kitni galtiyan ki? Number comment karo' wala sawaal: log ek number likh ke jawab dete hain, isliye comments jaldi aate hain. Trip plan karne wale dost ko bhejne layak hai (shares). Asli travel photos pe tweet card hai, toh ad jaisa nahi lagta.",
-  "sources": [
-    {
-      "title": "RBI circular 15 Jan 2020: naye cards pe international/online usage by default band",
-      "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11788"
-    },
-    {
-      "title": "HDFC Bank: international usage app se ON/OFF",
-      "url": "https://www.hdfc.bank.in/credit-cards/enhanced-security-for-card-transactions"
-    },
-    {
-      "title": "SBI Card MITC (interest 3.75%/mahina tak, GST, foreign currency markup)",
-      "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
-    },
-    {
-      "title": "Note: DCC aur hotel deposit block aam practice hai, ek official source nahi; apne card ka MITC dekho",
-      "url": ""
-    }
-  ],
-  "look": "tweetcard",
-  "hook_type": "loss",
-  "review": {
-    "claude": {
-      "score": 6.9,
-      "scores": {
-        "hook": 6,
-        "clarity": 8,
-        "accuracy": 7.5,
-        "useful": 7.5,
-        "share": 7.5,
-        "design": 7
-      },
-      "better_hook": "Videsh mein card chalaya? ₹4,130 extra kat sakte hain",
-      "better": [
-        "Cover pe sawaal ki jagah paisa rakho: ₹4,130 wala number slide 4 se utha ke slide 1 pe lao.",
-        "Markup har card ka alag hota hai (0% se 3.5%); slide 4 pe likho 'apne card ka MITC dekho', warna kuch logon ke liye number galat lagega.",
-        "Aakhri slide se pehle 5 galtiyon ki ek checklist slide jodo, ye save karwati hai.",
-        "Date 24 Nov nikal chuki hai: shaadi/holiday season (Dec) ke saath post karo, 'December trip pe ja rahe ho?' angle ke saath."
-      ],
-      "reviewed_at": "2026-12-01T23:45+05:30",
-      "by": "Claude (slides + caption dekh ke)"
-    },
-    "gemini": {
-      "score": 7.5,
-      "scores": {
-        "hook": 6.2,
-        "clarity": 8.5,
-        "accuracy": 9.0,
-        "useful": 8.3,
-        "share": 8.0,
-        "design": 6.8
-      },
-      "better_hook": "Foreign trip pe card ki 5 galtiyan, ₹4,000 bachega!",
-      "better": [
-        "White text box ki position har slide pe consistent rakho, upar-neeche jump karne se reading flow toot-ta hai.",
-        "Hook ko generic question ki jagah direct loss ya warning trigger se shuru karo.",
-        "Slide 3 mein batao ki DCC chunne par bhi card ka markup/fee lag sakti hai, double loss hota hai.",
-        "Slide 4 mein 0% forex markup credit cards check karne ka tip add karo."
-      ],
-      "risk": "",
-      "model": "gemini-3.8-flash",
-      "fp": "d39092f258119690",
-      "reviewed_at": "2026-12-11T00:40+05:30"
-    }
+ "id": "2026-11-24-foreign-trip-card-galtiyan",
+ "title": "Trip pe card chalaya? ₹1 lakh pe ₹4,130 extra",
+ "pillar": "CARDS",
+ "series": "Kitne hain?",
+ "style": "tweetcard",
+ "source": "carousel-kits/2026-11-24-foreign-trip-card-galtiyan",
+ "created_at": "2026-11-26T21:17+05:30",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "status": "draft",
+ "suggested_at": "2026-12-27T09:00:00+05:30",
+ "scheduled_at": null,
+ "order": 0,
+ "ig_media_id": null,
+ "permalink": null,
+ "error": null,
+ "history": [
+  {
+   "at": "2026-11-26T21:17+05:30",
+   "event": "draft",
+   "by": "chat"
   },
-  "priority": "old",
-  "priority_why": "Rating 6.9, sabse kamzor",
-  "gap_check": {
-    "map": [
-      {
-        "status": "✓",
-        "option": "International ON, DCC, markup, ATM cash, deposit block",
-        "who": "Card community",
-        "url": ""
-      },
-      {
-        "status": "✗→✓",
-        "option": "Trip ke baad international OFF + limit (RBI card controls)",
-        "who": "RBI circular 2020",
-        "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11788"
-      }
-    ],
-    "changed": "Caption mein bonus tip."
+  {
+   "at": "2026-12-11T00:11+05:30",
+   "event": "redated",
+   "by": "Claude (chat)",
+   "note": "suggested None beet gaya tha, naya 2027-01-02"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "caption: card controls"
+  },
+  {
+   "at": "2026-12-26T20:15:21+05:30",
+   "by": "claude",
+   "what": "Slide 4 photo badli (Golden Bridge -> Turtle building, peeli t-shirt): slide 4 aur 5 mein same kapde the"
+  },
+  {
+   "at": "2026-12-26T23:43:12+05:30",
+   "by": "claude",
+   "what": "Naya hook (₹4,130 money-first), handle @everysavingcounts, Kapil ke kehne pe 27 Dec subah 9:00"
   }
+ ],
+ "category": "CARD",
+ "tags": [
+  "OLD",
+  "Travel"
+ ],
+ "why": "Aapki travel photos thi, aur December-January trip season hai. Top content kehta hai: 'foreign trip pe forex card le lo.' Hum jodte hain: 5 galtiyan jo card wale khud karte hain (international usage OFF, INR chunna/DCC, 3.5% markup + GST, ATM cash advance, hotel block) aur ₹1 lakh pe ₹4,130 ka example.",
+ "viral": "'Kitni galtiyan ki? Number comment karo' wala sawaal: log ek number likh ke jawab dete hain, isliye comments jaldi aate hain. Trip plan karne wale dost ko bhejne layak hai (shares). Asli travel photos pe tweet card hai, toh ad jaisa nahi lagta.",
+ "sources": [
+  {
+   "title": "RBI circular 15 Jan 2020: naye cards pe international/online usage by default band",
+   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11788"
+  },
+  {
+   "title": "HDFC Bank: international usage app se ON/OFF",
+   "url": "https://www.hdfc.bank.in/credit-cards/enhanced-security-for-card-transactions"
+  },
+  {
+   "title": "SBI Card MITC (interest 3.75%/mahina tak, GST, foreign currency markup)",
+   "url": "https://www.sbicard.com/en/most-important-terms-and-conditions.page"
+  },
+  {
+   "title": "Note: DCC aur hotel deposit block aam practice hai, ek official source nahi; apne card ka MITC dekho",
+   "url": ""
+  }
+ ],
+ "look": "tweetcard",
+ "hook_type": "loss",
+ "review": {
+  "claude": {
+   "score": 6.9,
+   "scores": {
+    "hook": 6,
+    "clarity": 8,
+    "accuracy": 7.5,
+    "useful": 7.5,
+    "share": 7.5,
+    "design": 7
+   },
+   "better_hook": "Videsh mein card chalaya? ₹4,130 extra kat sakte hain",
+   "better": [
+    "Cover pe sawaal ki jagah paisa rakho: ₹4,130 wala number slide 4 se utha ke slide 1 pe lao.",
+    "Markup har card ka alag hota hai (0% se 3.5%); slide 4 pe likho 'apne card ka MITC dekho', warna kuch logon ke liye number galat lagega.",
+    "Aakhri slide se pehle 5 galtiyon ki ek checklist slide jodo, ye save karwati hai.",
+    "Date 24 Nov nikal chuki hai: shaadi/holiday season (Dec) ke saath post karo, 'December trip pe ja rahe ho?' angle ke saath."
+   ],
+   "reviewed_at": "2026-12-01T23:45+05:30",
+   "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 7.5,
+   "scores": {
+    "hook": 6.2,
+    "clarity": 8.5,
+    "accuracy": 9.0,
+    "useful": 8.3,
+    "share": 8.0,
+    "design": 6.8
+   },
+   "better_hook": "Foreign trip pe card ki 5 galtiyan, ₹4,000 bachega!",
+   "better": [
+    "White text box ki position har slide pe consistent rakho, upar-neeche jump karne se reading flow toot-ta hai.",
+    "Hook ko generic question ki jagah direct loss ya warning trigger se shuru karo.",
+    "Slide 3 mein batao ki DCC chunne par bhi card ka markup/fee lag sakti hai, double loss hota hai.",
+    "Slide 4 mein 0% forex markup credit cards check karne ka tip add karo."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "d39092f258119690",
+   "reviewed_at": "2026-12-11T00:40+05:30"
+  }
+ },
+ "priority": "old",
+ "priority_why": "Rating 6.9, sabse kamzor",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "International ON, DCC, markup, ATM cash, deposit block",
+    "who": "Card community",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Trip ke baad international OFF + limit (RBI card controls)",
+    "who": "RBI circular 2020",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11788"
+   }
+  ],
+  "changed": "Caption mein bonus tip."
+ }
 }
