@@ -1,0 +1,34 @@
+{
+ "pillar": "CARDS",
+ "series": "Fine Print ka Hisaab",
+ "style": "brand",
+ "source": "carousel-kits/2026-12-02-axis-atlas-10000-se-5000",
+ "id": "2026-12-27-esc-cibil-750-5-wajah",
+ "title": "Bill time pe bharte ho, phir bhi CIBIL kam?",
+ "category": "CIBIL",
+ "status": "draft",
+ "slides": [
+  "01.jpg",
+  "02.jpg",
+  "03.jpg",
+  "04.jpg",
+  "05.jpg",
+  "06.jpg",
+  "07.jpg"
+ ],
+ "suggested_at": "2026-12-27T19:30:00+05:30",
+ "scheduled_at": null,
+ "shelf": "evergreen",
+ "expires_at": null,
+ "look": "bold",
+ "priority": "warm",
+ "priority_why": "Naye profile ka evergreen post",
+ "viral": "Naye profile @everysavingcounts ke liye Hisaab Bold look mein dobara banaya.",
+ "history": [
+  {
+   "at": "2026-12-26T22:51:44+05:30",
+   "by": "claude",
+   "what": "@everysavingcounts ke liye Bold look mein banaya"
+  }
+ ]
+}

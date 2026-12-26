@@ -100,7 +100,7 @@ def top_y(look):
 
 def cover(im, d, t, look, s):
     y = top_y(look) + 10
-    k = s.get("kicker", "CREDIT KA HISAAB")
+    k = s.get("kicker", "EVERY SAVING COUNTS")
     kw = d.textlength(k, font=F(30)) + 50
     d.rounded_rectangle([M, y, M + kw, y + 60], 30, fill=t["ink"])
     d.text((M + kw / 2, y + 30), k, font=F(30), fill=(255, 255, 255), anchor="mm")

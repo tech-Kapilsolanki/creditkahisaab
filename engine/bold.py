@@ -82,7 +82,7 @@ def arrow(d, x, y, w, col, th=8):
 
 
 def chrome(d, t, spec, i, n):
-    tag = spec.get("tag") or "CREDIT KA HISAAB"
+    tag = spec.get("tag") or R.BRAND
     f = D(30, 700, 90); w = d.textlength(tag, font=f) + 34
     d.rounded_rectangle([M, 58, M + w, 104], 8, fill=t["accent"])
     d.text((M + 17, 81), tag, font=f, fill=WHITE, anchor="lm")

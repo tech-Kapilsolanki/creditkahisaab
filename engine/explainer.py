@@ -63,7 +63,7 @@ def chrome(d, chapter, tg, si):
     f = D(40, 700, 90); w = d.textlength(chapter, font=f) + 40
     d.rounded_rectangle([M, 150, M + w, 210], 10, fill=YEL if si else ACC)
     d.text((M + 20, 180), chapter, font=f, fill=INK if si else WHITE, anchor="lm")
-    d.text((W - M, 180), "@creditkahisaab", font=P(30, "Medium"), fill=MUTED, anchor="rm")
+    d.text((W - M, 180), "@everysavingcounts", font=P(30, "Medium"), fill=MUTED, anchor="rm")
     # progress bar: one segment per scene
     n = len(SCENES); gap = 10; sw = (W - 2 * M - gap * (n - 1)) / n
     for i in range(n):
@@ -243,7 +243,7 @@ def frame(si, t):
     S = SCENES[si]; dur = S["dur"]
     im = background().copy(); d = ImageDraw.Draw(im)
     tg = sum(dur_of(k) for k in range(si)) + t
-    chrome(d, S.get("chapter") or SPEC.get("tag", "CREDIT KA HISAAB"), tg, si)
+    chrome(d, S.get("chapter") or SPEC.get("tag", "EVERY SAVING COUNTS"), tg, si)
     KIND[S["kind"]](d, t, S)
     subtitle(d, S["subs"], t, dur)
     if si and t < 0.2:

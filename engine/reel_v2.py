@@ -31,7 +31,7 @@ def F(sz, w="Bold"):
         _fc[k] = ImageFont.truetype(GF + f"Poppins-{w}.ttf", int(sz))
     return _fc[k]
 
-BRAND, HANDLE = "CREDIT KA HISAAB", "@creditkahisaab"
+BRAND, HANDLE = "EVERY SAVING COUNTS", "@everysavingcounts"
 TOPIC_TAG = "NO COST EMI"          # change per reel
 NAVY = (11, 19, 43)
 WHITE, MUTED = (242, 246, 255), (168, 182, 220)

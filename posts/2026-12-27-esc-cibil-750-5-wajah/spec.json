@@ -1,0 +1,123 @@
+{
+ "tag": "CIBIL SCORE",
+ "category": "CIBIL",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Bill time pe bharte ho, phir bhi CIBIL kam?",
+   "hl": "CIBIL KAM?",
+   "big": "750+",
+   "sub": "Ye 5 chhupi wajah ho sakti hain. Swipe karo."
+  },
+  {
+   "type": "tip",
+   "n": 1,
+   "title": "Kabhi-kabhi late, ya sirf Minimum Due",
+   "body": "Ek bhi 30+ din late payment saalon tak report mein dikhti hai.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Auto-debit: poora bill (Total Due)",
+      true
+     ],
+     [
+      "Sirf Minimum Due bharna",
+      false
+     ],
+     [
+      "Due date se 2-3 din pehle bharo",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "type": "tip",
+   "n": 2,
+   "title": "Card limit ka 30% se zyada use",
+   "body": "Example: ₹1 lakh limit pe kharcha ₹30,000 se kam rakhne ki koshish karo.",
+   "visual": {
+    "kind": "bar",
+    "label": "Limit use (example)",
+    "value": 80,
+    "max": 100,
+    "ok": false,
+    "limit": 30,
+    "limit_label": "30% line",
+    "value_label": "80%"
+   },
+   "pro": "Bank aksar statement date wala balance report karta hai. Bada kharcha hua? Statement date se pehle kuch bhar do."
+  },
+  {
+   "type": "tip",
+   "n": 3,
+   "title": "Kam time mein kai jagah apply",
+   "body": "Har loan ya card application ek hard enquiry hai. Kai enquiry = 'credit ka bhookha' signal.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Score khud check",
+      "Safe",
+      true
+     ],
+     [
+      "Mahine mein 5 apply",
+      "Risk",
+      false
+     ]
+    ]
+   },
+   "pro": "Apna score khud check karna soft enquiry hai, isse score nahi girta."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Sabse purana card band kar diya",
+   "body": "Lambi credit history score ko sahara deti hai. Free (LTF) purana card chalu rakho.",
+   "visual": {
+    "kind": "check",
+    "items": [
+     [
+      "Purana LTF card chalu",
+      true
+     ],
+     [
+      "Sabse purana card close",
+      false
+     ]
+    ]
+   },
+   "pro": "Purane card pe saal mein 1-2 chhoti payment karte raho, warna bank use band kar sakta hai."
+  },
+  {
+   "type": "tip",
+   "n": 5,
+   "title": "Report mein galti",
+   "body": "Har bureau (CIBIL, Experian, Equifax, CRIF) se saal mein ek free full report milti hai. Galti dikhe to dispute karo.",
+   "visual": {
+    "kind": "compare",
+    "items": [
+     [
+      "Loan status",
+      "Closed",
+      true
+     ],
+     [
+      "Loan status",
+      "Settled",
+      false
+     ]
+    ]
+   },
+   "pro": "'Settled' status score ko nuksaan karta hai. Ho sake to poora chuka ke 'Closed' karwao."
+  },
+  {
+   "type": "cta",
+   "title": "Aapka score abhi kitna hai?",
+   "body": "Comment karo: A) 650 se kam  B) 650-750  C) 750+",
+   "hisaab": "Poora bill time pe, limit ka 30% se kam use, apply soch-samajh ke, purana card chalu, aur saal mein ek baar report check."
+  }
+ ]
+}
