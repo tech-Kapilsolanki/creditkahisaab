@@ -48,6 +48,11 @@ main{padding:18px max(4vw,16px) 60px;max-width:1320px;margin:auto}
 .pin .t{font-size:13px;font-weight:600;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .pin .m{font-size:12px;color:var(--mute);display:flex;gap:4px;flex-wrap:wrap;align-items:center}
 .pin.ghost{border:1px dashed var(--line);background:transparent;opacity:.85}
+.pin .pimg{position:relative;display:block;width:52px;height:65px}
+.pin .hot{position:absolute;top:-7px;left:-7px;background:#ff4d4f;color:#fff;font-size:10px;font-weight:800;padding:2px 5px;border-radius:6px;box-shadow:0 1px 4px rgba(0,0,0,.35);white-space:nowrap}
+.pin .hot.warm{background:#f5a623;color:#111}
+.pin.is-hot{border-color:#ff4d4f;box-shadow:0 0 0 1px #ff4d4f inset}
+
 a{color:var(--blue)}
 .pin .mv{display:flex;gap:4px;margin-top:4px}.pin .mv button{min-height:28px;padding:2px 8px;font-size:12px}
 .chip{display:inline-block;font-size:11px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
@@ -148,6 +153,8 @@ const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.
 const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
 const CAT={CIBIL:'CIBIL Score',CARD:'Credit Card',LOAN:'Loan',BUDGET:'Budgeting',OTHER:'Other'};
 const catChip=c=>`<span class="cat c-${esc(c||'OTHER')}">${esc(CAT[c]||c||'Other')}</span>`;
+const heat=p=>(p.tags||[]).includes('🔥 HOT')?'hot':(p.tags||[]).includes('WARM')?'warm':'';
+const pinImg=p=>`<span class="pimg"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}">${heat(p)==='hot'?'<span class="hot">🔥 HOT</span>':heat(p)==='warm'?'<span class="hot warm">WARM</span>':''}</span>`;
 const tagChips=p=>(p.tags||[]).map(t=>`<span class="chip s-skipped"${t==='🔥 HOT'?' style="background:#ff4d4f;color:#fff"':t==='WARM'?' style="background:#f5a623;color:#111"':''}${p.priority_why&&['🔥 HOT','WARM','OLD'].includes(t)?` title="${esc(p.priority_why)}"`:''}>${esc(t)}</span>`).join(' ');
 const DAYS=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
 const PILLAR={LOANS:'Mon',CARDS:'Tue',CIBIL:'Wed',BUDGET:'Thu',NEWS:'Fri'};
@@ -266,8 +273,8 @@ function renderBoard(){
  const col=d=>{const k=key(d);const list=sched.filter(p=>dayKey(p.scheduled_at)===k).sort((a,b)=>a.scheduled_at.localeCompare(b.scheduled_at));
   const gh_=ghosts.filter(p=>dayKey(p.suggested_at)===k);
   return `<div class="day ${k===todayKey()?'today':''}"><h3><b>${DAYS[d.getDay()]} ${d.getDate()}</b><span>${list.length?list.length+' post':''}</span></h3>
-  ${list.length?list.map((p,i)=>`<div class="pin k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.scheduled_at)} ${chip(p)} ${catChip(p.category)}</div>
-   ${p.status==='approved'&&list.length>1?`<div class="mv">${i>0?`<button data-swap="${esc(p.id)}|${esc(list[i-1].id)}" aria-label="Upar">↑ pehle</button>`:''}${i<list.length-1?`<button data-swap="${esc(p.id)}|${esc(list[i+1].id)}" aria-label="Neeche">↓ baad mein</button>`:''}</div>`:''}</div></div>`).join('')+gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):gh_.length?gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):`<div class="empty">Khaali din${PILLAR&&Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])?'<br>Pillar: '+Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])[0]:''}</div>`}</div>`};
+  ${list.length?list.map((p,i)=>`<div class="pin k-${esc(p.category||"OTHER")}${heat(p)==='hot'?' is-hot':''}" data-id="${esc(p.id)}"${p.priority_why?` title="${esc(p.priority_why)}"`:''}>${pinImg(p)}<div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.scheduled_at)} ${chip(p)} ${catChip(p.category)} ${miniScore(p)}</div>
+   ${p.status==='approved'&&list.length>1?`<div class="mv">${i>0?`<button data-swap="${esc(p.id)}|${esc(list[i-1].id)}" aria-label="Upar">↑ pehle</button>`:''}${i<list.length-1?`<button data-swap="${esc(p.id)}|${esc(list[i+1].id)}" aria-label="Neeche">↓ baad mein</button>`:''}</div>`:''}</div></div>`).join('')+gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}${heat(p)==='hot'?' is-hot':''}" data-id="${esc(p.id)}"${p.priority_why?` title="${esc(p.priority_why)}"`:''}>${pinImg(p)}<div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)} ${miniScore(p)}</div></div></div>`).join(''):gh_.length?gh_.map(p=>`<div class="pin ghost k-${esc(p.category||"OTHER")}" data-id="${esc(p.id)}"><img loading="lazy" alt="" src="${raw(p.id,p.slides[0])}"><div><div class="t">${esc(p.title)}</div><div class="m">${hhmm(p.suggested_at)} ${catChip(p.category)}</div></div></div>`).join(''):`<div class="empty">Khaali din${PILLAR&&Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])?'<br>Pillar: '+Object.entries(PILLAR).find(([,v])=>v===DAYS[d.getDay()])[0]:''}</div>`}</div>`};
  const has=d=>{const k=key(d);return sched.some(p=>dayKey(p.scheduled_at)===k)||ghosts.some(p=>dayKey(p.suggested_at)===k)};
  const full=days.filter(has),empty=days.filter(d=>!has(d));
  const stale=ghosts.filter(p=>dayKey(p.suggested_at)<todayKey());
@@ -402,6 +409,9 @@ function blockApprove(p){const cr=p.change_request||{},rc=(p.review||{}).claude|
  if(rc.fact_check_pending)return 'Fact check baaki: badlav mein naye number/date aaye hain ('+(rc.fact_check_numbers||[]).join(', ')+'). Claude ko chat mein bolo "fact check karo", source se check hone ke baad approve hoga.';
  return ''}
 function crChip(p){const rc=(p.review||{}).claude||{};if(rc.check_pending&&!(p.change_request&&p.change_request.status==='pending'))return '<span class="chip" style="background:var(--yel);color:#3a2d00">🔍 Claude check baaki</span>';if(rc.fact_check_pending&&!(p.change_request&&p.change_request.status==='pending'))return '<span class="chip" style="background:var(--red);color:#fff">⚠ Fact check baaki</span>';return p.change_request&&p.change_request.status==='pending'?'<span class="chip" style="background:var(--yel);color:#3a2d00">🛠 Badlav pending</span>':''}
+function miniScore(p){const rv=p.review||{};const a=rv.claude&&rv.claude.score,b=rv.gemini&&rv.gemini.score;if(a==null&&b==null)return '';
+ const c=v=>v==null?'var(--mute)':v>=8?'#1f9d63':v>=7?'#c98a00':'#d6334a',f=v=>v!=null?Number(v).toFixed(1):'—';
+ return `<span class="chip" title="Claude / Gemini rating" style="background:var(--panel);border:1px solid var(--line);font-weight:700"><span style="color:${c(a)}">C ${f(a)}</span> · <span style="color:${c(b)}">G ${f(b)}</span></span>`}
 function scoreChip(p){const rv=p.review||{};const a=rv.claude&&rv.claude.score,b=rv.gemini&&rv.gemini.score;if(a==null&&b==null)return '';return `<span class="chip" style="background:var(--panel);border:1px solid var(--line);color:var(--ink)">⭐ C ${a!=null?Number(a).toFixed(1):'—'} · G ${b!=null?Number(b).toFixed(1):'—'}</span>`}
 function openPost(id){
  const p=posts.find(x=>x.id===id);if(!p)return;
