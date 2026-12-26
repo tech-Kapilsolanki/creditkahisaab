@@ -33,6 +33,12 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-12-03T19:30:00+05:30 beet gaya tha, naya 2027-01-01"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "caption: DCC + markup"
   }
  ],
  "category": "BUDGET",
@@ -81,5 +87,28 @@
   }
  },
  "priority": "old",
- "priority_why": "Rating 6.8; slide 2 pe 7-Eleven logo hatao pehle"
+ "priority_why": "Rating 6.8; slide 2 pe 7-Eleven logo hatao pehle",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "Roz ka fixed budget, cash / forex card",
+    "who": "Travel-budget creators",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Card pe local currency chuno (DCC se bacho), markup pehle dekho",
+    "who": "Card community / bank MITC",
+    "url": ""
+   },
+   {
+    "status": "—",
+    "option": "Zero-markup cards: brand naam nahi (affiliate rule), sirf \"markup check karo\"",
+    "who": "",
+    "url": ""
+   }
+  ],
+  "changed": "Caption mein local-currency + markup line."
+ }
 }

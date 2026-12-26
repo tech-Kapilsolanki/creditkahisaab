@@ -1,6 +1,6 @@
 {
  "id": "2026-12-26-flat-rate-asli-18",
- "title": "Dealer ne bola '10% flat byaaj'? Asli rate lagbhag 18%",
+ "title": "10% flat = 18% asli. Dealer nahi batayega",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "contradiction",
@@ -32,7 +32,8 @@
   "04.jpg",
   "05.jpg",
   "06.jpg",
-  "07.jpg"
+  "07.jpg",
+  "08.jpg"
  ],
  "status": "draft",
  "suggested_at": "2026-12-29T19:30:00+05:30",
@@ -52,6 +53,12 @@
    "event": "cover hook rewritten",
    "by": "Claude (chat)",
    "note": "pehle: '10% flat' loan ka asli rate?"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "dealer option tip + new hook"
   }
  ],
  "review": {
@@ -76,5 +83,34 @@
  },
  "look": "paper",
  "priority": "old",
- "priority_why": "Evergreen quiz"
+ "priority_why": "Evergreen quiz",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "Flat vs reducing ka asli rate, KFS mein APR",
+    "who": "RBI KFS rule",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Dealer finance aksar mehenga: bank/NBFC se quote compare karo",
+    "who": "Shriram Finance guide",
+    "url": "https://www.shriramfinance.in/articles/used-car-loan/2026/how-to-secure-the-lowest-interest-rate-on-your-used-vehicle-loan"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Bada down payment = chhota loan, kam byaaj",
+    "who": "Bajaj Finserv tips",
+    "url": "https://www.bajajfinserv.in/tips-to-get-low-interest-rate-for-used-car-loan"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Credit score dikha ke rate negotiate karo",
+    "who": "SK Finance / Bajaj tips",
+    "url": "https://www.skfin.in/blog/how-to-negotiate-car-loan-interest-rates"
+   }
+  ],
+  "changed": "Naya tip \"Dealer ka loan aakhri option\"; naya hook."
+ }
 }

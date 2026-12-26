@@ -4,10 +4,10 @@
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "EMI same hai? Khush mat ho",
+   "title": "EMI nahi badhi? 43 EMI badh gayi",
    "big": "283 EMI",
    "sub": "Example: ₹40 lakh, 20 saal. Repo Oct +0.25%, Dec +0.50%: rate 8% se 8.75%. Kai banks chupchaap tenure badhate hain. Swipe karo.",
-   "hl": "KHUSH MAT HO",
+   "hl": "43 EMI",
    "was": "240 EMI"
   },
   {
@@ -113,6 +113,13 @@
     ]
    },
    "pro": "Tenure liya toh bonus aane pe part-prepay karo. RBI rule: individual ke floating-rate home loan pe prepayment charge nahi."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Teesra raasta: spread kam karwao",
+   "body": "Rate = repo + bank ka spread. Spread pe baat ho sakti hai: bank ko likhit mein kam karne ko kaho.",
+   "pro": "Na maane toh doosra lender 0.35-0.5% kam de tabhi loan shift karo (fees jod ke). MCLR loan hai? Repo-linked mein conversion fee de ke shift ho sakte ho."
   },
   {
    "type": "cta",

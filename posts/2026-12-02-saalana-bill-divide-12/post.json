@@ -1,6 +1,6 @@
 {
  "id": "2026-12-02-saalana-bill-divide-12",
- "title": "₹30,000 ka bill 4 mahine mein? Har mahine ₹2,500 kaafi nahi",
+ "title": "÷12 wala budget aapko fail karega",
  "pillar": "BUDGET",
  "series": "Myth ka Hisaab",
  "style": "brand",
@@ -55,6 +55,12 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> paper (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "RD + bonus + new hook"
   }
  ],
  "category": "BUDGET",
@@ -160,5 +166,28 @@
   }
  ],
  "priority": "old",
- "priority_why": "Evergreen budgeting"
+ "priority_why": "Evergreen budgeting",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "Sinking fund, alag khaata, salary day auto-transfer, monthly loading, card ka byaaj",
+    "who": "Banks / budgeting creators",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "RD jo due date se pehle mature ho",
+    "who": "Ujjivan SFB guide",
+    "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/how-to-save-for-vacation"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Bonus / tax refund pehle bill fund mein",
+    "who": "Ujjivan SFB guide",
+    "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/how-to-save-for-vacation"
+   }
+  ],
+  "changed": "Tip 4 mein RD + bonus jugaad; naya hook."
+ }
 }

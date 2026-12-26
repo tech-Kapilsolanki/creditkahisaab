@@ -106,10 +106,10 @@
    "title": "Card fraud ke 3 Golden Rules",
    "rules": [
     "OTP, PIN, CVV kabhi share mat karo",
-    "Fraud dikhe? 5 din ke andar report",
-    "Bill mein fraud? Shadow reversal maango"
+    "App mein online/international OFF, limit set",
+    "Fraud dikhe? 5 din ke andar report"
    ],
-   "note": "Rule 1 Jan 2027 ya uske baad ke transactions pe lagega."
+   "note": "Rule 1 Jan 2027 ya uske baad ke transactions pe. Bank ka jawab na aaye ya theek na lage: cms.rbi.org.in (RBI Ombudsman, free)."
   },
   {
    "type": "cta",

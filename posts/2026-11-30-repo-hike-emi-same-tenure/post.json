@@ -1,6 +1,6 @@
 {
  "id": "2026-11-30-repo-hike-emi-same-tenure",
- "title": "EMI same hai? Khush mat ho, 43 EMI badh gayi",
+ "title": "EMI nahi badhi? 43 EMI badh gayi",
  "pillar": "LOANS",
  "series": "Fine Print ka Hisaab",
  "style": "brand",
@@ -13,7 +13,8 @@
   "04.jpg",
   "05.jpg",
   "06.jpg",
-  "07.jpg"
+  "07.jpg",
+  "08.jpg"
  ],
  "status": "draft",
  "suggested_at": "2027-01-03T19:30:00+05:30",
@@ -55,6 +56,12 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "spread/BT tip + new hook"
   }
  ],
  "category": "LOAN",
@@ -256,5 +263,40 @@
  "priority": "old",
  "priority_why": "Naye 'Repo 6%' post ne isse cover kar liya: skip karna theek",
  "shelf": "policy",
- "expires_at": "2027-02-04"
+ "expires_at": "2027-02-04",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "EMI vs tenure choice, bache EMI check, prepayment bina charge",
+    "who": "RBI reset rules",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Apne bank se spread kam karwao (likhit request)",
+    "who": "Business Standard, Tribune",
+    "url": "https://www.business-standard.com/finance/personal-finance/reducing-home-loan-switch-to-lower-cost-loan-if-credit-profile-improves-124121200819_1.html"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Balance transfer tabhi jab ~0.35-0.5% kam mile, fees jod ke",
+    "who": "Business Standard",
+    "url": "https://www.business-standard.com/amp/article/pf/consider-switching-if-you-can-get-at-least-35-45-bps-lower-rate-123021001451_1.html"
+   },
+   {
+    "status": "✗→✓",
+    "option": "MCLR se repo-linked conversion (chhoti fee)",
+    "who": "Business Standard",
+    "url": "https://www.business-standard.com/amp/finance/personal-finance/from-mclr-to-repo-linked-loans-pick-lenders-with-low-stable-spread-125050400649_1.html"
+   },
+   {
+    "status": "⚠",
+    "option": "Balance transfer se aage ke hike se bachav nahi (naya loan bhi repo-linked)",
+    "who": "Business Today",
+    "url": "https://www.businesstoday.in/personal-finance/story/home-loan-rates-rising-again-should-you-switch-your-lender-to-save-lakhs-in-interest-571760-2026-12-08"
+   }
+  ],
+  "changed": "Naya tip \"Teesra raasta: spread kam karwao\"; naya hook \"EMI nahi badhi? 43 EMI badh gayi\"."
+ }
 }

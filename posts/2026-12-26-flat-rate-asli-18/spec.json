@@ -6,7 +6,7 @@
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Dealer ne bola '10% flat byaaj'? Asli rate lagbhag 18%",
+   "title": "10% flat = 18% asli. Dealer nahi batayega",
    "big": "~18%",
    "sub": "Example: ₹1 lakh, 3 saal, reducing ke hisaab se. Pehle quiz, phir swipe karo."
   },
@@ -112,6 +112,13 @@
     ]
    },
    "pro": "KFS: 1 Oct 2024 ke baad ke retail loans, credit card pe nahi. Khud check: EMI × mahine − loan = interest."
+  },
+  {
+   "type": "tip",
+   "n": 4,
+   "title": "Dealer ka loan aakhri option",
+   "body": "Pehle apne bank / pre-approved offer se rate maango, phir dealer se APR pe baat karo.",
+   "pro": "Down payment badhao toh loan chhota, byaaj kam. Har offer ka APR ek jagah likho, sabse kam wala lo."
   },
   {
    "type": "cta",

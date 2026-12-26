@@ -6,10 +6,10 @@
   {
    "type": "cover",
    "kicker": "CREDIT KA HISAAB",
-   "title": "Dost ne bola 'bas sign kar do'?",
+   "title": "Ek sign = dost ka loan aapke naam",
    "big": "₹3.56 LAKH",
    "sub": "Bank pehle dost ke peeche jaaye, zaroori nahi. Example: ₹5 lakh loan, 12 EMI ke baad ruka. 3 myth, swipe.",
-   "hl": "SIGN KAR DO"
+   "hl": "AAPKE NAAM"
   },
   {
    "type": "stat",
@@ -127,6 +127,17 @@
     ]
    },
    "pro": "SC 2026 (Sec 133): bina consent limit badhi toh extra aap par nahi. Par kai deed mein pehle se 'consent' clause hota hai. Deed + sanction letter ki copy lo; doubt ho toh lawyer se poochho."
+  },
+  {
+   "type": "rules",
+   "kicker": "SIGN SE PEHLE",
+   "title": "Guarantor banne se pehle 3 kaam",
+   "rules": [
+    "Dost ka CIBIL, income aur EMI dekho",
+    "Rakam limit karwao ya co-guarantor maango",
+    "Har 3 mahine apni credit report dekho"
+   ],
+   "note": "Guarantee ki rakam deed mein limit ho sakti hai, agar lender maane. Itna hi sign karo jitna khud bhar sako."
   },
   {
    "type": "cta",

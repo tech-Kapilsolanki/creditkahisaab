@@ -73,6 +73,12 @@
    "event": "reel",
    "by": "claude",
    "note": "explainer reel 60s"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "card controls + ombudsman"
   }
  ],
  "review": {
@@ -127,5 +133,34 @@
   "voiceover": "voiceover.txt",
   "seconds": 60,
   "made_at": "2026-12-25T23:25+05:30"
+ },
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "5 din mein report, shadow reversal, ₹25,000 wala rule",
+    "who": "RBI Directions 2026",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Card controls: online/international/contactless OFF, apni limit set (RBI 2020 rule)",
+    "who": "RBI circular",
+    "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11788"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Bank na sune toh RBI Ombudsman (cms.rbi.org.in)",
+    "who": "RBI Integrated Ombudsman",
+    "url": "https://cms.rbi.org.in"
+   },
+   {
+    "status": "✓",
+    "option": "1930 / cybercrime.gov.in pe report",
+    "who": "Govt cyber helpline",
+    "url": "https://cybercrime.gov.in"
+   }
+  ],
+  "changed": "Golden Rules mein \"card controls\" jodi, note mein Ombudsman. Hook waisa hi (strong)."
  }
 }

@@ -1,6 +1,6 @@
 {
  "id": "2026-12-25-guarantor-3-myth",
- "title": "Dost ne bola 'bas sign kar do'? EMI ruki toh bill aapka",
+ "title": "Ek sign = dost ka loan aapke naam",
  "pillar": "LOANS",
  "category": "LOAN",
  "hook_type": "loss",
@@ -33,7 +33,8 @@
   "04.jpg",
   "05.jpg",
   "06.jpg",
-  "07.jpg"
+  "07.jpg",
+  "08.jpg"
  ],
  "status": "draft",
  "suggested_at": "2026-12-28T19:30:00+05:30",
@@ -59,6 +60,12 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2026-12-26T20:10+05:30",
+   "event": "gap check",
+   "by": "claude",
+   "note": "3 kaam slide + new hook"
   }
  ],
  "review": {
@@ -83,5 +90,40 @@
  },
  "look": "bold",
  "priority": "old",
- "priority_why": "Evergreen myth; legal topic"
+ "priority_why": "Evergreen myth; legal topic",
+ "gap_check": {
+  "map": [
+   {
+    "status": "✓",
+    "option": "Guarantor ki zimmedari borrower jitni, CIBIL pe asar, naam nahi hatta",
+    "who": "Indian Contract Act / CIBIL",
+    "url": ""
+   },
+   {
+    "status": "✗→✓",
+    "option": "Sign se pehle borrower ka CIBIL, income, EMI check karo",
+    "who": "SMFG India Credit, Bajaj Finserv blogs",
+    "url": "https://www.smfgindiacredit.com/knowledge-center/personal-loan-guarantor-for-sibling-or-friend.aspx"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Co-guarantor maango / sirf utni rakam jo khud bhar sako",
+    "who": "SMFG, Finnable",
+    "url": "https://www.finnable.com/finn-advice/guarantor-for-personal-loan"
+   },
+   {
+    "status": "✗→✓",
+    "option": "Credit report baar-baar check karo (sirf saal mein ek nahi)",
+    "who": "Finnable",
+    "url": "https://www.finnable.com/finn-advice/guarantor-for-personal-loan"
+   },
+   {
+    "status": "⚠",
+    "option": "\"Guarantor banna hamesha score girata hai\" (galat) — tab tak nahi jab tak EMI time pe",
+    "who": "Bajaj Finserv myth list",
+    "url": "https://www.bajajfinserv.in/loan-guarantor-liability-debt-recovery-guide"
+   }
+  ],
+  "changed": "Naya \"Sign se pehle 3 kaam\" slide; naya hook \"Ek sign = dost ka loan aapke naam\"."
+ }
 }
