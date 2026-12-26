@@ -1,0 +1,26 @@
+name: Build panel index
+on:
+  push:
+    branches: [main]
+    paths: ["posts/**", "feed/**", "reels/**", "stats/**"]
+  workflow_run:
+    workflows: ["Apply ticked changes (Gemini edits, Claude checks)", "Card alert (every 15 min)", "Editor (nightly clean-up)", "Gemini review (drafts)", "Update post stats", "Publish approved posts"]
+    types: [completed]
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch:
+concurrency: { group: panel-index, cancel-in-progress: false }
+permissions: { contents: write }
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build_index.py
+      - name: Commit
+        run: |
+          git diff --quiet index.json && exit 0
+          git config user.name "hisaab-bot"; git config user.email "bot@users.noreply.github.com"
+          git add index.json; git commit -m "panel index [skip ci]"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

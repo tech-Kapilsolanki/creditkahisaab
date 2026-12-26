@@ -222,6 +222,8 @@ const nice=iso=>{if(!iso)return '—';const d=ist(iso);return `${DAYS[d.getDay()
 async function load(){
  if(!cfg.repo){$('#main').innerHTML='<div class="msg warn">Pehle Settings mein repo ka naam aur token daalo.</div>';openSet();return}
  $('#main').innerHTML='<div class="msg">Load ho raha hai…</div>';
+ idxNote='';
+ if(!DEMO&&!cfg.tok){if(await loadIndex('Is browser/app mein token save nahi hai, isliye ye thoda purana (read-only) data dikh raha hai. Approve/edit ke liye Settings mein token daalo.'))return}
  try{
   const dirs=(await gh(`contents/posts?ref=${cfg.branch}`)).filter(x=>x.type==='dir');
   posts=(await Promise.all(dirs.map(async d=>{
@@ -237,7 +239,18 @@ async function load(){
   reels=[];try{const fs=(await gh(`contents/reels?ref=${cfg.branch}`)).filter(f=>f.name.endsWith('.json'));
    reels=(await Promise.all(fs.map(async f=>{const j=await gh(`contents/reels/${f.name}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r._file=f.name;return r}))).sort((a,b)=>String(b.date).localeCompare(String(a.date)))}catch(e){}
   render();
- }catch(e){$('#main').innerHTML=`<div class="msg err">Repo load nahi hua: ${esc(e.message)}. Settings mein repo naam/token check karo.</div>`}
+ }catch(e){
+  if(!DEMO&&(e.status===403||e.status===429||/rate limit/i.test(e.message))&&await loadIndex('GitHub ki free limit (60 request/ghanta) khatam ho gayi thi, isliye backup data dikh raha hai. Settings mein token daal do, phir ye kabhi nahi aayega.'))return;
+  $('#main').innerHTML=`<div class="msg err">Repo load nahi hua: ${esc(e.message)}. Settings mein repo naam/token check karo.</div>`}
+}
+let idxNote='';
+async function loadIndex(why){
+ try{const r=await fetch(`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/index.json?t=${Date.now()}`,{cache:'no-store'});
+  if(!r.ok)return false;const j=await r.json();
+  posts=j.posts||[];feed=(j.feed||[]).sort((a,b)=>String(b.at).localeCompare(String(a.at)));
+  stats=j.stats;account=j.account;yt=j.youtube;reels=(j.reels||[]).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  idxNote=`<div class="msg warn">${esc(why)} <span style="opacity:.7">(data: ${nice(j.built_at)})</span></div>`;
+  render();return true}catch(e){return false}
 }
 
 function counts(){
@@ -246,7 +259,8 @@ function counts(){
  $('#nReel').textContent=reels.filter(r=>r.status==='script').length;
 }
 const view=()=>(location.hash||'#queue').slice(1);
-function render(){
+function render(){_render();if(idxNote)$('#main').insertAdjacentHTML('afterbegin',idxNote)}
+function _render(){
  counts();
  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===view()));
  const v=view();
@@ -256,8 +270,7 @@ function render(){
  if(v==='reels')return renderReels();
  if(v==='problems')return renderGrid(posts.filter(p=>['failed','missed'].includes(p.status)),'Sab theek hai.');
  if(v==='done')return renderGrid(posts.filter(p=>['published','skipped'].includes(p.status)).sort(by('published_at')).reverse(),'Abhi tak kuch post nahi hua.');
- if(v==='activity')return renderFeed();
- renderBoard();
+ if(v==='activity')renderFeed();else renderBoard();
 }
 const by=k=>(a,b)=>String(a[k]||'9').localeCompare(String(b[k]||'9'));
 
