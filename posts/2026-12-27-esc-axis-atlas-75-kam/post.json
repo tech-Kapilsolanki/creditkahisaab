@@ -30,5 +30,29 @@
    "by": "claude",
    "what": "@everysavingcounts ke liye Bold look mein banaya"
   }
- ]
+ ],
+ "review": {
+  "gemini": {
+   "score": 7.4,
+   "scores": {
+    "hook": 8.4,
+    "clarity": 7.8,
+    "accuracy": 6.2,
+    "useful": 8.0,
+    "share": 8.2,
+    "design": 7.8
+   },
+   "better_hook": "Axis Atlas Holders: 1 Jan Se Miles 75% Kam?",
+   "better": [
+    "Year verify karo: Multiple slides par 2027 likha hai, agar yeh 2025 ki revision hai toh saal turant theek karo.",
+    "Footer handle badlo: Image par @everysavingcounts hai, jabki page @creditkahisaab hai.",
+    "Slide 6 ka topic alag karo: Atlas ke carousel mein Magnus Burgundy daalne se focus distract hota hai.",
+    "Calculations par 'Example' tag lagao brand compliance ke mutabiq."
+   ],
+   "risk": "Slides par saal '2027' likha hai jo factual error lagta hai, aur galat date se panic transfer ya legal grievance ho sakti hai.",
+   "model": "gemini-3.8-flash",
+   "fp": "354ad1e003e836fb",
+   "reviewed_at": "2026-12-26T23:50+05:30"
+  }
+ }
 }

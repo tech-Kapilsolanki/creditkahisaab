@@ -91,6 +91,27 @@
     "Story mein quiz sticker zaroor lagao"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 8.5,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.6,
+    "accuracy": 9.0,
+    "useful": 8.8,
+    "share": 8.5,
+    "design": 8.0
+   },
+   "better_hook": "App delete kiya, fir bhi ₹13,450 kat gaye?",
+   "better": [
+    "Slide 1 ke ₹13,451 ka hisaab turant dene ke liye Slide 3 ko Slide 2 par shift karo.",
+    "Slide 5 par exact steps do: UPI app kholo > Profile > Autopay > Cancel mandate.",
+    "Slide 4 ke pro tip se NCMC jaise technical terms hata kar aam bhasha rakho."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "31c69af203f5be2e",
+   "reviewed_at": "2026-12-26T23:53+05:30"
   }
  },
  "look": "bold",
