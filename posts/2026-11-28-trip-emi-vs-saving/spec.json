@@ -1,0 +1,19 @@
+{"look": "bold", "category": "BUDGET", "tag": "BUDGET · TRIP KA HISAAB", "slides": [
+ {"type": "cover", "title": "5 din ki trip, 12 mahine ka byaaj", "hl": "12 MAHINE", "big": "₹15,157",
+  "sub": "Example: ₹1.5 lakh personal loan, 14%, 12 mahine, fee 2% + GST. Ye loan ka asli extra kharch hai. Swipe karo."},
+ {"type": "stat", "title": "Team EMI: personal loan pe trip", "rows": [["EMI har mahine", "₹13,468"], ["Byaaj (12 mahine)", "₹11,617"], ["Fee (2% + GST)", "₹3,540"], ["Kul diya", "₹1,65,157"]],
+  "note": "Example: ₹1,50,000, 14% p.a., 12 mahine. Asli rate/fee aapke KFS mein likhi hoti hai."},
+ {"type": "stat", "title": "Team Saving: pehle bachao, phir jao", "rows": [["RD har mahine", "₹12,500"], ["12 mahine baad", "~₹1,55,777"], ["Byaaj mila", "~₹5,777"]],
+  "note": "Example: RD 7% p.a. (quarterly compounding). RD ke byaaj pe tax lag sakta hai, toh haath mein thoda kam aayega."},
+ {"type": "stat", "title": "Asli fark kitna? Do hisse samjho", "rows": [["Loan ka extra kharch", "₹15,157"], ["RD ka byaaj (chhoota mauka)", "₹5,777"], ["Kul fark", "~₹20,934"]],
+  "note": "₹15,157 jeb se gaya. ₹5,777 mil sakta tha, par mila nahi. Dono milake ~₹21,000 (example)."},
+ {"type": "rules", "kicker": "TEESRA RAASTA", "title": "Na loan, na 12 mahine ka wait", "rules": [
+   "6 mahine ka trip fund: ₹25,000/mahina, salary aate hi auto-transfer",
+   "Card ke points/miles se flight-hotel, par bill hamesha poora bharo",
+   "Bonus ya tax refund seedha trip fund mein, off-season mein jao"],
+  "note": "₹1.5 lakh ÷ 6 = ₹25,000. Itna nahi bachta? Trip chhoti karo, loan bada nahi."},
+ {"type": "tip", "n": 1, "title": "Card EMI ya pay later? Total dekho", "body": "Chhoti trip pe card EMI sasta pad sakta hai, par 'no-cost' mein bhi processing fee aur byaaj pe GST lagta hai.",
+  "pro": "Loan lo toh KFS mein APR, fee aur prepayment charge pehle padho. Sirf EMI dekh ke haan mat bolo."},
+ {"type": "cta", "title": "Aap kaunsi team mein ho?", "body": "Comment karo: A) EMI B) Saving C) Teesra raasta. Trip plan karne wale dost ko bhejo.",
+  "hisaab": "Loan pe trip = ₹15,157 extra (example). 6 mahine pehle bachao, ya points use karo aur bill poora bharo."}
+]}

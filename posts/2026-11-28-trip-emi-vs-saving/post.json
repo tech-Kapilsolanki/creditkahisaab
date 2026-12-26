@@ -1,6 +1,6 @@
 {
  "id": "2026-11-28-trip-emi-vs-saving",
- "title": "Trip EMI pe gaye? ₹21,000 zyada diye",
+ "title": "5 din ki trip, 12 mahine ka byaaj: ₹15,157",
  "pillar": "BUDGET",
  "series": "Kitne hain?",
  "style": "tweetcard",
@@ -33,23 +33,40 @@
    "event": "redated",
    "by": "Claude (chat)",
    "note": "suggested 2026-11-28T19:30:00+05:30 beet gaya tha, naya 2026-12-31"
+  },
+  {
+   "at": "2026-12-26T12:00+05:30",
+   "event": "restyled",
+   "by": "claude",
+   "note": "Bold version + teesra raasta slide + opportunity-cost framing + naya hook (Kapil)"
   }
  ],
  "category": "BUDGET",
  "tags": [
-  "OLD",
   "Travel",
   "X vs Y"
  ],
- "why": "'Travel now, pay later' aur trip EMI ke ads bahut dikhte hain. Hum dono raaston ka poora hisaab saath mein dikhate hain: ₹1.5 lakh loan pe ₹15,157 extra, jabki RD se ₹5,777 byaaj milta hai. Kul fark lagbhag ₹21,000.",
+ "why": "Top content kehta hai 'trip ke liye loan mat lo' ya 'travel now pay later'. Hum jodte hain: asli hisaab do hisson mein (₹15,157 loan ka extra kharch + ₹5,777 chhoota RD byaaj), aur teesra raasta jo log bhool jaate hain: 6 mahine ka trip fund, card points (bill poora bharke), bonus/refund, off-season.",
  "viral": "'Aap kaunsi team mein ho, EMI ya Saving?' Ek shabd ka jawab hai, isliye comments sabse aasaan. Log apni raay pe behas karte hain, jisse post zyada logon tak jaata hai. Asli travel photos lagi hain.",
  "sources": [
   {
-   "title": "Numbers example hain: EMI formula aur RD maths Python se check kiye. Asli loan rate/fee aur RD rate bank ke hisaab se badalte hain",
+   "title": "EMI aur RD maths Python se check (example numbers)",
    "url": ""
+  },
+  {
+   "title": "Travel loan vs card EMI vs pay later (EaseMyTrip guide)",
+   "url": "https://www.easemytrip.com/blog/travel-loan"
+  },
+  {
+   "title": "Gen Z vacation loans 14% se 29% (Outlook Money)",
+   "url": "https://www.outlookmoney.com/banking/gen-z-borrowing-heavily-for-holidays-coinswitch-founder-ashish-singhal-highlights-risks"
+  },
+  {
+   "title": "Vacation fund: salary aate hi auto-transfer (Ujjivan SFB)",
+   "url": "https://www.ujjivansfb.bank.in/banking-blogs/personal-finance/how-to-save-for-vacation"
   }
  ],
- "look": "tweetcard",
+ "look": "bold",
  "hook_type": "contradiction",
  "review": {
   "claude": {
@@ -96,5 +113,6 @@
   }
  },
  "priority": "old",
- "priority_why": "Tweetcard, rating 7.6"
+ "priority_why": "Tweetcard, rating 7.6",
+ "shelf": "evergreen"
 }
