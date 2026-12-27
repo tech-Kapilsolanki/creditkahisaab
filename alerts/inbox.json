@@ -1,26 +1,6 @@
 [
  {
   "found_at": "2026-12-24T12:19+05:30",
-  "source": "Google News: RBI card/loan/CIBIL",
-  "kind": "news",
-  "title": "Bank Holiday: Banks Closed for 3 Days From December 25, Check RBI Schedule - Dailyhunt",
-  "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYnMzZklSTGlURDRjV09zam9uYnJjbHM1S0FrTXVodVYtejhxN2kyOE5YSWtKakhtQTJZSDBjZkU4eVV1YUdZMDJNMjQ2Y2pMWm5KR2gxTHFrcVhxYi1XSWhfTzR6RkxDRFRCWDQ5NV9xenVqd3BhRUFxV05wTXBkMjF6MHgzR3hwbXotZFZ1OG1PSi1vZFpkUHhuZVJFeGpaRlVLUExfbmE4NEdCN0JySXhNRTFXN2lLTEZWZnkycmZzZTI4THI1dEx5UkxkZ2o5aEZCQ3dGeGNMUGR5d2dvOHdYZjZweHotSjFtcTFETQ?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-24T11:23+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-24T12:19+05:30",
-  "source": "Google News: card offers (B1G1, cashback)",
-  "kind": "news",
-  "title": "Which Credit Card to Use in Asia—and Where to Keep Your Amex in Your Wallet - The Flight Club",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTlYdFF6TlZfaUZyVTF0VG9GSTJyRm4ybmVKZnhicjFpSlRTdWJCRXBBTzBtWXNORmNzVjVabzlhNjZvSnlBSFpFU3RHRFEwbUotOWQ4dFhFdTBKUmdqN3kwLTVhS1g1T3B2bkN1Y0NmWE55T0tvWVNLWUhCcWVjaTZtMWdQUQ?oc=5",
-  "category": "UPI / payments",
-  "published": "2026-12-23T23:22+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-24T12:19+05:30",
   "source": "Google News: CIBIL / credit score",
   "kind": "news",
   "title": "Gen Z takes repeat loans faster than Millennials, yet has lower debt and fewer defaults, CIBIL finds - Livemint",
@@ -2997,6 +2977,26 @@
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeTB0aXB3VXAzWTZuaXQ0TDB0RzM1TEtYSi1wdjRSZENBTTBYX3hEemllZUNSb0lwT3Z3UWotODNUMmtWNFpsRkE2b2xJNUs5M2ZBMUVVbG5iUjEwbnlGSlNhcEhqWkZGT2h3MTZ5UjFQeDVPWGs2N1BmcWxGbHBkVWtLdHJrSjlRZW1jTGdFdE1KUWpVZkdvaG9rZ3NLTVQ4Y1E5TUVNeFl4NW8xSlpnV2pmOWo?oc=5",
   "category": "UPI / payments",
   "published": "2026-12-27T18:16+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-28T05:28+05:30",
+  "source": "Google News: new card launches",
+  "kind": "news",
+  "title": "SEBPLC launches Tijarah Islamic Visa card - New Age BD",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54dVVWVGRxMzJnUno2MVZXWFRVTG9HTVJGM0xYRHFVbVViZktRY0JaX0xlV0t6NUI4YVYzTGtObXlfeGpGQ050REpWQjhQZ1gxNG45WVFEMmtsVF9mNFZwVWRZdmxTYnVkWlJvMnhubnNDVV9C?oc=5",
+  "category": "Naya card / launch",
+  "published": "2026-12-27T08:20+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-28T05:28+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Final Hours To Claim up to $280: Equifax's $100M Credit-Score Settlement Deadline Is 28 December - International Business Times UK",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUlpLUjhsUnN6bGxMMnNpWlFac18tLUM2VDAtc09Gek9ocE5iRml6elpYcGIwV01EOFFyQTJESUdBS1lxNjRhWVI1U3h0aFFSSW5oNmdJTGRuZm5IMjNsZHlYRXRwSjFralpOa2Ewanp5ckpVM2x0Z2J5T29XOVJzVEx4Q2tsTTA?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-28T04:21+05:30",
   "status": "new"
  }
 ]
