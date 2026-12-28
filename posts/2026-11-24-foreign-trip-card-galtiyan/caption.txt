@@ -6,9 +6,8 @@ Foreign trip pe credit card ki 5 galtiyan. Aapne kitni ki hain? 👇
 4. Credit card se ATM cash nikala
 5. Hotel ka deposit block bhool gaye
 
-Trip se pehle 4 kaam:
+Trip se pehle 3 kaam:
 • Backup card, alag network ka
-• Card ka PIN yaad (kai machines PIN maangti hain)
 • SMS roaming ON, OTP ke liye
 • Contactless ON, limit apne hisaab se
 
