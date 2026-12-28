@@ -13,7 +13,8 @@
   "04.jpg",
   "05.jpg",
   "06.jpg",
-  "07.jpg"
+  "07.jpg",
+  "08.jpg"
  ],
  "status": "draft",
  "suggested_at": "2027-01-02T19:30:00+05:30",
@@ -61,6 +62,11 @@
    "by": "editor",
    "from": "2026-12-27T09:00:00+05:30",
    "to": "2027-01-02T19:30:00+05:30"
+  },
+  {
+   "at": "2026-12-28T10:27:48+05:30",
+   "by": "claude",
+   "what": "Bonus slide 7: trip se pehle 4 kaam (backup card, PIN, SMS roaming, contactless limit) + caption mein reward vs markup"
   }
  ],
  "category": "CARD",
