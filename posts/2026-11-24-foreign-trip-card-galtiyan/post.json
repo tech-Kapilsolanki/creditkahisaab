@@ -16,7 +16,7 @@
   "07.jpg",
   "08.jpg"
  ],
- "status": "draft",
+ "status": "published",
  "suggested_at": "2027-01-02T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
@@ -67,6 +67,11 @@
    "at": "2026-12-28T10:27:48+05:30",
    "by": "claude",
    "what": "Bonus slide 7: trip se pehle 4 kaam (backup card, PIN, SMS roaming, contactless limit) + caption mein reward vs markup"
+  },
+  {
+   "at": "2026-12-28T15:00:13.562Z",
+   "event": "manual published",
+   "by": "panel"
   }
  ],
  "category": "CARD",
@@ -122,9 +127,9 @@
    "scores": {
     "hook": 6.2,
     "clarity": 8.5,
-    "accuracy": 9.0,
+    "accuracy": 9,
     "useful": 8.3,
-    "share": 8.0,
+    "share": 8,
     "design": 6.8
    },
    "better_hook": "Foreign trip pe card ki 5 galtiyan, ₹4,000 bachega!",
@@ -158,5 +163,8 @@
    }
   ],
   "changed": "Caption mein bonus tip."
- }
+ },
+ "published_at": "2026-12-28T15:00:00.000Z",
+ "manual": true,
+ "posted_as": "carousel"
 }
