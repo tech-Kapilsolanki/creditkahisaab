@@ -1,295 +1,5 @@
 [
  {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: UPI / NPCI rules",
-  "kind": "news",
-  "title": "RBI UPI Rules: Rs 100 Per Day Compensation if Failed Payment Refund Is Delayed - theopenpress.in",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZjVmZ0Q5RVdwZ1JzSU9faFMzVmRYMkZXcE9zaFR3YlJHbnA4dkVOal9oWklvMXkzUVlsaHpwRFEta3lYMWpGODNxRjAtX1JQbW8wRWNSN1pRR2pOOURNN3dvWmxlM0lnNGwya0hQUEtOVWlBbnhCUzF1RkhlZTBBMTAtNVN6dUZaM2YtRlVyZWJHUVpIQWM4VC1QVnJ2WXBNaVd2bnZB?oc=5",
-  "category": "UPI / payments",
-  "published": "2026-12-25T14:15+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: bank fraud / scam alerts",
-  "kind": "news",
-  "title": "Bank of India Shuts Digital Banking After Cyberattack Fears; CSB Bank Reports Fraud! - Dynamite News",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOXF5aU5RNjF5MS1LUk5RMEpLQWNwbE1EQ2ZadXZFVlpDUkcxcjJRajJCVnU5bEh2MENjM3BaMzhFaWtIT2dwbUE3QTB4TlFCWUdjdGl4Vi16elRIcVBoVTY2NUNxTnRveW11VklzR3poUUNsZldiYXo4eTVKTXRGOXg4OVRWc2ZCelV2OUx0TzZuX0tQNmZTcVdVMzE4aWdkd2o0MXkwVdIBrAFBVV95cUxNRGRIVU1YYVZkYS1hU1IwVFN0ZnRFTklYTzB1UndJTGFaT1FPbDFZVl9haU1JVHQ5NHhRTDI3bXQ3UkJvcGZmdndGS2RhRTZQTzdOcTk0TXZLMS0xLTJ4RnhFNjEzSFMwV1JBQTJaTDgzeTVJTm5jNEZZZWEtWXE0Mm1uMjZIa1FPbl9hRWQ4UFdqLWVjR0NRbzVsSjdudW05V0FHVXU2T3lmLVRE?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T14:43+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: bank fraud / scam alerts",
-  "kind": "news",
-  "title": "SBI Life hit by cyber incident | SBI Life is continuing its probe into incident | Inshorts - Inshorts",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTzF4SGtFZGw4ZU9ka1RqR3RvbHZpMFVyVmViSmZIRjkxR1JyUzZxQ0thN3JvcjVYejBXYTZjNHA5aHN2UHh0UDZ1R1k1VXhGamlMY1NJQ0tHTFpnNXprWWJFZVlYbGR6T01wOTJkRk0yVm9kRWYzd1FvNjdvQmhjbjhpdTE5Z9IBhgFBVV95cUxPTzF4SGtFZGw4ZU9ka1RqR3RvbHZpMFVyVmViSmZIRjkxR1JyUzZxQ0thN3JvcjVYejBXYTZjNHA5aHN2UHh0UDZ1R1k1VXhGamlMY1NJQ0tHTFpnNXprWWJFZVlYbGR6T01wOTJkRk0yVm9kRWYzd1FvNjdvQmhjbjhpdTE5Zw?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-24T22:08+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: bank fraud / scam alerts",
-  "kind": "news",
-  "title": "Keep Your PIN and OTP Private, State Bank Warns Citizens - TechJuice",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMmlXbmRIOGlOWEJ2MnNCYW5rYmo5b2l3c0xsTUcyMTJmcmRaZVBFdzRtd1N4UU1mMkFTU2JwUFZtTGZrRGpKNGk4RGJkd3BVbEpUSTFkbmR4c2JUaXljTWY5MWtkNzlNZURvYWEwNkUtY2NqVlhPaTlXWDRWY0gySnczZWZNSUta?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T15:01+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: bank fraud / scam alerts",
-  "kind": "news",
-  "title": "state bank warns on pin and otp privacy amid cybersecurity - NewzTodays",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMEVNX25MSGdOWUF4UDN2VUFJdDVjNFpyUkt2OV9lMEZrbm1GdjE4ZzlBcjNWdF9ZQVctS0x0eHFLSnk4bnV6LUZ1T21KNUQ0VnZKRDljRkVyWmpVdXlQWUdOeXJ0RDNYbWVOc01mRlFEQWhuaThDYVp3STZrRGVJUXZQOW81U2Rpa2l5alNNWS1XaDlp?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T15:15+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: bank charges",
-  "kind": "news",
-  "title": "From SBI To Bank Of India: Inside Growing Cybersecurity Threats In Banking Sector - The Daily Jagran",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbkZ3VDExMV85R1RIVXdZUWdjUm5KekpvWF9nX2l3SlA5QXlVWi1aRlVEWjdsYmQ3YmVHUVFUeU0wUEtiRzEwbDlWRUI0akNhX0ZlWFQwV0xGX1l5UndDa2tFY0JWallrN0VTa0dPMnViR0x1SXRMenVoQlhibmNfLUNvUlYyd2ZzbXpuamVWby14VndmVjY2QmZyUnZDcHZpVUxvemhOOFdKeno3clc3ZDdDWHBYcEJHeHdpRzRtc1M3VUM2WU1LVHFHVW1tX1ZoMEpVd9IB2wFBVV95cUxORGZtOW83ekoyaWJEYi1sNXR6aTNzUnV0bkd1cTFZR0dRYmZVcVVvTFR0Z2Jkdy1DOFB5Vmh0SmRTX0wwZ3pmSURBblFCSFBrQWxiYWxZUXdKazg2QTRxYVJDSHppUGQ1N3IyVnZ6OGFMTTZvaXdwZzBGaG1oUFdrTk03VkExU0NnYk82Z3VDR05xMDU2YkRXa3BhWVE2Yk0xdlhRM1FlM3F4UkFHYVlkOEhjSFcxQ1VIa3BGWEplQ0dhVWNCNHluUERBR3dDLVhRX19jY3l3Qk5SZDA?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T14:03+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI tightens rules on failed transactions - The Pioneer",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LekVQeTl6V0F2TFQzOUcwMF9CeVdBM3EtdTY2QldvNkFTcGFLc3Zub3NDalZTY3N1UWVud1pCS1QyRFE5a0tWd19wZy1tNU55TWsyZ3BBNVp0aDhla09TbVZvSU1tbXktWm1VYVFwR0ZQMTdIcWdRSFAwMDXSAYoBQVVfeXFMTnZ6Y043emNzeWlNTzZHQUFNQXMxV2dLYzZqUTNfZTdiN080QnV4cVZPVW8taVhGdmc2VkJhSDh5STJsTXkyWnB6MTYyOXk1UVFUU1EwWEVmRTd2MUJORy1oUHIweGJnWmJOZ1NlY2FJMlBfWHp5eTA1cGxGT2RQWHFweFpIckZXeHhn?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-25T07:23+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "Bank of India cyber scare raises alarm over digital banking security amid AI threats - India Today - India Today",
-  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOMU52bmM5TEt1X1h0SlVETjctMzVqY1JzNF9DaGM0dVJYeVhHeUh5VXl1aHZyUVI1c1B5Uk1SRlRlQWhJT1k4SW42UUFXMXM5azdmUl9UWjRBVGVxNXZNQW9GbURNRnVPSUdod3dmVklmSVRYTHFGRk1GVTJ4dWJHbjdVVXYzcE1TTkI0dUpiVjVkSmhvSno3dXpDcFNHMldHelh3cFNMUDVrbkdIU0RUQnE2bXh5dGlqUUpfYl9NelB6X09USGlSWDRkVHVCejVmWEkyYzNJQ1Z1TmNxOGhlSW92N21GZHlHNUpoMF9scnfSAfABQVVfeXFMTjFOdm5jOUxLdV9YdEpVRE43LTM1amNSczRfQ2hjNHVSWHlYR3lIeVV5dWh2clFSNXNQeVJNUkZUZUFoSU9ZOEluNlFBVzFzOWs3ZlJfVFo0QVRlcTV2TUFvRm1ETUZ1T0lHaHd3ZlZJZklUWExxRkZNRlUyeHViR243VVV2M3BNU05CNHVKYlY1ZEpob0p6N3V6Q3BTRzJXR3pYd3BTTFA1a25HSFNEVEJxNm14eXRpalFKX2JfTXpQel9PVEhpUlg0ZFR1Qno1ZlhJMmMzSUNWdU5jcThoZUlvdjdtRmR5RzVKaDBfbHJ3?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T20:00+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-25T20:19+05:30",
-  "source": "Google News: RBI actions",
-  "kind": "news",
-  "title": "RBI mandates ₹100 daily compensation for delayed reversal of failed digital transactions - Munsif News 24x7",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNa1FiT2VQTC13TGxaY3o2U1gzdnNDdU5GNG9MUksyZGlhNU5UX3NUZlJsWkpLT2dNdUc4dERRbEtXLTNKZFVVRmI1aHNyUnVDMUhLaGJZRlhxNHJpV3VDdi1WdHhYTzRpdVR1OGExbENRbzRYZ3VOSlVNSmxfbjc2N0VqUDAxRWgtbzdJbEYxLTNQcS1DUUppQUFMdE5uV1phaDJNM292V2dsUV9VbUdlT2pTb0Jwb1lIR3ZYbWxR?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-25T15:21+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "TapNow community",
-  "kind": "community",
-  "title": "Mastercard GHA Discovery status offer: free Titanium till 31 Dec 2026",
-  "link": "https://community.tapnow.in/t/mastercard-gha-discovery-status-offer-free-titanium-till-31-dec-2026/2962",
-  "category": "Offer",
-  "published": "2026-12-25T21:26+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: card charges/changes",
-  "kind": "news",
-  "title": "EXPLAINED | Lose ₹50,000 to Online Fraud? From January 1, RBI’s New Rules Could Get You ₹25,000 Back - Open Magazine",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcThQbFVuU20tOVZuT1RDWEs3RkMwck0xcmFTUS1sVjdSZG51MVZjRThkRlV2NXdLdFQzVE44NGtHcGthSzJPYWZjaGpQOVJOZm1SdmV6WXNncmVqdXo2U05FQjlFNXk3cE5Lbzc2WG5DU1UyMzhLNGlFOWtPOXdDSDVVbTNpNTQ3R1lGelBOWGxlaUgyME94a1JBT2xKR2QtNzFaSW1zWFBxeWk5azFQcUtzZDJDRjNjSXdZLWQ0YXZBalRBaGlZ?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T20:26+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: RBI card/loan/CIBIL",
-  "kind": "news",
-  "title": "Fraud prevention: RBI brings 10 digital payment circulars under one regulatory framework; FASTag, UPI, QR codes covered - Livemint",
-  "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPcGdxTkxHSDZERmhwRGJyR3ZPVTFtWUdja2VsOF9EQXJISGVSbVJfWXVRckI1UU5laUYwcVFGQmNmLXJOeTZucEsycmxtS3dBRmtYaGVFODUtMzVZNjVfSnVyekFvcktTbUlZbXhhTGtLZGpvbF9qNmpsNjFRekRZOXNkR0JLNzBIOTN3Y0EtQ3ZtaU1Dd0REZmxMLXFZZGxsYVpnYzFUWjlwNXlDd0RDYjJpZmdqWGh6ZkJDdmxsd05BdU5pYXRTR0Q3MWtNYzNEYXBQLTBwZ2JvTGJlazNzeXRuUXdpR0Z1eS1UUEVwV0VSNElDTTl2dEhEZXlpNEd5NWt4SGg2X28yd214Z3ZVUtIBlgJBVV95cUxNQ0VZMHhYUmpZMnJmMGVaLWlaTUlYNzhod0tqQ1ZybTNLQVdrM3k3U2lqU0JHM2JOSzc1Q2d0bFE3U0NtSTdSbkhiNjRzQlRfZFZMRDc0V1BVTVI1bmJCWF8yMGF0emRxekVBM1hzdU1jMUtkZWotNzdXcXhiRFZOYzA2UURVODVLQk1fT1BFSmc5RUpsN1NzdDVfQ0dweHVwblZYR19SdC1IUWxmdTd6b2NVd25KT1did0dpZWh1Q2xqMHJpQmJTQ2lnUGpsbjR5cjc0dWNRY0pNVzJjV0xhWEdpdDBFdmtHRV82UVFnRHg5MmhVcGY4dlhNLU9oR0Fka0Q3ZUxxM3gxUC0xLVNoOFczeEF1QQ?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T22:47+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: RBI card/loan/CIBIL",
-  "kind": "news",
-  "title": "RBI's New Cyber Fraud Rules From January 1: UPI or Payment Gateway Errors Could Get You a Full Refund; Know the 5-Day Rule - Patna Press",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS3Y3OE1NTG5BNVVYZ0FvNy1LZkx3Q0d2QmVfa2ZqVjRKcXZpSzZfX2dueHQzWDk1YzVjRFR5MVF6bEw3cV9YX0NVUTl4YzFfZEE1dmJBWHZqeXpJVzQxbWcwdlU2R25HdVRYclFvdWx2UnZpRk1pRjRCSHFJdjROZDZvOTRneWs5c3R4SGI5MVk4bDNnOGc?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T21:45+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: RBI card/loan/CIBIL",
-  "kind": "news",
-  "title": "RBI tightens customer safeguards: Key banking changes to know before 2027 - ET Now",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMV9Ic3pLUXlNZjZrczIyWWFjeC1fenZlaVY0RGxuV1UwVUJvbG1hdGNfdHNCcER3VzllY2VKckI1RTNHek5heVQweGs2UHlobnJ0ZTM5UWZ0QWhFQm54X1RsNmhXeUJPOUROM0N5YnExU0dIVU5tcmk3ek1wVVVSampscm9KYk1SdzlxbXVEeWdidnN4RjM3YVhLUmFhdm9JYlo0WmQyMXVqNTJlWU9yQkVJZWcyS2lrZElkU3pn0gHDAUFVX3lxTFBWYUNQNEhyVk1UWlZtaldNdkRiR1FFd3dLNlFZQUZIa1VkSGxrQzc3Mm1LZ3NhZGVzUS1rcHhOSDY3ZUxfUl9idklpZ2tZOGdGWFRHV1luUTRMNHF2UmpaVGJOXzIwdUlCZUdESk02dko2Q01BTnJjbzF1UlpKMTNvaWFMbG1waXhjdzQ4cHIzelctenY3ekthcFZSUENWX2FpS3Q3QkQtd19RUXBZa0Vza0NVLWM0MllTQlJVWmEwN1Z6WQ?oc=5",
-  "category": "Rule change / effective date",
-  "published": "2026-12-25T20:54+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: card offers (B1G1, cashback)",
-  "kind": "news",
-  "title": "Samsung Galaxy S25 Ultra gets ₹41,452 price cut on Flipkart: Check the latest deal, bank offers and phone features - Livemint",
-  "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOaWNzT2ZUbmozc3pnSXA0YVlXODZaZU1tX3A3em1fSGpwSW9KeVFiQl9IdHUtbXQ3eE1VdkhyZGxKOTVXV251WFlvbEJuQklVZm9ETTRxRGUwNWdibUhaSTJSTHk4WmEtWHB6SmhNOXJ1aE1ZYmhiZFFYZzFyblkyLXNRVjIxNFk0MnA3b2Z2LUpUcjBZenhtOVBVa1lZV3M5dVhVcjNOZEhfWHBPTEo2LW1FS2w1RGYxTUJza2Fsc200RmZiR3o3MWs3dGVNaWllZVpUTWR5WDJRcFRQdkRCLXJQU0xDbGNQb2U4R1VoRmk5blVzc0JaMUZUb9IBgAJBVV95cUxNc21Hc2pEVExLdEloenlMQ3ZsX2JjeDZaeFpnR0dhM2RES0IzOGx1S014dkFSeThJcEJ4cUoxMkNsakJsS0RDclhCUGhEcllUQU55YkduWW5nd2k4VW85RnA1MGpadG10b2FHYkk4LUgyMDluTkhxTm4wSFhRNkhYX09NQmFoOFJzYUdZX3NfajFVVkRjZVRZbERoX1o4OXNQZ0lIRVdCSUMwRmtabjFXU093VGFKYUdRUGlxYXQ3SzktQVR3NVZvV0ozNWtxUTdUbVVOMjRxOXBZMnVWTGc3bG5kc1BwWFNpNUZRMWVwTldlSmpCU1JLYkU1Mzd1M0FK?oc=5",
-  "category": "Offer",
-  "published": "2026-12-25T20:05+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: card offers (B1G1, cashback)",
-  "kind": "news",
-  "title": "Amex Gold Offer as High as 100K Points: How To Find It - Upgraded Points",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wZS1YLVVnU0RQTmxFc2dCdk9fQTR6NXpxVE0zeVVSOGRENW51QjBVWlNfVF9RT3RjM1Vzc2p6R2JRUU5UcTFDWms2R0xDMDFQV0xNZ2pGZnBBVzhpLUgwWXB2RG1TUW10R2xkdDFsWXlpNWg2?oc=5",
-  "category": "Offer",
-  "published": "2026-12-25T03:52+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: card rewards/lounge",
-  "kind": "news",
-  "title": "RBI Banking Rules From Jan 1, 2027: ₹25,000 Fraud Cover, SMS Alerts & Loan Rules - www.financialexpress.com",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBMbVg0QzJzaENINTdPVGJpMmxnbUVEUzV5VHEzQXJDNE1Kd2QtZzVwVEktWXZySGdpeWd5UHU4amhpd3ZnZ1NPaEI3OWVFRkFqMmxCTTh3cy1IOXE0QWxhN1lxODdYc2t3bzhvRUFoM05iOEowUG5XX19B?oc=5",
-  "category": "Fraud / scam alert",
-  "published": "2026-12-25T16:35+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Minnesota - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdVFKdkNTWkJLUU5FOHk4VjdSbVoxOF93NTAyeDhoSGktRWJicTZtdlFVcHNvdV84ekNMRThMbnFLTGh0LTZKN0tqMjFpV01mQnNqaVVxRVhCSVpzMmpSVWZnOTZscDFwaC1PZnliVlBrZ3VwOEs5dDQtb0E1UWlBb2RoVlB0clV5cEJ1UXdLc05BZDdKc1NnN3U0clFaSDQtQW5BT1p5VWFndVJYRzVaTkU0UUkwb1RvR1E?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T22:26+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Michigan - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNN0JWNGdiZTVTTDcwd2ZuWmN1Sk1vcExSa3oxc2NTX0U3OTdlNU1neHJ5bDNkdmpfN1M2MFV2eGZ2dzdfUERsWGdrQTBtTThyOWxUSFNlX2I1a1hZaHk1VGpFTk5ZU2tGcWdEQnp6blZfT3RQOU1IaUMzTGRoa2pJeXVnN3VlTHhHb1RqN3d2dFBwaTNXRHJjclZZS0N3QWk4LV9sWmduc2psczB0YVg0VGtsSmNCNWdM?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T21:46+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Vermont - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOODdIWjFpSmpfQ3FxQkVNMkVneTVJU0dfZ0NGcXJ0d0RTYmZyRkVsc0ZmdlV3S296TUhYUUIxRTVWN0pGazY0VTkya0xXLWNGZmFOSy1WNjlVUDJuZnFFR3phNmp5U1VJWlhmTDBDMUxtYUx2MTctWUNxd2pwYXN3MVNibDd6cTh3ZFMtaTU3T2hoLXpLQjhVU29yYWs0cWZyYjV4dllOQzhhRXpwNDV6WWg2ZWVnMDA?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T18:31+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Nevada - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZG45M3ZRcTJzNWVYV0YwbFFlaUVSY3VmUG14U09IaHU4bmxQZkx3WlhLZmRsZ3FUTnBRWENDQnRlTWpscUx5RWVWQ2hZMFlnaGhuc0ZseDc5ZW56bHVHUTlUNnBYd3VnWDdGY1c2THpyWVhNTFcxbDY1VjJkT0QzY09YREhJcGhyY2lRZGt3bU9uNU9laERsdGF4Q0xLQkc1WFNTOU5lak5JeTJrRUxwRUd0M3ZJdw?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T20:01+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Massachusetts - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVBUMzRqblFtWDdVSjRuZmRhYk5fVm5qbHgxSzJ0UU1pZG9PWmNGQXhBSy1EYmVnZDZxQzFkcFhmM3RSdmxhY0ZsSWpGallCZjMybGkzcUxxWFc4MTVsQjBwRm1WNGJTbzFaYTBHblVUb1lka0lhRXFSRkZxRUhoa0N6OENCTmJGbWYzSWVDbk5JNzJlaEgxeFJYZjNreFFfTGtXNnN2S2RPbHRyZ0FrVmhMb2VmTkdUcjhOTTVRcw?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T14:05+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Ohio - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQbkN3QXExeDI5Y1JGWTBfUXUwMVZ5OHpxX0NNZDJaRDF5bk5CNjcydGdHZlJEWTU3WEkyTWx0ZmtNdXpTVXJjTVp4Z1k1M2FmOEJ2YTdUeFFCWWNNdFdBZld5bFlYTGMtQndjQ28ydnFuRmpadmg5ZDZOdlctWWZkcG85TGlDTDVfcHY2a0FmSkFKc3FKb3lfQV92WTZ1bml0ajhwOEQzMW5IRV95YlBzSmgxNlNwVHZ2dVFNQ2NOeDZHMU5tX1JXYWZCdUdKdlJhVnVCRk94WUQ2Ri1vMWxGNkgyYm14ZlJHSDFCV0FOMEFaNEdFOHp4eXpza3h2RF90SDlmUGI5cGdwaDBlVXY2aVVPaHAtekE?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T22:30+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Kentucky - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVGhPNmxkcDdtYVlid2lTZkszSDR4cVNwUXo5Y1VBX2xzUlhaRzNwZU1QdWFUVUJaR0ttY0FXSlVmRWUzbEJxWmUzTTVqQTlCa3QyLWExbEVaTGloWXJVRGFUd2I0Mkw0NmFSOERJY01Fc0tVOUEwbXFJMi02ZTBycGNkV1h0eHk1NWJtdWt2QVFJUV95cWNGendhZWkzNnh2bHI5cUs3bFd6T0M4T2RtOGJmYzhGT3Vr?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T13:58+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Washington - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ2xJLU1EMkxJUldBaHdLeDdGV05FZTlXdlFLaGgxVWVUUEtxdm5BQlFxdFNsRnF4MmtoNjZPM29xQ0I2U1N6R0k1SkpfTWNTR0FwLWUwTUdvVnBRU2wyQ0sxMF9pVnpRcHRDX1lXa3pkNVFXb0hOT2FUUWsxM2lRNE1YblJlYTZMUVVGTFF4QThXQnVzVmd6OWxmUG8tQzNTdVBQS083bFhxQVRsbjZZZ2xVT3VWREY4azhj?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T13:30+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in West Virginia - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcHJ0SEw4eTJNcXd2Rzd3cGtCOTJYNDJ6MklFeHdtTzlzQ1hfbW5PWTZZNk1uVzVwUjdpMVlEekg2T0dtQ0pnZDJDajRsT05sWXBvUmJISmZyNUtUTXNJYXBQbkluNXhjeUpqNlZrQlFGXzJCeUt0OGxSR3YzQmRmMmhyVXRlV1BUTWNaY0UzX20xQjhIdUplYjdpUzBBZ1M5eWJoTFhWR0NyeFZOLWwyOE83VE9ZQ081VWhzQ3AxUQ?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T18:39+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Oregon - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRG8zWi1xbUQ5UkEzS0JXMUNxRjE4bGxBTUF5ZkY3S1pibjN4ZEVTdXBTbzlsVHZSc1EzRzNWNUhYZ1RzTEJkVEhJZUNHTExmTkFHczByS1E0aEZsTm90TVRLR1dOS1R3dUdYN1dnRUliVXdNNzFuU1AzU0xfT3V0cTJvT0NQOGkzSWxyYzYtb1J2akRfbm84RnE1Z2o0bWJHZktJd2xSLWFxNkJfS1lSR3poVVM4QQ?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T15:09+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: CIBIL / credit score",
-  "kind": "news",
-  "title": "How Your Credit Score Could Be Costing You Hundreds in Car Insurance Premiums in Louisiana - Naturally Savvy",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZ2FXNDlENElGd21kLVZwQTZMZTl0amlMeTdfU0RYRXZuOEdJaGpQRDN2bnlnbGpOR3dTRXFKM1NJXzRMUlBKTmtFWHlhNW5SV0t5ZkdEVXFUS3lCYTQ2aDRPNkFKWHZGcFpjaEhIdGtlTzdFUGJXU09obm5Ob0NYQlRMQ25NcE11R2JfZW9kQlZaY1Z6MGUxQ0NXZE9rdUk5Y0JxenloeF96RGppY1MxWGxYbXZOSXFULWc?oc=5",
-  "category": "CIBIL / credit score",
-  "published": "2026-12-25T08:08+05:30",
-  "status": "new"
- },
- {
-  "found_at": "2026-12-26T01:58+05:30",
-  "source": "Google News: loan rates / EMI",
-  "kind": "news",
-  "title": "Canara Bank e-Passbook app to discontinue from this date; What it means for customers and & how to check your statements - Livemint",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQX2tKV2ZLNm5nUlRXckF3MXZHYkxTVEJmMXI1RHpJWEdqbGMzV201T0ktODR5Rkd3dklUcm9IMWg4cHdVRnlHS1NfbElLZ1JOZTBKY0ViNDN0ZjVnVjBhbGhITUVZYlUwVTFJaWl0Vi1JNkZ1Y2dDMURKNmhWYWJBaGowblZHM1ZodHFUeWJvTmthMDdCVlVoVm1jQ2dMTHNCWGlpUE1HY3BmSi1GZlFxTHhJMURhY2FRVVFYcTRvWjJZeW5BTHRpNXMzZlUtWEs2VHI0UHhQTmRBRW40VWhHOFMxSVNveURQMVY3OXRXQUdCak0weHfSAfsBQVVfeXFMTnk0MmlXOGIyMzNaSWExdkVEd2dHQk5iWGdWN3Nqakl3LU5GRWpQV0hRT0xhUlVfbmJ0M25NeV9lcVZBRjI0Sm1nZ1FlQ3VCdWFjQmpCdUI1dkFnZ29ZS1pYTml1UDAwSVhHanVGU1FEQi1oU25ra19EWF9qcmhRZXR1UG1vQ0h2QnNxd2NBRUcycHktdmQxMTl4elJMSkVGTThEcXpYejRvLXZWeElNS1E2V0pWREM1SkUwRWw0dmZ4aEFGejh5Vm1Ibkc1WElqWGxzUU5GZXpENy1RUldzR01qdFBYdUV5WFQ2RkRqQTlyVFVEME85UW5FTDA?oc=5",
-  "category": "Devaluation",
-  "published": "2026-12-25T23:41+05:30",
-  "status": "new"
- },
- {
   "found_at": "2026-12-26T01:58+05:30",
   "source": "Google News: UPI / NPCI rules",
   "kind": "news",
@@ -2997,6 +2707,296 @@
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWEFZN1RpcFpMYmJVVGVvUVBaQmlkYkp4REpwZTZkdU5wTDFXTi1OQ1BnM1VQcERhSjZ1MGdFem5OREFZdGFKV19jTlJNY1NFeHBrS1Qxd3FPRWJPQldwZWhjejZKQWNSU0J4dzFSUF9iRXV3VGdQNVpCd2JqSXBxamR1OUI5SklUN1BWbmt6cWF1ZW5tajM4enY4dllValFkd3Vhd1d1eXZPOW01MUw4?oc=5",
   "category": "Fraud / scam alert",
   "published": "2026-12-28T15:39+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI card/loan/CIBIL",
+  "kind": "news",
+  "title": "674 fraudulent loan apps blocked, RBI tightens rules - www.newsage.in",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeG5FdnI0OWhSdGJzY25GdzhZM1I5dFlfb2lFZ2tCbHduUVk1bkptakowSUVjbDJZWFV1dk9jSmRGMTczeWRraWptUGctdkRLSnNoVGdCZHUyQnBheE41d0RFTFZya1BMaDhUUWhiUlpTWEFKOGptbDhyWDBYVll4dTRB?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-29T06:07+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI card/loan/CIBIL",
+  "kind": "news",
+  "title": "Govt blocks 674 fraudulent loan apps, RBI's digital lending directory lists 3,207 applications - IBTimes India",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaGd6Z2lVazdnRjhEOHU2dk9XUlJGSFRhcHYtcGt1TWtSaTRrdjhhX3VJQzFoS1F4Yi0tVkNYTTNQdGRDN21sc3ZYRUxVeDhLcE5IS1VjYUJNZW5acF9NdF9lN2k1UnFrUEJwai1iejVEdWd4Y0lPS1YyY3ZwaUw1WFBzRWRSZnZHRjFEVjJ6eWZYWi1yUE5tb2pjS0dRdmszZ3FXOC0xbGQ3Und1d0w3TmdjZW9RNUhmYm1DZ1VuT1NFQQ?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-28T22:51+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI card/loan/CIBIL",
+  "kind": "news",
+  "title": "RBI Imposes ₹5.05 Lakh Penalty on UP Co-operative Bank Over Compliance Failures - The 420.in",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1DYVdmTzV6Skoyc2xsSnFvU0RlQmotSnl2MDVoQ1dxTkh3TUpzNFpDYmQwZk9NSTJKckU5UVhmS3JqUWw2WDg3U1h0bmxvNExhbnluLVhmUzRKaTF2djRxRXNwN3h0T2t0NFdrelllSWdVbHNoaTl0M1pBMA?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-28T23:47+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: card offers (B1G1, cashback)",
+  "kind": "news",
+  "title": "Last Chance: Transfer Up to 30K SkyMiles ‘Free’ with New Amex Offer! - Thrifty Traveler",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWotcElvaEdGNnpaS3hzLThza1pjb19Ec01mc01wbHdXTnRJcjBMYmVaanRqSDZZenY4by05T3BybWNHLVRscThuT0l0X1RieHBHRlFaV0UyUjZaZ0RrZlphWi1OUC1tU3ZHQnFCTy1EdXF5RzdYSHdfZE8wNGs2Wk80V1JqT0pUODl0cTBHUQ?oc=5",
+  "category": "Offer",
+  "published": "2026-12-28T22:16+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: card rewards/lounge",
+  "kind": "news",
+  "title": "Extended: UOB Visa Infinite Metal Card 60,000 miles welcome offer - The MileLion",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVWZGZlcxOExJdm1wd3U5RE1EcVBNVWp3Q1d0RXYxdFIwZXd3QUFSeFhvbWk3YTQ3bFhjSkRiVGRGYnYzWDJrMGg4U0NlRWlYRXlHOU5uZFVnRjF2MEtESGdKV1luTXNWUXJsVy1HZkd2UTJUNWhhek9kOGtEdlBNVGZoM0FKbUpMWS1pbUkwaW9tNFJlazlWSmdHcw?oc=5",
+  "category": "Offer",
+  "published": "2026-12-29T04:30+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: card rewards/lounge",
+  "kind": "news",
+  "title": "How To Fly 16 Hours Business Class To Asia For Just 68,000 Amex Points - Howl.Link",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4xRG5ucE4tOEl1SHN4dV9YVC1YczBkdUtoZlFQNWdTRFdTR3NlZm9BbXE5MkxhcTJuUGlz?oc=5",
+  "category": "Rewards / lounge / milestone",
+  "published": "2026-12-29T03:34+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax $100 Million Credit-Score Settlement: Claim Deadline Is Today for Payments of Up to $280 - BigGo Finance",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DbWoxTkhPNFlmbHQxLUJHdFlraTBycFNaS09ialJ3MFdrbVJ5UGprdU90N1JOOEFkTWtfUk5uaU0wM2gzMTkwMGV4cExxU2Jnb0E0czgtSHB2WUxGcXhPTHo2dkFra0tPVGxLbnp1OHNieWI2NWc?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T04:25+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - AP News",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTXJYY0o2T3ZCYzZEX2tmbXBXQ00ybmYtRkI0Rk9yQ2RTMmV4ZmFWeE5GRFhzb2ZXNldmRHFKU0FtZll0QmxsMHp4UV9EN05oc0RMT3hoWFlYT0pDaUF6NzBwMk82QnRIdGhDVk9BLXRkMG1vU2pmYXlKY28wY1JXMUx3TXRxNXprXzV5RkxMc3NHTDQ0dEZjWTFMM2lPUQ?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T02:57+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - Richmond Register",
+  "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOR1lKNE56UFQwWjlCSTJta1daYllxTTB1MmhHWG16X29TSG1VeW1BdjkybWQ0dk9uRHdYRm9GYXdYbEozTEZ4TXJNejd0M3JVelhmbXVYUGdFRGFNdVlleTJMc19KMnBHUnV4UG83MDYtRFRkNUZHeVVZTlcwRi1yWjFhcXV4Wm45WXNYN180Ry05NDRfSnMtVnA1UWlkbmxpOFpfMlo1NUdXNFdhZmFBRld2Tjc5LW1JcTVvdDBnOUpSLWxEQWN1bjhLRlZsdS1PR3hORkthRWR2RXdXRHJ3M3ppemRWSGZ4SXNERUdTUEtHTXNfOFEzQnBTekRhNzI0SG9zQlJn?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T00:16+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - Bedford Gazette",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPX09jeUFoZzJRLWtIRmk1czFYZnhSQlBnZDIwNzlJSHFVbmVlaU1MN0tBTnl0VkM0ejlLaWxjTk1RYk9JQWlVZkVzWnctRVpUNjh4b2xKa0xZS1pTQ2NxY0ZkdFRCejRiaWtBbUhjZnNBbUJiWTc2d0I1TXBTejQ2OWkxTWlHY3o0NU5DclRUQUpmQmViRzBCYmRnUWdROEVCbjZqaW94YTJOU3NIR0J1UldqRDNjNDVmUzNNT0d0T25UZjNsYjkzcFUxTFpTeC1wb0FRVXZRMG1Rc21XQ2x3VXBnQVI3TzZZelhnc1dHdnNPS0RGZm5JRVRMVnctekx1RVFR?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T00:16+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax settlement: Final hours to claim $280 payment from credit score mishap - The Independent",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWG44eHZ6Q18wcGctUVphWWhwM3JoeVhLQUl4LUNFd0JpRHFER3JETV9zMnl1Ulg1TTZSR2NWX05hb0xONWhxWV9rcXVDZkppNjlBR1Y2YkFsS3l2eDhWUHZTYWt3VXdXUlN3ZHJxQ01Xb21KZjdWalZYSk5QM0p4RDdCa2tVX2N6amYwaVJXLVRKdHV5S3N3SXptb1RVZw?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T02:06+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - Corsicana Daily Sun",
+  "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNWEhtM0VYRFVzbkdOQlA0TVU1V19kcGt6MlNiSlhZTjJYRWNhX2dKdkR5NThUUUxoYjltMXZacXN0T2d0bVlwSHF5MXg2UFdoNUVfUlFlVFEwZWNaaGxTSnlaX1VaREtZMUFQXzQyb2tNcXJEZXdQUlZTZTZJSXhESGR4U09CUkYxSXFtR1pvcDFfRVVHX2l5YldLX1VvWXl5X0RuWms1X0xSV1FrSmxxMldQVmVfNmVOclNiR293T1NSMHVSZFFzTUFiX1BoTVktYlJGQlNvbUVlMmQ2VHFlRWw0ckU2dDNManlHT3Y2d3U0emIyY2pFUjlzTkEzWWNzTm53?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T02:57+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Claims Are Due to Share in Credit Score Settlement - Newser",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQV9adExqNThzQUxMa3hrZDlrRk05SER4NVBJX1BWb3FMbEZwU00yMndGSmxzY21MUVRXMXRxVVpIUHV5TEJxSHZGTVIydnkxUWFGUkxKZGlRLWplNncxS2V6NkNISnRhRUx5QWYxdGNsNlFyVTZseFdub1dIUU5BNEQtTEM3V0NuTWgyVkxUUF9VSFJWM3c?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T03:31+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - Ottumwa Courier",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNT1dkaXVqMHgzdlNXTUFEZ3ZBLUhjOTJzMkQ0QzhIc2VmeDlLeTV0c2lGMG5JR25kSFo2bDRMS19GLUduUjZzZ2pKYnFNQmFhNUJqS3JEbkNrYVZfci03cVBGeUlaMEY4ZVNOeVpVT0ZmQlVNZnRTT1ltWEplT0xEU09MZnNOdUQ3VkVwUnNCZG1iYnQwbXM1cGtybE54SUo2UTVhME96Y252SEVjZGdlNGhONER3Y2tXb3JEUklWWkJKUTBZZVVHUlgwMHhKZ1g0U0NoR1QwR0J6VEtMYk92cEpSSDBtUU5xVEJRdHk5UjFjN2lnTFJsY1VPeFpQQ3ZvMEZjRGRpVkVOdEs1?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T00:16+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - Pottsville Republican Herald",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMFJFOXBPME14bl9MNkxWT3h3cWxsWXRyMko5SU5fMEZ3WjBlWWNEMEJtU2l3Rk9Xb3FpWms0RWxPd25XbDJxTDIzamRmTXVMa08zTmh5TS16ZmpreDd3NTVjN0NhQXZRNEx4VDIxSFNjTjE3VGNKWnRMNWJBelBRVWlR?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T02:02+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement: Consumers may receive up to $280 - Redlands Daily Facts",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaEQ2WTdqanlXbUFvb3poMk5ZaVRxVjFjbEluM0U5T253Ynd1TnZuWDl5aUhweWdMMzkzaWt1bXZEdVNNaVFnaXp4bXJyc2R5QXR2b21JMXlkbFp6cFNMUzNsbjBDNEdQcEU5V1h3YnA0WjR1T3g1TTlUQ0ZSVEhxLUtJN1dsQ05vZzNPMXQ0cmkxOHhEWVVMWUtLWkV4UUV5R1JuYTM4YTdaZzczc09LVFN4a3loQm83NVFYZ0ZEMHJMZWlfV0E?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T01:01+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax credit score settlement deadline is here. Consumers may receive up to $280 - The Batesville Daily Guard",
+  "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaWVzRm5DZmExZFF0dEVjZmpkUkMtbFlpRG1oUFY0bkhYZFNsaUN0UFVOdkJBV1NoTFBVeDl4b0tmdG0xVFpHdTFuWWZHZ0FyX0R0U0pEX19PWjVUeUVTSmJCRm9VeVdLU05hQlRJSzdFYnpOcnZicjlrQWYxUk5oeHBVS3lrY2hGQWU0NUVuLTV0REpGUE14c2pvb2QzQk1kQmV0Yy1jaXBrMnh5NF8yOF83ZXB0NGVoUFhmcmF0dmdveGVDSFBfWDl5N01aYWZJWWlCVG00SFZWRHVLRHFWelJ4SXVlamtMSkllUnpDaFpQMWRwT1VCYkh3Vjg1clpiR1E?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T02:57+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax settlement claims are due today. Here’s how to file. - Houston Chronicle",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOak41ZTlHSlBIV2tMMUl4bXB5WkZ5bmU1Z2hDNlpoaXl0RVdkRmxPcE1XbFA2YnhpN0FPd3FlZHdjdkFMUlZUY1ZuczctOVR0b3NzQWNkWWlvSDB4Vi1lYmdHRWFPOW1FZkNKRmc5OC1RSXZVMmxzcXJoa3VjeFJvM1Q3dmpZQXQwTFZoVWd2M3RJVzR6Vi0wSUtIVEtUcVVKbzVSTkpRcGFlQkp1dWpuUFpERXNMdk1mdmt1LUkzRQ?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T01:05+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: CIBIL / credit score",
+  "kind": "news",
+  "title": "Equifax $100M Settlement: Claim Deadline Is Today, Dec. 28 - openclassactions.com",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMnd3SFFqN2ttbnBVWEYwUjZ6OE1IT2o0Vm9kMU8xdFBrNFlsaUhtTWtHSE5vcXptREE5M0p0b2tsU0ZXZFBUMlZjSnk5TlloLVdvZlpnem9fUjlvSVdXMTZsOWlrUms4Wk1hNlZ2QXBORkc5VEtVNmZEeTgzT0p4R2c5S2kyY0xYSDFfcGJVNkg3X05XLUxVNWZVOFVVbUJkVVd3?oc=5",
+  "category": "CIBIL / credit score",
+  "published": "2026-12-29T05:00+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "Have a Home or Car Loan? RBI Just Made Borrowing Costlier - The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdTNyMmxBZllsUFhCUWZGNmhXSTUwc3RtWVVjenNuMER4WmNSXzVHRkVxUWRhVFVCVllsRUZTZ2pnTEl3MlBQdDJuOU5MdV9PaWVVS0NXV1VjZVdsbjFhSzcwVnB6ZjRqSlE0cVZVa015aGdHOWJxUm95WXRlZzJvdlJQLTJQS2t1MG5tWjVzRU1kZFFyeVVLN1llaTRPbzVac2RnOTJBb1hWNWpkTTRjSHpfREQ0WE5SYWpPR9IBwgFBVV95cUxPY09UQnlIVzRzQXBZbE5oRmtMYW9KVnNZc2hrM0JHSkdZcnFnN0JxRVUxYkhhSlVYcGF5VThVa0NYb19NeGw2cjZESDUtRkJzMXdKMjFfLXJIMl9ySGJfSkUyLUpJdXFoZWZ5M2NOd2JDWHJiRENXU0t6dUU2RFNWT0FQTlBkWFUwWl9adC1oODNiOHVBY3Nkd3ZNYkVuQ01rT21ZNUVWdWN4Wl9DbmpoLWNzcG5jWFBTbDIzNG9SOXF2QQ?oc=5",
+  "category": "Loan / EMI / interest",
+  "published": "2026-12-28T21:24+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "Form 8K FEDERAL HOME LOAN BANK OF CHICAGO For: 28 December - Investing.com India",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN0hMZkFJSGRHR0xnZWRxVGtVSUNjVEFXV2RBV1lCTFU5YWlMWWxtQ21fMU9pWmtJX2Z3ZmYyVENOSkd0QTJheXZPUTNIMnE2dElwVkg4aUR6ZHZZV3hhblNMR1ZUTS1ZUFh4ZUJ0WTFZdDVXRVkydi1xSmhiVUh2TF8xRUtvMGtWQ2lUQm04YmJnN1BfVE8teXBtVFBSRHNxS215ME0xNEZEcGJiSTBxc0hpSzlsSHpoZnc?oc=5",
+  "category": "Loan / EMI / interest",
+  "published": "2026-12-28T22:23+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: loan rates / EMI",
+  "kind": "news",
+  "title": "Bank of India Revises MCLR and Fixed Rate Spread from Jan 1, 2027 - PSU Connect",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckhOdTJ5Ti1sUjNwTU9JTVdnSGFoeDBBM2phMnBfWVYzUklscXVXRThZWVVrVmlkNkpNdDNGWGdfQ0hyeUVpR3NLSFI2Q0RWa01uYWRmZ3JManI1NGVUT0xvSFo3MVJSVl9wcEdoM3VQaWJ1ZmhHTllKWkQ4ZmxGTmJPNUVhTVlNR1dKMXVHc0NWb0pzWW41WUZWZlh2Y0wxNDNCaXN0bmYzZw?oc=5",
+  "category": "Devaluation",
+  "published": "2026-12-29T00:37+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: bank charges",
+  "kind": "news",
+  "title": "SBI digital banking disruption hits YONO, UPI payments - https://www.newsage.in/",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9GNF90eGRkbm5scTNGalVWZlRzeVlSRU5OMFVOQVlGaFk5a3dtbHd6MU1xVWtaZm1hRW1RMVdvc0lYQTlzRWVfU2psdHpPTWRCMEpWZFAwVkRveEpqM2o4WVhMam5QQ1ZHa0poSUVHak1TQ0ltRF9lTHdaRDA?oc=5",
+  "category": "UPI / payments",
+  "published": "2026-12-29T00:57+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: bank charges",
+  "kind": "news",
+  "title": "SBI's YONO glitch disrupts UPI transactions and app access - NewsBytes",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTHNIRjB0ZXY5ajdCNHZaNndsWV8zX3JPaUNGYWFuUDNwQmI5bWNCSTU1dEQyZ1VYcV9zZ0Q2TEdnQ2VPVVNuTmc5dXRsdmROcTVkM05LOHhVWWZCRnEtVnFLczI3UmZhU0FsbUZqVUplcXNEZ2dpV1RFNkNBQl9rMy0wZkRHbk1vWjZzVW90TlRhaEk5UV9IeXh0QXBYcTQ2OHpYRVdEOXQ?oc=5",
+  "category": "UPI / payments",
+  "published": "2026-12-28T23:34+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI actions",
+  "kind": "news",
+  "title": "RBI slaps ₹5L penalty on Wardha Dist Central Co-op Bank for KYC lapses - The Times of India",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNNkhJa1lKOEduV1lCQ0FUOE84ZVRIWm9oSGR5Yk1ocklNRUhsTFRxbm84RnlmRHFRekFKOHlrUDZSblZBdEJUbmRNSkNfSUFvTmpyR2tOcjI1MzQ0WHAzQ2hMbWRQd1c2QnAwTURSc3dTU2pWeEw4eWlaZWNRamcwYnpyRy1hRlNZODZLU1VkVURmc0tkVE5YdXljWG8tRjFPWVlPaTdna1NlTmRvYkVoMnJ6TDluTWxMMUtZV0h5SFRnMERKTnJKVE1hajBBZktmS2lUamRiNjVKWXfSAeABQVVfeXFMTkdHaVVYUlVGT0EweC1haElmeDA1WXJ6bmZxdHdFZmR6LUI4MzZ0TWZxWHZ1dHdiRm5iUmFMVjF2UDU0NWF6NzAzYmlxN2lhWFpRbGtnSS1JZWZHemFRUThSdTJaMUltQUR2eUw5dXI5cVpkQ2pvQ2w3RU9XdHdWaUNLd2FPd3FPc0poTHI0MGVZUDJuaTA2aTAtalZ6OEJfOWxwRTNqSy12eXBTYzN6azhLR3FCWDZOX0NLV0pQeE1tSVFCQjdET3JEMkFjMWVEUUN6eE9KX1JGcGdMWVdENGQ?oc=5",
+  "category": "Naye charges / fee",
+  "published": "2026-12-29T05:51+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI actions",
+  "kind": "news",
+  "title": "Govt blocks 674 fraudulent loan apps, 3,207 listed in RBI directory - The Economic Times",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcHZRUDV5UHZOTHlKMWhhaDdSNHBBS21BdGt3WTB5SGo0N0FFRHRleFh3WE1fM1BjbFFXTUFQbUR3V1dTMGtYbWg3ZkozemRRbXNXUWxZRG1UUDBPOGNXQ0dyODRROGtsRmUwT3JFRW02ektlX1ZUNTM4S0M2QjV5SHZPanFXQU9pdndoNmF4a2RMamh3RWFVd3VOaUxfMVFVbThGd1hTeU1TOVBmeWFRTGdvTkt0aHNVOGtDZHoyUi1UNDFKMlhzNWdzRmN3MUFVaTROWW9wd2l4M0ZY0gHiAUFVX3lxTE1QLVM5Ui1jZG91TFhmbjVRYTA2S1NVeG4zQzRyRmtmWjBFYXNIZzFwZFh3bldkZmdac0ZsMlY5cGJWNU9KU2w4WUhmQlpVeGM1MDhiVnlkSkxFdDFxcVNrVFNiM3lQcWYwWmVES1A1cHNmV2lDZmsxV0xwSVlmQWpEYUF5dmxHZFRvSm1QUllYMk9oTDIxMmZPRWxieElMTzZwUDJYd3VlNzFaSlRGQWM4NUR2WWt0N2lpUGN5bFBVVDZuZEdlYmQzTlN1VzBoeVJJRGwxc3hzenBCZXMxc0hWT0E?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-28T21:57+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI actions",
+  "kind": "news",
+  "title": "RBI imposes ₹5.05 lakh penalty on Allahabad District Co-operative Bank - Traders Union",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPamRUZkFvZ1djT0dYNXhyTFFkOUhadnhvTTRHTVRUckpIdUJQT09zREJyWkdtc19aTV91NFB6czZOYThiYk9LVlRUV3A5dnhRYzVRZHhLcW9SUWlLX2dDclRpcXB3S0FLdE5FREtwNTlFUmY3YjhKTUJZLTBoMlF1aGpqMlpaMU9mZkNXZ2VkQlcyMUk3NjFRdXZaRkgxNmwzZVR3QXFR?oc=5",
+  "category": "RBI / regulator",
+  "published": "2026-12-28T17:49+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI actions",
+  "kind": "news",
+  "title": "RBI Block 674 Fake Loan Apps, Cancel 8 NBFC Licences in Crackdown on Predatory Lending - HimbuMail",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96UUdydzBCZWV0TF9LUVNuVVhwNWRWTTB4MzJGeHZtbGZvMTkzTnNYcmFaRU8xVlUtQUczNi1rTjJaSlNYaEs0a3FUeUhwSjVWN3JNN3FfZTdwckZ2UDFUN2N5cFlaOEZK?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-28T21:46+05:30",
+  "status": "new"
+ },
+ {
+  "found_at": "2026-12-29T06:16+05:30",
+  "source": "Google News: RBI actions",
+  "kind": "news",
+  "title": "Govt blocks 674 fraudulent loan apps, RBI's digital lending directory lists 3,207 applications - IANS LIVE",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNMDBhWmJNVUdSWE1HU0dCdlZ1OUJfTEtsVWhGWjlSM3lRRFFWZVBhdFB5cGw4YXZmZmFHbGljcFc3WDZYbzVIUkFhaGYzNHlrOXB1OU9NMVItakN2Qjl6dnRGX1I4bjhwbUJmd2pwSzRSSlBjeVVKd2JOYjVWaThkUWxyUlpWNlRETGJZTVp1VDNGS3kzdXY5bVl0UHBrVDJrNW12eFl2QTdud2hIeVRhTFR2UDZHc1p3ZTJaZnYwMFVva0hMU3c?oc=5",
+  "category": "Fraud / scam alert",
+  "published": "2026-12-28T21:06+05:30",
   "status": "new"
  }
 ]
