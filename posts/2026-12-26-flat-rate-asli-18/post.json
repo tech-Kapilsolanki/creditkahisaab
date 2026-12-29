@@ -36,7 +36,7 @@
   "08.jpg"
  ],
  "status": "draft",
- "suggested_at": "2026-12-29T19:30:00+05:30",
+ "suggested_at": "2027-01-17T19:30:00+05:30",
  "scheduled_at": null,
  "order": 0,
  "ig_media_id": null,
@@ -59,6 +59,13 @@
    "event": "gap check",
    "by": "claude",
    "note": "dealer option tip + new hook"
+  },
+  {
+   "at": "2026-12-30T05:24+05:30",
+   "event": "rescheduled",
+   "by": "editor",
+   "from": "2026-12-29T19:30:00+05:30",
+   "to": "2027-01-17T19:30:00+05:30"
   }
  ],
  "review": {
