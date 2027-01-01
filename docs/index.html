@@ -112,6 +112,43 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
 .opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:10px;margin-bottom:22px}
 .sec{font-size:18px;margin:18px 0 4px}.ins{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
 .nums{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0;font-size:13px;color:var(--mute)}.nums b{color:var(--ink);font-size:16px;margin-right:4px}
+.wr-wrap{display:flex;flex-direction:column;gap:12px}
+.wr-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+.wr-status{display:flex;gap:8px;flex-wrap:wrap}
+.wr-composer{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.wr-starters{display:flex;gap:6px;flex-wrap:wrap}
+.wr-chip-btn{min-height:32px;padding:4px 10px;border-radius:999px;font-size:12px;background:var(--bg);border:1px solid var(--line);font-weight:500}
+.wr-chip-btn:hover{border-color:var(--blue)}
+.wr-controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.wr-controls select{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%;min-height:44px}
+.wr-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.wr-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.wr-col{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.wr-col.wr-merged{border:2px solid var(--grn)}
+.wr-col-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;border-bottom:1px solid var(--line);padding-bottom:8px}
+.wr-sec{background:var(--bg);border-radius:10px;padding:10px 12px}
+.wr-math{border-left:4px solid var(--grn)}
+.wr-lbl{font-size:12px;font-weight:700;color:var(--mute);margin-bottom:5px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.wr-hook{font:700 17px/1.3 Poppins,sans-serif}
+.wr-pre{white-space:pre-wrap;font:inherit;font-size:13.5px;margin:0;line-height:1.45}
+.wr-beats,.wr-slides{display:flex;flex-direction:column;gap:8px}
+.wr-beat{display:grid;grid-template-columns:62px 1fr;gap:8px;font-size:13.5px;padding-bottom:6px;border-bottom:1px dashed var(--line)}
+.wr-beat:last-child{border-bottom:0;padding-bottom:0}
+.wr-bt{font-weight:700;color:var(--blue);font-size:12px}
+.wr-sl{padding-bottom:6px;border-bottom:1px dashed var(--line);font-size:13.5px}
+.wr-sl:last-child{border-bottom:0;padding-bottom:0}
+.wr-mini{min-height:26px;padding:2px 8px;font-size:11.5px;border-radius:7px}
+.wr-score{border:1px solid var(--line);border-radius:12px;padding:12px;background:var(--panel)}
+.wr-score.is-pass{border-color:var(--grn)}
+.wr-score.is-revise{border-color:#e9a400}
+.wr-sc-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.wr-big{font:700 26px Poppins,sans-serif}.wr-big small{font-size:13px;color:var(--mute)}
+.wr-crit{display:grid;grid-template-columns:165px 1fr 30px;gap:8px;align-items:center;font-size:12.5px;margin-top:5px}
+.wr-flag{background:#fff8e1;color:#5a4300;border-radius:8px;padding:8px 10px;font-size:12.5px;margin-top:6px}
+.wr-block{background:#ffe8e8;color:#8c161a;border-radius:8px;padding:8px 10px;font-size:12.5px;margin-top:6px}
+.wr-flag ul,.wr-block ul{margin:4px 0 0;padding-left:18px}
+@media(max-width:900px){.wr-grid{grid-template-columns:1fr}.wr-controls{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.wr-controls{grid-template-columns:1fr}.wr-crit{grid-template-columns:125px 1fr 28px}}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;display:none;z-index:30;max-width:90vw}
 @media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:1fr}.row{grid-template-columns:1fr}.two{grid-template-columns:1fr}header h1{font-size:19px}}
@@ -126,6 +163,7 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
 </header>
 <nav id="tabs">
  <a href="#today" data-v="today">Aaj kya daalun<span class="n" id="nPass">0</span></a>
+ <a href="#warroom" data-v="warroom">⚔️ War Room</a>
  <a href="#insights" data-v="insights">Insights + sudhaar</a>
  <a href="#queue" data-v="queue">Is hafte ka plan</a>
  <a href="#drafts" data-v="drafts">Approve karna hai<span class="n" id="nDraft">0</span></a>
@@ -148,6 +186,9 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
  <label>Gemini API key (instant review ke liye, optional)<input id="cGem" type="password" autocomplete="off" placeholder="AIza…"></label>
  <p class="small">Key aistudio.google.com se. Sirf isi browser mein rehti hai, repo mein kabhi nahi jaati.</p>
  <label>Gemini model<input id="cGemM" placeholder="gemini-3.8-flash"></label>
+ <label>Claude model (War Room, optional)<input id="cClM" placeholder="claude-sonnet-5-5"></label>
+ <label>War Room API URL (Vercel pe khali chhodo)<input id="cWrUrl" placeholder="https://your-studio.vercel.app/api/warroom"></label>
+ <label>War Room Passcode (WARROOM_ACCESS_KEY)<input id="cWrKey" type="password" autocomplete="off" placeholder="private passcode"></label>
  <div class="btns"><button class="pri" id="cSave">Save</button><button id="cClose">Band karo</button></div>
 </div></div>
 <div class="toast" id="toast"></div>
@@ -157,9 +198,9 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const store={get(k,d=''){try{return localStorage.getItem('hs_'+k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem('hs_'+k,v)}catch(e){}}};
-const guessRepo=()=>{const h=location.hostname,p=location.pathname.split('/').filter(Boolean);return h.endsWith('.github.io')&&p[0]?h.split('.')[0]+'/'+p[0]:''};
-let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok'),gem:store.get('gem'),gemM:store.get('gemM')};
-let posts=[],feed=[],stats=null,account=null,yt=null,ytA=null,advice=null,reels=[],catFilter='ALL';
+const guessRepo=()=>{const h=location.hostname,p=location.pathname.split('/').filter(Boolean);return h.endsWith('.github.io')&&p[0]?h.split('.')[0]+'/'+p[0]:'tech-Kapilsolanki/creditkahisaab'};
+let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok'),gem:store.get('gem'),gemM:store.get('gemM'),clM:store.get('clM'),wrUrl:store.get('wrUrl'),wrKey:store.get('wrKey')};
+let posts=[],feed=[],stats=null,account=null,yt=null,ytA=null,advice=null,warroomInsights=null,reels=[],catFilter='ALL';
 const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.branch='main';cfg.tok='demo'}
 const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
 const CAT={CIBIL:'CIBIL Score',CARD:'Credit Card',LOAN:'Loan',BUDGET:'Budgeting',OTHER:'Other'};
@@ -220,7 +261,7 @@ async function gh(path,opt={}){
  if(!r.ok){const j=await r.json().catch(()=>({}));const e=new Error(j.message||r.status);e.status=r.status;throw e}
  return r.json();
 }
-const raw=(id,f)=>DEMO?`demo/${encodeURIComponent(id)}/${f}`:`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/posts/${encodeURIComponent(id)}/${f}`;
+const raw=(id,f)=>!f?'data:image/svg+xml;utf8,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 135"><rect width="108" height="135" fill="#111d44"/><text x="54" y="66" fill="#ffd23f" font-family="sans-serif" font-size="11" text-anchor="middle">Rendering</text><text x="54" y="82" fill="#9aa6c8" font-family="sans-serif" font-size="9" text-anchor="middle">slides...</text></svg>'):DEMO?`demo/${encodeURIComponent(id)}/${f}`:`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/posts/${encodeURIComponent(id)}/${f}`;
 // IST helpers: scheduled_at is stored as ISO with +05:30
 const ist=iso=>{const d=new Date(iso);return new Date(d.getTime()+(330+d.getTimezoneOffset())*60000)};
 const dayKey=iso=>{const d=ist(iso);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
@@ -249,6 +290,7 @@ async function load(){
   try{const j=await gh(`contents/stats/youtube.json?ref=${cfg.branch}`);yt=JSON.parse(b64d(j.content));yt._sha=j.sha}catch(e){yt=null}
   try{const j=await gh(`contents/stats/yt_auto.json?ref=${cfg.branch}`);ytA=JSON.parse(b64d(j.content))}catch(e){ytA=null}
   try{const j=await gh(`contents/stats/advice.json?ref=${cfg.branch}`);advice=JSON.parse(b64d(j.content))}catch(e){advice=null}
+  try{const j=await gh(`contents/stats/warroom_insights.json?ref=${cfg.branch}`);warroomInsights=JSON.parse(b64d(j.content));warroomInsights._sha=j.sha}catch(e){warroomInsights=null}
   reels=[];try{const fs=(await gh(`contents/reels?ref=${cfg.branch}`)).filter(f=>f.name.endsWith('.json'));
    reels=(await Promise.all(fs.map(async f=>{const j=await gh(`contents/reels/${f.name}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r._file=f.name;return r}))).sort((a,b)=>String(b.date).localeCompare(String(a.date)))}catch(e){}
   render();
@@ -261,7 +303,7 @@ async function loadIndex(why){
  try{const r=await fetch(`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/index.json?t=${Date.now()}`,{cache:'no-store'});
   if(!r.ok)return false;const j=await r.json();
   posts=j.posts||[];feed=(j.feed||[]).sort((a,b)=>String(b.at).localeCompare(String(a.at)));
-  stats=j.stats;account=j.account;yt=j.youtube;ytA=j.yt_auto;advice=j.advice;reels=(j.reels||[]).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  stats=j.stats;account=j.account;yt=j.youtube;ytA=j.yt_auto;advice=j.advice;warroomInsights=j.warroom_insights||null;reels=(j.reels||[]).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   idxNote=`<div class="msg warn">${esc(why)} <span style="opacity:.7">(data: ${nice(j.built_at)})</span></div>`;
   render();return true}catch(e){return false}
 }
@@ -280,6 +322,7 @@ function _render(){
  const v=view();
  if(v==='drafts')return renderGrid(posts.filter(p=>p.status==='draft').sort((a,b)=>({hot:0,warm:1,old:2}[a.priority]??1)-({hot:0,warm:1,old:2}[b.priority]??1)||String(a.suggested_at).localeCompare(String(b.suggested_at))),'Koi draft nahi. Scheduled tasks naye posts yahan daalenge.',true);
  if(v==='today')return renderToday();
+ if(v==='warroom')return window.WarRoom?window.WarRoom.render($('#main')):($('#main').innerHTML='<div class="msg">War Room load ho raha hai…</div>');
  if(v==='insights')return renderInsights();
  if(v==='stats')return renderStats();
  if(v==='growth')return renderGrowth();
@@ -459,7 +502,7 @@ function renderReels(){
  const wkAgo=Date.now()-7*864e5,rec=reels.filter(r=>r.recorded_at&&new Date(r.recorded_at)>wkAgo).length,pend=reels.filter(r=>r.status==='script').length;
  $('#main').innerHTML=`<div class="kpis"><div class="kpi"><b>${rec}/4</b><span>is hafte record hui</span></div><div class="kpi"><b>${pend}</b><span>scripts record ka intezaar</span></div><div class="kpi"><b>${reels.filter(r=>r.status==='edited').length}</b><span>edit ho chuki, post baaki</span></div><div class="kpi"><b>${reels.filter(r=>r.status==='posted').length}</b><span>post ho gayi</span></div></div>
  <div class="msg rec">Target: hafte mein 4 reels. Ek din mein batch record karo (30-40 min), phir yahan "Record kiya" dabao aur video Claude ko bhejo.</div>
- ${reels.length?`<div class="feed">${reels.map(r=>`<div class="rrow"><span class="w">${esc(r.date||'')}</span><span>${catChip(r.category)} <b>${esc(r.title)}</b><br><span class="small">Hook: ${esc(r.hook||'—')} · ${esc(r.series||'')}</span></span><span class="steps4">${RST.map(([k,l])=>`<button data-reel="${esc(r._file)}|${k}" class="${r.status===k?'on':''}">${l}</button>`).join('')}</span></div>`).join('')}</div>`:'<div class="msg">Reel scripts yahan aayengi.</div>'}`;
+ ${reels.length?`<div class="feed">${reels.map(r=>`<div class="rrow"><span class="w">${esc(r.date||'')}</span><span>${catChip(r.category)} <b>${esc(r.title)}</b>${r.duration_sec?` <span class="chip s-draft">${esc(r.duration_sec)}s</span>`:''}${r.review?.overall_score?` <span class="vd ${r.review.verdict==='PASS'?'pass':'fix'}">${Number(r.review.overall_score).toFixed(1)}/10</span>`:''}<br><span class="small">Hook: ${esc(r.hook||'—')} · ${esc(r.series||'')}</span>${r.script_beats||r.caption?`<details style="margin-top:8px"><summary class="small" style="cursor:pointer;font-weight:600">Script, Caption, Poll & Remotion Brief dekho</summary>${r.net_math_summary?`<p class="small" style="margin:6px 0"><b>NET Math:</b> ${esc(r.net_math_summary)}</p>`:''}${(r.script_beats||[]).length?`<div class="small" style="margin:6px 0">${r.script_beats.map(b=>`<div><b>${esc(b.time||'')}:</b> ${esc(b.voiceover||'')}</div>`).join('')}</div>`:''}${r.caption?`<pre class="wr-pre" style="background:var(--bg);padding:8px;border-radius:8px;margin:6px 0">${esc(r.caption)}</pre>`:''}${r.pinned_comment?`<p class="small" style="margin:4px 0"><b>Pinned Comment:</b> ${esc(r.pinned_comment)}</p>`:''}${r.poll?`<p class="small" style="margin:4px 0"><b>Poll (${(r.poll.question||'').length}/60):</b> ${esc(r.poll.question||'')} [${(r.poll.options||[]).map(esc).join(' / ')}]</p>`:''}${r.story_teaser?`<p class="small" style="margin:4px 0"><b>9:16 Story:</b> ${esc(r.story_teaser.headline||'')} · ${esc(r.story_teaser.sticker_idea||'')}</p>`:''}</details>`:''}</span><span class="steps4">${RST.map(([k,l])=>`<button data-reel="${esc(r._file)}|${k}" class="${r.status===k?'on':''}">${l}</button>`).join('')}</span></div>`).join('')}</div>`:'<div class="msg">Reel scripts yahan aayengi.</div>'}`;
 }
 async function setReel(file,st){
  try{const j=await gh(`contents/reels/${file}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r.status=st;if(st==='recorded'&&!r.recorded_at)r.recorded_at=new Date().toISOString();
@@ -519,6 +562,7 @@ function openPost(id){
    <details style="margin-top:8px"><summary>Voiceover script</summary><pre id="voTxt" style="white-space:pre-wrap;font:inherit;font-size:14px">...</pre></details></div>`:''}
   <div class="btns" style="margin-top:8px"><button id="bDl">⬇ Saari images download (${p.slides.length} + caption${p.reel?' + reel':''})</button>${navigator.canShare?'<button id="bShare">📱 Phone mein save / share</button>':''}</div><p class="small" id="dlMsg"></p>
   ${p.why?`<div class="box"><h3>Kyun banaya</h3><p>${esc(p.why)}</p></div>`:''}
+  ${p.warroom?`<div class="box"><h3>⚔️ War Room Kit (${esc(p.warroom.source||'War Room')})</h3>${p.warroom.net_math_summary?`<p><b>NET Math:</b> ${esc(p.warroom.net_math_summary)}</p>`:''}${p.warroom.pinned_comment?`<p style="margin-top:6px"><b>Pinned Comment:</b> ${esc(p.warroom.pinned_comment)}</p>`:''}${p.warroom.poll?`<p style="margin-top:6px"><b>Poll (${(p.warroom.poll.question||'').length}/60):</b> ${esc(p.warroom.poll.question||'')} · ${(p.warroom.poll.options||[]).map(esc).join(' / ')}</p>`:''}${p.warroom.story_teaser?`<p style="margin-top:6px"><b>9:16 Story Teaser:</b> ${esc(p.warroom.story_teaser.headline||'')} (${esc(p.warroom.story_teaser.sticker_idea||'')})</p>`:''}${(p.warroom.unverified_flags||[]).length?`<ul class="src" style="color:var(--red);margin-top:6px">${p.warroom.unverified_flags.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}</div>`:''}
   ${p.gap_check?`<div class="box"><h3>🔎 Gap check: competitors ne kya bataya</h3>${(p.gap_check.map||[]).length?`<table style="width:100%;font-size:14px;border-collapse:collapse">${p.gap_check.map.map(r=>`<tr><td style="padding:4px 6px;width:28px">${esc(r.status||'')}</td><td style="padding:4px 6px">${esc(r.option||'')}</td><td style="padding:4px 6px" class="small">${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.who||'source')}</a>`:esc(r.who||'')}</td></tr>`).join('')}</table>`:''}${p.gap_check.changed?`<p><b>Badla:</b> ${esc(p.gap_check.changed)}</p>`:''}</div>`:''}
   ${p.status==='draft'?verdictBox(p):''}
   ${reviewBox(p)}
@@ -655,19 +699,21 @@ async function swap(a,b){
  const A=posts.find(x=>x.id===a),B=posts.find(x=>x.id===b);
  try{const ta=A.scheduled_at,tb=B.scheduled_at;await savePost(A,{scheduled_at:tb},'reorder');await savePost(B,{scheduled_at:ta},'reorder');toast('Order badal diya.');await load()}catch(e){toast('Order nahi badla: '+e.message)}
 }
-function openSet(){$('#cRepo').value=cfg.repo;$('#cBranch').value=cfg.branch;$('#cTok').value=cfg.tok;$('#cGem').value=cfg.gem||'';$('#cGemM').value=cfg.gemM||'';$('#setSheet').classList.add('open')}
+function openSet(){$('#cRepo').value=cfg.repo;$('#cBranch').value=cfg.branch;$('#cTok').value=cfg.tok;$('#cGem').value=cfg.gem||'';$('#cGemM').value=cfg.gemM||'';$('#cClM').value=cfg.clM||'';$('#cWrUrl').value=cfg.wrUrl||'';$('#cWrKey').value=cfg.wrKey||'';$('#setSheet').classList.add('open')}
 $('#setBtn').onclick=openSet;$('#cClose').onclick=()=>$('#setSheet').classList.remove('open');
-$('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim(),gem:$('#cGem').value.trim(),gemM:$('#cGemM').value.trim()};
- store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);store.set('gem',cfg.gem);store.set('gemM',cfg.gemM);$('#setSheet').classList.remove('open');load()};
+$('#cSave').onclick=()=>{cfg={repo:$('#cRepo').value.trim().replace(/^https:\/\/github.com\//,'').replace(/\/$/,''),branch:$('#cBranch').value.trim()||'main',tok:$('#cTok').value.trim(),gem:$('#cGem').value.trim(),gemM:$('#cGemM').value.trim(),clM:$('#cClM').value.trim(),wrUrl:$('#cWrUrl').value.trim(),wrKey:$('#cWrKey').value.trim()};
+ store.set('repo',cfg.repo);store.set('branch',cfg.branch);store.set('tok',cfg.tok);store.set('gem',cfg.gem);store.set('gemM',cfg.gemM);store.set('clM',cfg.clM);store.set('wrUrl',cfg.wrUrl);store.set('wrKey',cfg.wrKey);$('#setSheet').classList.remove('open');if(window.WarRoom)window.WarRoom.checkHealth();load()};
 $('#reload').onclick=load;
 document.addEventListener('click',e=>{const so=e.target.closest('[data-open]');if(so){e.preventDefault();openPost(so.dataset.open);return}const rb=e.target.closest('[data-reel]');if(rb){const[a,b]=rb.dataset.reel.split('|');setReel(a,b);return}const f=e.target.closest('[data-cat]');if(f){catFilter=f.dataset.cat;render();return}const s=e.target.closest('[data-swap]');if(s){e.stopPropagation();const[a,b]=s.dataset.swap.split('|');swap(a,b);return}
  const t=e.target.closest('[data-id]');if(t&&!e.target.closest('#sheet')){e.preventDefault();openPost(t.dataset.id)}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'){$('#sheet').classList.remove('open');$('#setSheet').classList.remove('open')}});
 $('#sheet').addEventListener('click',e=>{if(e.target.id==='sheet')$('#sheet').classList.remove('open')});
 addEventListener('hashchange',render);
+window.__HS={getState:()=>({cfg,posts,reels,stats,ytA,advice,warroomInsights}),gh,b64e,b64d,esc,toast,load,openSet,todayKey,catChip,nice,setWrKey:k=>{cfg.wrKey=k;store.set('wrKey',k)}};
 if(DEMO){const d=document.createElement('div');d.className='demo';d.textContent='Demo: sample data. Yahan jo badloge wo sirf is tab tak rahega. Asli panel GitHub setup ke baad chalega.';document.body.insertBefore(d,$('#tabs'))}
 load();
 }
 </script>
+<script src="./warroom.js"></script>
 </body>
 </html>

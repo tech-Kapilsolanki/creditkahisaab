@@ -28,8 +28,16 @@ PROVIDER = (os.environ.get("APPLY_WITH") or "gemini").lower()
 MODEL = (os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash") if PROVIDER == "gemini" else (os.environ.get("CLAUDE_MODEL") or "claude-sonnet-5-5")
 TYPES = {"cover", "tip", "stat", "cta", "rules", "template"}
 
-RULES = """You edit Instagram carousel specs for "Credit Ka Hisaab" (@creditkahisaab), a Hinglish (Hindi in Roman
-script + simple English) page on credit cards, CIBIL, loans and budgeting for ordinary Indians.
+def brand_context():
+    try:
+        return open(os.path.join(ROOT, "BRAND_CONTEXT.md"), encoding="utf-8").read().strip()
+    except OSError:
+        return ""
+
+
+RULES = """You edit Instagram carousel specs for "Every Saving Counts" (@everysavingcounts), a Hinglish (Hindi in Roman
+script + simple English) page on credit cards, gold deals, reward flights/hotels, CIBIL, RBI/tax rules, loans, FD ladders and budgeting for Indian middle-class & salaried families.
+Never use the old name "Credit Ka Hisaab" or @creditkahisaab. Always preserve NET savings math (after annual fees/GST/caps) and responsible disclaimers.
 
 Apply ONLY the changes Kapil ticked (and his note). Change nothing else: same slide order, same facts,
 same numbers, same series tag, unless a ticked item explicitly asks for it.
@@ -66,8 +74,13 @@ Reply ONLY with JSON:
             "better_hook": "", "better": ["..."]}}"""
 
 
+def full_rules():
+    ctx = brand_context()
+    return f"{RULES}\n\n--- BRAND_CONTEXT.md ---\n{ctx}" if ctx else RULES
+
+
 def claude(key, user):
-    body = {"model": MODEL, "max_tokens": 8000, "system": RULES,
+    body = {"model": MODEL, "max_tokens": 8000, "system": full_rules(),
             "messages": [{"role": "user", "content": user}]}
     for attempt in range(4):
         r = requests.post("https://api.anthropic.com/v1/messages", json=body, timeout=300,
@@ -85,7 +98,7 @@ def claude(key, user):
 
 def gemini(key, user):
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
-    body = {"system_instruction": {"parts": [{"text": RULES}]},
+    body = {"system_instruction": {"parts": [{"text": full_rules()}]},
             "contents": [{"role": "user", "parts": [{"text": user}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.2}}
     for attempt in range(5):

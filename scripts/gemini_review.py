@@ -20,12 +20,22 @@ MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 CRIT = ["hook", "clarity", "accuracy", "useful", "share", "design"]
 
+
+def brand_context():
+    p = os.path.join(ROOT, "BRAND_CONTEXT.md")
+    try:
+        return open(p, encoding="utf-8").read().strip()
+    except OSError:
+        return ""
+
+
 PROMPT = """You review Instagram carousel drafts for "Every Saving Counts" (@everysavingcounts), a Hinglish
 (Hindi in Roman script + English) page that helps middle class Indian families save and manage money:
 card discounts, gold deals, reward points for trips, bills, CIBIL, loans and budgeting.
 Judge whether an ordinary family would relate to it and could really do it.
-Brand rules: every fact from a primary source (bank notice, RBI), illustrative numbers labelled "Example",
-no stock/MF advice, no loan-app promotion, never overclaim.
+Follow the Brand Context below strictly: NET savings after annual fees/GST/caps, primary sources,
+illustrative numbers labelled "Example", 100% auto-pay & educational disclaimer, no stock/MF advice,
+no loan-app promotion, never overclaim, never use old handle @creditkahisaab.
 
 Rate this draft strictly, like a demanding editor (most drafts should land 5-8; 9+ only if exceptional).
 Score each criterion 0-10 (one decimal allowed):
@@ -44,6 +54,11 @@ Reply ONLY with JSON:
  "risk": "ONLY if a claim is wrong, outdated, misleading or breaks a brand rule: one sentence. Tips and nice-to-have additions go in better, not here. Otherwise empty string"}"""
 
 
+def full_prompt():
+    ctx = brand_context()
+    return f"{PROMPT}\n\n--- BRAND_CONTEXT.md ---\n{ctx}" if ctx else PROMPT
+
+
 def fingerprint(d, p):
     h = hashlib.sha1()
     for s in p.get("slides", []):
@@ -56,7 +71,7 @@ def ask(key, d, p):
     caption = open(os.path.join(d, "caption.txt"), encoding="utf-8").read()
     info = (f"Today's date: {datetime.now(IST).date()} (dates up to this are real, not typos)\nTitle: {p.get('title')}\nCategory: {p.get('category')}\nWhy we made it: {p.get('why', '')}\n"
             f"Sources: {json.dumps(p.get('sources', []), ensure_ascii=False)}\n\nCaption:\n{caption}")
-    parts = [{"text": PROMPT}, {"text": info}]
+    parts = [{"text": full_prompt()}, {"text": info}]
     for i, s in enumerate(p.get("slides", [])[:20], 1):
         parts.append({"text": f"Slide {i}:"})
         if Image:

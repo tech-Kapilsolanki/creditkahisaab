@@ -4,7 +4,7 @@ on:
     branches: [main]
     paths: ["posts/**", "feed/**", "reels/**", "stats/**"]
   workflow_run:
-    workflows: ["Apply ticked changes (Gemini edits, Claude checks)", "Card alert (every 15 min)", "Editor (nightly clean-up)", "Gemini review (drafts)", "Update post stats", "Publish approved posts"]
+    workflows: ["Apply ticked changes (Gemini edits, Claude checks)", "Card alert (every 15 min)", "Editor (nightly clean-up)", "Gemini review (drafts)", "Render War Room drafts", "Update post stats", "Publish approved posts"]
     types: [completed]
   schedule:
     - cron: "23 * * * *"

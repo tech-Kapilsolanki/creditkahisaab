@@ -25,6 +25,13 @@ Reply ONLY with JSON: {"posts": {"<id>": {"worked": "one short Hinglish sentence
 "pattern": "one or two sentences: what to make more of and less of next week"}"""
 
 
+def brand_context():
+    try:
+        return open(os.path.join(ROOT, "BRAND_CONTEXT.md"), encoding="utf-8").read().strip()
+    except OSError:
+        return ""
+
+
 def rj(name):
     try:
         return json.load(open(os.path.join(ROOT, "stats", name), encoding="utf-8"))
@@ -45,7 +52,9 @@ def main():
     if str(rj("advice.json").get("updated_at", ""))[:10] == today and os.environ.get("FORCE") != "1":
         print("aaj ka advice pehle se hai")
         return
-    body = {"contents": [{"role": "user", "parts": [{"text": PROMPT + f"\n\nToday: {today}\n\n" + json.dumps(items, ensure_ascii=False)}]}],
+    ctx = brand_context()
+    prompt_txt = f"{PROMPT}\n\n--- BRAND_CONTEXT.md ---\n{ctx}" if ctx else PROMPT
+    body = {"contents": [{"role": "user", "parts": [{"text": prompt_txt + f"\n\nToday: {today}\n\n" + json.dumps(items, ensure_ascii=False)}]}],
             "generationConfig": {"responseMimeType": "application/json", "temperature": 0.3}}
     for n in range(4):
         r = requests.post(URL, headers={"x-goog-api-key": key}, json=body, timeout=180)
