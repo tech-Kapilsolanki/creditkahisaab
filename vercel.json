@@ -1,16 +1,12 @@
 {
   "version": 2,
-  "cleanUrls": true,
+  "outputDirectory": "docs",
   "functions": {
     "api/warroom.js": {
       "maxDuration": 60,
       "includeFiles": "{BRAND_CONTEXT.md,stats/*.json,posts/*/post.json,reels/*.json}"
     }
   },
-  "rewrites": [
-    { "source": "/", "destination": "/docs/index.html" },
-    { "source": "/warroom.js", "destination": "/docs/warroom.js" }
-  ],
   "headers": [
     {
       "source": "/api/(.*)",
