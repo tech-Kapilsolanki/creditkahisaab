@@ -41,7 +41,7 @@ Reply ONLY with JSON:
 {"score": n, "scores": {"hook": n, "clarity": n, "accuracy": n, "useful": n, "share": n, "design": n},
  "better_hook": "one stronger cover line in the same Hinglish style, <= 10 words",
  "better": ["3 to 5 concrete changes, each one short sentence in simple Hinglish, most important first"],
- "risk": "any factual/compliance risk in one sentence, or empty string"}"""
+ "risk": "ONLY if a claim is wrong, outdated, misleading or breaks a brand rule: one sentence. Tips and nice-to-have additions go in better, not here. Otherwise empty string"}"""
 
 
 def fingerprint(d, p):

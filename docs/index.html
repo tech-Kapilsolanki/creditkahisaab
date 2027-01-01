@@ -334,7 +334,7 @@ function verdict(p){
  const b=blockApprove(p);if(b)why.push(b);
  (p.lint||[]).forEach(x=>why.push(x));
  if(a.verdict==='FIX')why.push(...(a.why||['Reviewer agent ne sudhaar bataya']));
- if(g&&g.risk)why.push('Gemini ka risk: '+g.risk);
+ if(g&&g.risk&&a.verdict!=='PASS')why.push('Gemini ka risk: '+g.risk);
  for(const [n,r] of [['Claude',c],['Gemini',g]])if(r&&r.score<7.5)why.push(`${n} score ${Number(r.score).toFixed(1)} (7.5 chahiye)${(r.better||[])[0]?': '+r.better[0]:''}`);
  if(why.length)return {v:'fix',why};
  if(!g)return {v:'wait',why:['Gemini ka review abhi nahi hua']};
@@ -614,7 +614,7 @@ Reply ONLY with JSON:
 {"score": n, "scores": {"hook": n, "clarity": n, "accuracy": n, "useful": n, "share": n, "design": n},
  "better_hook": "one stronger cover line in the same Hinglish style, <= 10 words",
  "better": ["3 to 5 concrete changes, each one short sentence in simple Hinglish, most important first"],
- "risk": "any factual/compliance risk in one sentence, or empty string"}`;
+ "risk": "ONLY if a claim is wrong, outdated, misleading or breaks a brand rule: one sentence. Tips and nice-to-have additions go in better, not here. Otherwise empty string"}`;
 async function geminiNow(p,caption,say){
  if(!cfg.gem)throw new Error('Settings mein Gemini API key daalo');
  const model=cfg.gemM||'gemini-3.8-flash';

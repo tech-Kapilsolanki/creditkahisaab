@@ -49,5 +49,5 @@ Setup: `SETUP.md`.
 - Database alag nahi chahiye: ye repo ki JSON files hi database hain.
 
 ## Naye tabs (1 Jan 2027)
-- **Aaj kya daalun**: sirf wo drafts jo Claude + Gemini dono ke review se pass hain (dono score 7.5+, koi risk/lint nahi, date baaki). Stock target: 5 posts, 3 reels. `post.json.review.agent` = {"verdict": "PASS|FIX|REJECT", "why": []} roz ke reviewer agent ka faisla.
+- **Aaj kya daalun**: sirf wo drafts jo Claude + Gemini dono ke review se pass hain (dono score 7.5+, koi risk/lint nahi, date baaki; Gemini ka risk sirf reviewer agent ke PASS se hat sakta hai). Stock target: 5 posts, 3 reels. `post.json.review.agent` = {"verdict": "PASS|FIX|REJECT", "why": []} roz ke reviewer agent ka faisla.
 - **Insights + sudhaar**: har live post ke Instagram/YouTube numbers aur use behtar karne ke sujhaav (`scripts/yt_insights.py` -> stats/yt_auto.json, `scripts/improve.py` -> stats/advice.json).
