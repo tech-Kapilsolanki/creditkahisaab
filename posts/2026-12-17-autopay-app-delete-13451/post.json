@@ -105,25 +105,25 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 8.5,
+   "score": 8.6,
    "scores": {
     "hook": 8.5,
-    "clarity": 8.6,
+    "clarity": 8.8,
     "accuracy": 9.0,
     "useful": 8.8,
     "share": 8.5,
-    "design": 8.0
+    "design": 8.2
    },
-   "better_hook": "App delete kiya, fir bhi ₹13,450 kat gaye?",
+   "better_hook": "App delete kiya, phir bhi ₹13,450 kat gaye?",
    "better": [
-    "Slide 1 ke ₹13,451 ka hisaab turant dene ke liye Slide 3 ko Slide 2 par shift karo.",
-    "Slide 5 par exact steps do: UPI app kholo > Profile > Autopay > Cancel mandate.",
-    "Slide 4 ke pro tip se NCMC jaise technical terms hata kar aam bhasha rakho."
+    "Slide 5 mein exact tap path likho jaise Profile > UPI Lite/Autopay taaki dhoondna aasan ho.",
+    "Slide 4 ke yellow box ka text thoda kam karo taaki phone screen par cramming na lage.",
+    "Ek line jodo ki bank ke saath-saath merchant website se bhi subscription cancel dabana safest hai."
    ],
-   "risk": "",
+   "risk": "Sirf bank ya UPI app se mandate revoke karne par merchant cancellation fee ya dispute daal sakta hai, isliye merchant account se bhi cancel karna zaroori hota hai.",
    "model": "gemini-3.8-flash",
-   "fp": "31c69af203f5be2e",
-   "reviewed_at": "2026-12-26T23:53+05:30"
+   "fp": "d693dc87122da64a",
+   "reviewed_at": "2027-01-01T19:41+05:30"
   }
  },
  "look": "bold",

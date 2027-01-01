@@ -107,25 +107,25 @@
    "by": "Claude (slides + caption dekh ke)"
   },
   "gemini": {
-   "score": 8.5,
+   "score": 8.6,
    "scores": {
     "hook": 8.5,
-    "clarity": 8.5,
+    "clarity": 8.8,
     "accuracy": 9.0,
-    "useful": 8.5,
+    "useful": 8.7,
     "share": 8.5,
-    "design": 8.5
+    "design": 8.6
    },
-   "better_hook": "Card band karne mein deri? Bank dega ₹500 roz",
+   "better_hook": "Bank card band nahi kar raha? Roz ₹500 lo",
    "better": [
-    "Slide 2 ya caption mein clarify karo ki ₹500 roz bank voluntarily nahi deta, dispute ya Ombudsman complaint karni pad sakti hai.",
-    "Slide 3 mein mention karo ki card band karne se pehle pending reward points redeem kar lena zaroori hai.",
-    "Slide 6 mein note daalo ki sabse puraana card band karne se credit history length kam ho sakti hai."
+    "Slide 2 ya caption mein batayein ki ₹500 bank khud nahi deta, aksar grievance ya Ombudsman complaint ke baad hi milta hai.",
+    "Slide 3 mein ek warning jodein ki closure se pehle bache hue reward points redeem kar lein varna lapse ho jaate hain.",
+    "Slide 4 mein clear karein ki bank physical card courier karne ya branch aane ko bhi force nahi kar sakta."
    ],
-   "risk": "Banks rarely credit the ₹500 per day penalty automatically upon delay; users usually need to file a formal complaint with the bank's Nodal Officer or RBI Ombudsman to enforce the payout.",
+   "risk": "Penalty claim karne ke liye closure request date ka solid proof zaroori hai, aur bank bina escalate kiye ₹500 compensation voluntarily credit nahi karte.",
    "model": "gemini-3.8-flash",
-   "fp": "ed4867c20eb4128e",
-   "reviewed_at": "2026-12-25T23:11+05:30"
+   "fp": "b55c6410b2fa7d60",
+   "reviewed_at": "2027-01-01T19:43+05:30"
   }
  },
  "priority": "warm",

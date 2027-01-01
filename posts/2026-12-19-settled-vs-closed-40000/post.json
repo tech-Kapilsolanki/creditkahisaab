@@ -95,26 +95,25 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 8.0,
+   "score": 8.2,
    "scores": {
-    "hook": 7.4,
+    "hook": 7.5,
     "clarity": 8.5,
     "accuracy": 8.8,
-    "useful": 8.6,
-    "share": 7.6,
-    "design": 8.2
+    "useful": 8.5,
+    "share": 8.0,
+    "design": 7.8
    },
-   "better_hook": "Loan settle karke ₹40,000 bachaye? CIBIL pe bada daag!",
+   "better_hook": "₹40,000 bacha ke loan settle kiya? CIBIL barbaad!",
    "better": [
-    "Slide 1 se lamba sub-text aur example hatao, sirf hook aur 'Closed vs Settled' visual rakho.",
-    "Slide 4 ke timeline bar mein start date aur 12 mahine ka end mark clearly dikhao.",
-    "Slide 5 mein step clear karo ki balance bharke No Dues Certificate lene ke baad hi CIBIL dispute daalein.",
-    "Recovery agents ke fake letter se bachne ke liye bank branch verification ki warning jodo."
+    "Slide 1 ke headline mein ₹40,000 bachat ka number daalo taaki shock factor badhe.",
+    "Slide 4 ke red visual bar par timeline labels (0 to 12 mahine) add karo taaki empty na lage.",
+    "Slide 5 mein saaf likho ki settlement ke kitne saal baad tak report pe 'Settled' dikhta hai (up to 7 years)."
    ],
-   "risk": "Baaki amount bharne ke baad bhi bank turant CIBIL update nahi karta, isliye bank se written NDC milna mandatory clarify karna zaroori hai.",
+   "risk": "",
    "model": "gemini-3.8-flash",
-   "fp": "1e6b0d92fdf7f5da",
-   "reviewed_at": "2026-12-25T23:03+05:30"
+   "fp": "c56a8c757a012404",
+   "reviewed_at": "2027-01-01T19:39+05:30"
   }
  },
  "look": "bold",
