@@ -94,6 +94,27 @@
     "Amortisation ka chhota graph"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 8.0,
+   "scores": {
+    "hook": 8.0,
+    "clarity": 8.5,
+    "accuracy": 7.5,
+    "useful": 8.5,
+    "share": 8.2,
+    "design": 8.5
+   },
+   "better_hook": "₹3.24L EMI bhari, loan sirf ₹56K ghata?",
+   "better": [
+    "Slide 1 par bada number ₹56,181 chupa kar slide 2 par reveal karo taaki swipe curiosity bani rahe.",
+    "Slide 7 par clear karo ki individual floating home loan par prepayment penalty 2014 se hi zero hai, 2026 circular doosre loans ke liye hai.",
+    "Slide 5 mein rate badhne ke saath rate ghatne ka faayda bhi jodo ki EMI same rakh kar loan saalon pehle chuk sakta hai."
+   ],
+   "risk": "Slide 7 ka footnote misleading hai kyunki individual floating-rate home loans par RBI ne prepayment charges 2014 se hi band kar rakhe hain, yeh 1 Jan 2026 se shuru nahi hua.",
+   "model": "gemini-3.8-flash",
+   "fp": "2485b4a8d6e22d95",
+   "reviewed_at": "2027-01-01T19:58+05:30"
   }
  },
  "look": "paper",
