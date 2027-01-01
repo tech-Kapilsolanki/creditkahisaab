@@ -1,0 +1,16 @@
+{"tag": "CREDIT CARD · FINE PRINT", "category": "CARD", "scenes": [
+ {"kind": "hook", "dur": 7, "lines": ["98% bill", "bhara, phir", "bhi byaaj?"], "hl": [2], "was": "₹0 socha", "big": ["₹2,325", "byaaj"],
+  "subs": ["Card bill ka *98%* bhar diya.", "Sirf *₹1,000* baaki chhoda.", "Phir bhi byaaj *₹2,325*!"]},
+ {"kind": "table", "dur": 13, "chapter": "1/3  POORA HISAAB", "title": "₹50,000 ka bill", "title2": "(example)", "head": ["Kis pe laga", "Byaaj"],
+  "rows": [["₹50,000 pe 34 din", 1956, ""], ["₹1,000 pe 12 din", 14, ""], ["GST 18%", 355, ""]],
+  "notes": ["Rate 3.5% mahina (42% saal)", "Apna rate card ke MITC mein dekho"],
+  "subs": ["Bill tha *₹50,000*.", "Aapne *₹49,000* time pe bhara.", "Par byaaj *poore ₹50,000* pe laga,", "wo bhi *kharche ki date* se.", "GST jodke *₹2,325*."]},
+ {"kind": "facts", "dur": 11, "chapter": "2/3  FINE PRINT", "title": "₹0 byaaj", "title2": "kab lagta hai?", "source": "Source: SBI Card aur Amex ke MITC",
+  "rows": [["Poora bill bhara", "₹0", true], ["98% bhara (example)", "₹2,325", false], ["Naya swipe, baaki pending", "Byaaj", false]], "highlight": 0,
+  "subs": ["Byaaj-free time", "sirf *poora bill* bharne pe milta hai.", "₹1 bhi baaki toh *free period gaya*.", "Naye kharche pe bhi", "*pehle din* se byaaj."]},
+ {"kind": "check", "dur": 12, "chapter": "3/3  KYA KARO", "title": "Byaaj se bacho",
+  "items": [["Total Amount Due bharo", true], ["Full amount ka autopay lagao", true], ["Purana clear, phir swipe", true], ["'Thoda baaki chalega'", false]],
+  "subs": ["Hamesha *Total Amount Due* bharo.", "*Full amount* ka autopay laga do.", "Poora na ho paaye", "toh kam se kam *Minimum Due* bharo,", "warna *late fee* bhi lagegi."]},
+ {"kind": "cta", "dur": 9, "chapter": "AAJ KA HISAAB", "receipt": ["₹1,000 baaki", "= ₹50,000 pe byaaj", "= ₹2,325 gaye"], "source": "Example. Aapke card ka rate alag ho sakta hai.",
+  "subs": ["₹1,000 bachane mein *₹2,325* gaye.", "*Hisaab clear?*", "Jo thoda baaki chhodta hai,", "use ye *bhejo*."]}
+]}

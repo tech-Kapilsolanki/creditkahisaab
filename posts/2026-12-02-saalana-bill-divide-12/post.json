@@ -68,6 +68,12 @@
    "by": "editor",
    "from": "2026-12-30T19:30:00+05:30",
    "to": "2027-01-18T19:30:00+05:30"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "naya handle",
+   "note": "slides + caption: @everysavingcounts (content wahi)"
   }
  ],
  "category": "BUDGET",

@@ -1,4 +1,4 @@
-# Hisaab Studio: @creditkahisaab ka control room
+# Hisaab Studio: @everysavingcounts ka control room
 
 Ek jagah se sab kuch: scheduled tasks ke banaye posts dekhna, din/time chunna, approve karna, aur tay time pe Instagram pe apne aap post hona.
 
@@ -47,3 +47,7 @@ Setup: `SETUP.md`.
 - **Reels**: reels/<id>.json scripts. Status: Script ready → Record kiya → Edit ho gaya → Post ho gaya. Weekly target 4.
 - **Hook leaderboard** (Kya chal raha hai tab mein): post.json ka `hook_type` (add_post.py --hook-type) ke hisaab se average engagement.
 - Database alag nahi chahiye: ye repo ki JSON files hi database hain.
+
+## Naye tabs (1 Jan 2027)
+- **Aaj kya daalun**: sirf wo drafts jo Claude + Gemini dono ke review se pass hain (dono score 7.5+, koi risk/lint nahi, date baaki). Stock target: 5 posts, 3 reels. `post.json.review.agent` = {"verdict": "PASS|FIX|REJECT", "why": []} roz ke reviewer agent ka faisla.
+- **Insights + sudhaar**: har live post ke Instagram/YouTube numbers aur use behtar karne ke sujhaav (`scripts/yt_insights.py` -> stats/yt_auto.json, `scripts/improve.py` -> stats/advice.json).

@@ -6,7 +6,7 @@
  "id": "2026-12-27-esc-cibil-750-5-wajah",
  "title": "Bill time pe bharte ho, phir bhi CIBIL kam?",
  "category": "CIBIL",
- "status": "draft",
+ "status": "published",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -36,6 +36,12 @@
    "by": "editor",
    "from": "2026-12-27T19:30:00+05:30",
    "to": "2027-01-16T19:30:00+05:30"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "manual published",
+   "note": "Kapil ke page ke screenshot (1 Jan 2027) mein live dikha; link panel mein jodna baaki"
   }
  ],
  "review": {
@@ -61,5 +67,7 @@
    "fp": "5c779c094af07e35",
    "reviewed_at": "2026-12-26T23:02+05:30"
   }
- }
+ },
+ "manual": true,
+ "posted_as": "carousel"
 }

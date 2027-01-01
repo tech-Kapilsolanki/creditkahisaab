@@ -71,6 +71,18 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "naya handle",
+   "note": "slides + caption: @everysavingcounts (content wahi)"
+  },
+  {
+   "at": "2027-01-01T19:27+05:30",
+   "event": "reel",
+   "by": "claude",
+   "note": "explainer reel 52s"
   }
  ],
  "review": {
@@ -116,5 +128,12 @@
  },
  "look": "bold",
  "priority": "warm",
- "priority_why": "Dec = saal ka budget clean-up; sabse relatable"
+ "priority_why": "Dec = saal ka budget clean-up; sabse relatable",
+ "reel": {
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "voiceover": "voiceover.txt",
+  "seconds": 52,
+  "made_at": "2027-01-01T19:27+05:30"
+ }
 }

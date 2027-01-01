@@ -2,6 +2,8 @@ name: Gemini review (drafts)
 on:
   push:
     paths: ["posts/**"]
+  schedule:
+    - cron: "7 1 * * *"   # 06:37 IST: jo drafts chhoot gaye
   workflow_dispatch:
 permissions:
   contents: write

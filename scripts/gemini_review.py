@@ -20,8 +20,10 @@ MODEL = os.environ.get("GEMINI_MODEL") or "gemini-3.8-flash"
 URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
 CRIT = ["hook", "clarity", "accuracy", "useful", "share", "design"]
 
-PROMPT = """You review Instagram carousel drafts for "Credit Ka Hisaab" (@creditkahisaab), a Hinglish
-(Hindi in Roman script + English) page on credit cards, CIBIL, loans and budgeting for ordinary Indians.
+PROMPT = """You review Instagram carousel drafts for "Every Saving Counts" (@everysavingcounts), a Hinglish
+(Hindi in Roman script + English) page that helps middle class Indian families save and manage money:
+card discounts, gold deals, reward points for trips, bills, CIBIL, loans and budgeting.
+Judge whether an ordinary family would relate to it and could really do it.
 Brand rules: every fact from a primary source (bank notice, RBI), illustrative numbers labelled "Example",
 no stock/MF advice, no loan-app promotion, never overclaim.
 
@@ -52,7 +54,7 @@ def fingerprint(d, p):
 
 def ask(key, d, p):
     caption = open(os.path.join(d, "caption.txt"), encoding="utf-8").read()
-    info = (f"Title: {p.get('title')}\nCategory: {p.get('category')}\nWhy we made it: {p.get('why', '')}\n"
+    info = (f"Today's date: {datetime.now(IST).date()} (dates up to this are real, not typos)\nTitle: {p.get('title')}\nCategory: {p.get('category')}\nWhy we made it: {p.get('why', '')}\n"
             f"Sources: {json.dumps(p.get('sources', []), ensure_ascii=False)}\n\nCaption:\n{caption}")
     parts = [{"text": PROMPT}, {"text": info}]
     for i, s in enumerate(p.get("slides", [])[:20], 1):

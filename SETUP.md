@@ -32,7 +32,7 @@ Tokens aur passwords sirf aap daaloge. Claude kabhi token nahi dekhta ya daalta.
    - Use case: **"Manage messaging & content on Instagram"** (Instagram API with Instagram login)
    - App type puche toh **Business**.
 3. App dashboard → Instagram → **API setup with Instagram login**
-   - "Generate access tokens" → **Add account** → @creditkahisaab se login → permissions allow karo
+   - "Generate access tokens" → **Add account** → @everysavingcounts se login → permissions allow karo
      (`instagram_business_basic`, `instagram_business_content_publish`, `instagram_business_manage_insights`; teesra wala "Kya chal raha hai" dashboard ke views/comments ke liye zaroori hai).
    - Jo token dikhe use copy karo (60 din chalta hai; monthly refresh neeche).
 4. Apna Instagram user ID nikalo. Browser mein kholo (token apna daalo):
@@ -58,6 +58,17 @@ Facebook Login wala token use kar rahe ho (Instagram Login nahi)? Tab **Variable
 2. Panel → "Approve karna hai" → ek post kholo → **Abhi post karo**. 15-20 minute mein Instagram pe live; panel ke "Post ho gaye" tab mein link aa jayega.
 3. Actions → "Update post stats" → Run workflow. Panel ke "Kya chal raha hai" tab mein aapke posts (app se khud daale hue bhi) category ke hisaab se dikhenge.
 4. Laal (red) hua toh panel ke "Dikkat" tab mein reason dikhega. Wahi Claude ko bhej do.
+
+## 6. YouTube ke numbers (free, 5 minute)
+
+1. https://console.cloud.google.com → naya project → **APIs & Services → Library** → "YouTube Data API v3" → **Enable**.
+2. **Credentials → Create credentials → API key**. Key ko **Restrict key → YouTube Data API v3** karo.
+3. Repo → Settings → Secrets and variables → Actions → **New repository secret**: `YT_API_KEY` = wo key.
+4. Channel ka handle alag ho toh **Variables** tab mein `YT_HANDLE` daalo (default: `everysavingcounts`).
+5. Actions → "Update post stats" → **Run workflow**.
+
+API key se views, likes, comments aur subscribers milte hain. Watch time aur retention private hote hain: YouTube Studio mein dekho.
+Dhyan rahe: repo public hai, toh `stats/` ke numbers bhi public hain.
 
 ## Roz ka kaam (2 minute)
 

@@ -27,7 +27,8 @@ for f in sorted(glob.glob("reels/*.json")):
 
 out = {"built_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
        "posts": posts, "feed": feed, "reels": reels,
-       "stats": rj("stats/media.json"), "account": rj("stats/account.json"), "youtube": rj("stats/youtube.json")}
+       "stats": rj("stats/media.json"), "account": rj("stats/account.json"), "youtube": rj("stats/youtube.json"),
+       "yt_auto": rj("stats/yt_auto.json"), "advice": rj("stats/advice.json")}
 new = json.dumps(out, ensure_ascii=False, separators=(",", ":"))
 old = open("index.json").read() if os.path.exists("index.json") else ""
 strip = lambda s: s.split('"posts"', 1)[-1]

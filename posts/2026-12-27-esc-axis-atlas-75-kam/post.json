@@ -6,7 +6,7 @@
  "id": "2026-12-27-esc-axis-atlas-75-kam",
  "title": "Axis Atlas hai? Miles 1 Jan se 75% kam",
  "category": "CARD",
- "status": "draft",
+ "status": "published",
  "slides": [
   "01.jpg",
   "02.jpg",
@@ -43,6 +43,12 @@
    "by": "editor",
    "from": "2026-12-29T19:30:00+05:30",
    "to": "2026-12-31T19:30:00+05:30"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "manual published",
+   "note": "Kapil ke page ke screenshot (1 Jan 2027) mein live dikha; link panel mein jodna baaki"
   }
  ],
  "review": {
@@ -68,5 +74,7 @@
    "fp": "354ad1e003e836fb",
    "reviewed_at": "2026-12-26T23:50+05:30"
   }
- }
+ },
+ "manual": true,
+ "posted_as": "carousel"
 }

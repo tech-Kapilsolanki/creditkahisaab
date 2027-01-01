@@ -63,6 +63,9 @@ def sc(url):
 
 
 def main():
+    if not (os.environ.get("IG_USER_ID") and os.environ.get("IG_ACCESS_TOKEN")):
+        print("::notice::IG_USER_ID / IG_ACCESS_TOKEN nahi hai: Instagram ke numbers skip (SETUP.md, step 3-4)")
+        return
     uid = os.environ["IG_USER_ID"]
     ours = {}
     for pj in glob.glob(os.path.join(ROOT, "posts", "*", "post.json")):
@@ -79,7 +82,7 @@ def main():
         mt = metrics(m["id"])
         mt.setdefault("likes", m.get("like_count")); mt.setdefault("comments", m.get("comments_count"))
         out.append({"id": m["id"], "permalink": m.get("permalink"), "timestamp": m.get("timestamp"),
-                    "type": m.get("media_type"), "title": (m.get("caption") or "").strip().split("\n")[0][:90],
+                    "type": m.get("media_type"), "title": (m.get("caption") or "").strip().split("\n")[0][:90], "caption": (m.get("caption") or "")[:600],
                     "category": info.get("category") or guess(m.get("caption")), "category_guessed": not info.get("category"),
                     "style": info.get("style") or ("reel" if m.get("media_type") == "VIDEO" else "unknown"),
                     "post_id": info.get("post_id"), "metrics": mt})

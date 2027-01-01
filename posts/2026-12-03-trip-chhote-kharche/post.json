@@ -84,6 +84,14 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "agent": {
+   "verdict": "FIX",
+   "why": [
+    "Slides par purana naam (Credit Ka Hisaab, @creditkahisaab) chhapa hai: naye naam se dobara banani hain"
+   ],
+   "by": "claude",
+   "reviewed_at": "2027-01-01T19:55+05:30"
   }
  },
  "priority": "old",

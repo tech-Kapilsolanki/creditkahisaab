@@ -50,6 +50,12 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "naya handle",
+   "note": "slides + caption: @everysavingcounts (content wahi)"
   }
  ],
  "category": "CIBIL",

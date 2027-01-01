@@ -50,6 +50,18 @@
    "event": "restyled",
    "by": "claude",
    "note": "look -> bold (Kapil 25 Dec); facts re-checked"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "naya handle",
+   "note": "slides + caption: @everysavingcounts (content wahi)"
+  },
+  {
+   "at": "2027-01-01T19:28+05:30",
+   "event": "reel",
+   "by": "claude",
+   "note": "explainer reel 52s"
   }
  ],
  "category": "CARD",
@@ -120,5 +132,12 @@
   }
  },
  "priority": "warm",
- "priority_why": "Rating 8.1, quiz format, evergreen"
+ "priority_why": "Rating 8.1, quiz format, evergreen",
+ "reel": {
+  "video": "reel.mp4",
+  "cover": "cover.jpg",
+  "voiceover": "voiceover.txt",
+  "seconds": 52,
+  "made_at": "2027-01-01T19:28+05:30"
+ }
 }

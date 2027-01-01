@@ -1,0 +1,16 @@
+{"tag": "BUDGET · AUTOPAY", "category": "BUDGET", "scenes": [
+ {"kind": "hook", "dur": 7, "lines": ["App delete,", "paise ab bhi", "kat rahe?"], "hl": [2], "was": "₹996 mahina", "big": ["₹13,451", "saal ka"],
+  "subs": ["OTT app *delete* kar diya,", "par paise *ab bhi* kat rahe?", "Saal ka hisaab: *₹13,451*."]},
+ {"kind": "table", "dur": 12, "chapter": "1/3  SAAL KA HISAAB", "title": "Chhote kharche", "title2": "(example)", "head": ["Subscription", "1 saal"],
+  "rows": [["2 OTT apps", 5976, ""], ["Music, cloud, fitness", 5976, ""], ["Saalana plan", 1499, ""]],
+  "notes": ["Kul ₹13,451 · example numbers hain", "Apne asli amount statement se likho"],
+  "subs": ["Do OTT: *₹5,976*.", "Music, cloud aur fitness app:", "*₹5,976*.", "Ek saalana plan: *₹1,499*.", "Kul milake *₹13,451*."]},
+ {"kind": "facts", "dur": 11, "chapter": "2/3  ASLI WAJAH", "title": "Delete", "title2": "karna cancel nahi hai", "source": "Source: RBI E-mandate Framework",
+  "rows": [["Sirf app delete", "Chalu", false], ["Mandate cancel", "Band", true], ["Debit se pehle alert", "24 ghante", true]], "highlight": 1,
+  "subs": ["Paisa app nahi,", "aapka *mandate* kaatta hai.", "Isliye band bhi *mandate* ko karo.", "Debit se kam se kam", "*24 ghante* pehle alert aata hai."]},
+ {"kind": "check", "dur": 13, "chapter": "3/3  KYA KARO", "title": "5 minute ka audit",
+  "items": [["UPI app: Autopay kholo", true], ["12 mahine ki statement dekho", true], ["Faltu mandate cancel karo", true], ["Loan EMI ka mandate band", false]],
+  "subs": ["UPI app mein *Autopay* kholo.", "*12 mahine* ki statement dekho.", "Jo kaam ka nahi, *cancel* karo.", "Par *loan EMI* ka mandate mat chhedna,", "warna EMI *bounce* hogi."]},
+ {"kind": "cta", "dur": 9, "chapter": "AAJ KA HISAAB", "receipt": ["5 chhote plan", "+ 1 saalana plan", "= ₹13,451/saal"], "source": "Source: RBI E-mandate Framework.",
+  "subs": ["Mandate band, *paisa bacha*.", "*Hisaab clear?*", "Aapke kitne autopay hain?", "Comment mein *number* likho."]}
+]}

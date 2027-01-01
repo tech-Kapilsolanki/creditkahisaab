@@ -28,6 +28,8 @@ def lint(text):
             out.append("bank ke naam ke saath scam/fraud/loot jaisa shabd: " + line.strip()[:90])
     if re.search(SEBI, t):
         out.append("fund/Nifty ka naam: SEBI grey zone, sirf 'Example: X% return' likho")
+    if "creditkahisaab" in t or "credit ka hisaab" in t:
+        out.append("page ka purana naam (creditkahisaab) likha hai")
     return out
 
 

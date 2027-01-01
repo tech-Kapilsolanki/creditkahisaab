@@ -86,6 +86,18 @@
    "by": "editor",
    "from": "2026-12-27T19:30:00+05:30",
    "to": "2027-01-15T19:30:00+05:30"
+  },
+  {
+   "at": "2027-01-01T19:45+05:30",
+   "by": "claude",
+   "event": "naya handle",
+   "note": "slides + caption: @everysavingcounts (content wahi)"
+  },
+  {
+   "at": "2027-01-01T19:28+05:30",
+   "event": "reel",
+   "by": "claude",
+   "note": "explainer reel 60s"
   }
  ],
  "review": {
@@ -139,7 +151,7 @@
   "cover": "cover.jpg",
   "voiceover": "voiceover.txt",
   "seconds": 60,
-  "made_at": "2026-12-25T23:25+05:30"
+  "made_at": "2027-01-01T19:28+05:30"
  },
  "gap_check": {
   "map": [

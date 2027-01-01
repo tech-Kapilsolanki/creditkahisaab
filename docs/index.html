@@ -103,6 +103,15 @@ textarea{min-height:220px;resize:vertical;line-height:1.45}
 .crit{display:grid;grid-template-columns:88px 1fr 28px;gap:8px;align-items:center;font-size:13px;margin-top:6px}.cb{height:6px;background:var(--line);border-radius:4px;overflow:hidden}.cb i{display:block;height:100%}
 @media(max-width:600px){.rvg{grid-template-columns:1fr}}
 label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-size:13.5px;font-weight:400;color:var(--ink);margin:8px 0;cursor:pointer;line-height:1.45}label.sug input{margin-top:1px;width:18px;height:18px;padding:0;flex:none;accent-color:var(--blue)}#crNote{min-height:72px}
+.vd{font-size:12px;font-weight:700;padding:3px 10px;border-radius:999px;display:inline-block}
+.vd.pass{background:#d4f5e4;color:#0c6b3e}.vd.fix{background:#fff2bf;color:#6b5200}.vd.wait{background:#e9edf7;color:#3a4566}.vd.no{background:#ffe0e0;color:#a1181c}
+.stock{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.opt{display:grid;grid-template-columns:84px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px;text-align:left;width:100%;font-weight:400;align-items:start}
+.opt:hover{border-color:var(--blue)}.opt img{width:84px;aspect-ratio:4/5;object-fit:cover;border-radius:8px;background:var(--line)}
+.opt b.t{display:block;font:600 16px/1.3 Poppins,sans-serif;margin:6px 0 4px}.opt ul,.ins ul{margin:4px 0 0;padding-left:18px;font-size:13.5px;line-height:1.5}
+.opts{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(340px,100%),1fr));gap:10px;margin-bottom:22px}
+.sec{font-size:18px;margin:18px 0 4px}.ins{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:10px}
+.nums{display:flex;gap:16px;flex-wrap:wrap;margin:8px 0;font-size:13px;color:var(--mute)}.nums b{color:var(--ink);font-size:16px;margin-right:4px}
 .toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--navy);color:#fff;padding:12px 18px;border-radius:12px;display:none;z-index:30;max-width:90vw}
 @media(max-width:1000px){.board{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.board{grid-template-columns:1fr}.row{grid-template-columns:1fr}.two{grid-template-columns:1fr}header h1{font-size:19px}}
@@ -111,16 +120,18 @@ label.sug{display:flex;flex-direction:row;gap:10px;align-items:flex-start;font-s
 </head>
 <body>
 <header>
- <h1>Hisaab <b>Studio</b></h1><span class="small" style="color:#b9c4e6">@creditkahisaab ka control room</span>
+ <h1>Hisaab <b>Studio</b></h1><span class="small" style="color:#b9c4e6">@everysavingcounts ka control room</span>
  <span class="sp"></span>
  <button id="reload">Refresh</button><button id="setBtn">Settings</button>
 </header>
 <nav id="tabs">
+ <a href="#today" data-v="today">Aaj kya daalun<span class="n" id="nPass">0</span></a>
+ <a href="#insights" data-v="insights">Insights + sudhaar</a>
  <a href="#queue" data-v="queue">Is hafte ka plan</a>
  <a href="#drafts" data-v="drafts">Approve karna hai<span class="n" id="nDraft">0</span></a>
  <a href="#problems" data-v="problems">Dikkat<span class="n" id="nProb">0</span></a>
  <a href="#done" data-v="done">Post ho gaye</a>
- <a href="#stats" data-v="stats">Kya chal raha hai</a>
+ <a href="#stats" data-v="stats">Category analysis</a>
  <a href="#growth" data-v="growth">Growth & kamaai</a>
  <a href="#reels" data-v="reels">Reels<span class="n" id="nReel">0</span></a>
  <a href="#activity" data-v="activity">Scheduled tasks ka kaam</a>
@@ -148,7 +159,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const store={get(k,d=''){try{return localStorage.getItem('hs_'+k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem('hs_'+k,v)}catch(e){}}};
 const guessRepo=()=>{const h=location.hostname,p=location.pathname.split('/').filter(Boolean);return h.endsWith('.github.io')&&p[0]?h.split('.')[0]+'/'+p[0]:''};
 let cfg={repo:store.get('repo',guessRepo()),branch:store.get('branch','main'),tok:store.get('tok'),gem:store.get('gem'),gemM:store.get('gemM')};
-let posts=[],feed=[],stats=null,account=null,yt=null,reels=[],catFilter='ALL';
+let posts=[],feed=[],stats=null,account=null,yt=null,ytA=null,advice=null,reels=[],catFilter='ALL';
 const DEMO=window.DEMO||null;if(DEMO){cfg.repo='demo/creditkahisaab-studio';cfg.branch='main';cfg.tok='demo'}
 const HOOK={contradiction:'Ulti baat',loss:'Nuksaan',owed:'Aapka haq',deadline:'Deadline',myth:'Myth',challenge:'Challenge/count'};
 const CAT={CIBIL:'CIBIL Score',CARD:'Credit Card',LOAN:'Loan',BUDGET:'Budgeting',OTHER:'Other'};
@@ -236,6 +247,8 @@ async function load(){
   try{const j=await gh(`contents/stats/media.json?ref=${cfg.branch}`);stats=JSON.parse(b64d(j.content))}catch(e){stats=null}
   try{const j=await gh(`contents/stats/account.json?ref=${cfg.branch}`);account=JSON.parse(b64d(j.content))}catch(e){account=null}
   try{const j=await gh(`contents/stats/youtube.json?ref=${cfg.branch}`);yt=JSON.parse(b64d(j.content));yt._sha=j.sha}catch(e){yt=null}
+  try{const j=await gh(`contents/stats/yt_auto.json?ref=${cfg.branch}`);ytA=JSON.parse(b64d(j.content))}catch(e){ytA=null}
+  try{const j=await gh(`contents/stats/advice.json?ref=${cfg.branch}`);advice=JSON.parse(b64d(j.content))}catch(e){advice=null}
   reels=[];try{const fs=(await gh(`contents/reels?ref=${cfg.branch}`)).filter(f=>f.name.endsWith('.json'));
    reels=(await Promise.all(fs.map(async f=>{const j=await gh(`contents/reels/${f.name}?ref=${cfg.branch}`);const r=JSON.parse(b64d(j.content));r._file=f.name;return r}))).sort((a,b)=>String(b.date).localeCompare(String(a.date)))}catch(e){}
   render();
@@ -248,23 +261,26 @@ async function loadIndex(why){
  try{const r=await fetch(`https://raw.githubusercontent.com/${cfg.repo}/${cfg.branch}/index.json?t=${Date.now()}`,{cache:'no-store'});
   if(!r.ok)return false;const j=await r.json();
   posts=j.posts||[];feed=(j.feed||[]).sort((a,b)=>String(b.at).localeCompare(String(a.at)));
-  stats=j.stats;account=j.account;yt=j.youtube;reels=(j.reels||[]).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+  stats=j.stats;account=j.account;yt=j.youtube;ytA=j.yt_auto;advice=j.advice;reels=(j.reels||[]).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
   idxNote=`<div class="msg warn">${esc(why)} <span style="opacity:.7">(data: ${nice(j.built_at)})</span></div>`;
   render();return true}catch(e){return false}
 }
 
 function counts(){
+ $('#nPass').textContent=posts.filter(p=>p.status==='draft'&&verdict(p).v==='pass').length;
  $('#nDraft').textContent=posts.filter(p=>p.status==='draft').length;
  $('#nProb').textContent=posts.filter(p=>['failed','missed'].includes(p.status)).length;
  $('#nReel').textContent=reels.filter(r=>r.status==='script').length;
 }
-const view=()=>(location.hash||'#queue').slice(1);
+const view=()=>(location.hash||'#today').slice(1);
 function render(){_render();if(idxNote)$('#main').insertAdjacentHTML('afterbegin',idxNote)}
 function _render(){
  counts();
  document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.v===view()));
  const v=view();
  if(v==='drafts')return renderGrid(posts.filter(p=>p.status==='draft').sort((a,b)=>({hot:0,warm:1,old:2}[a.priority]??1)-({hot:0,warm:1,old:2}[b.priority]??1)||String(a.suggested_at).localeCompare(String(b.suggested_at))),'Koi draft nahi. Scheduled tasks naye posts yahan daalenge.',true);
+ if(v==='today')return renderToday();
+ if(v==='insights')return renderInsights();
  if(v==='stats')return renderStats();
  if(v==='growth')return renderGrowth();
  if(v==='reels')return renderReels();
@@ -308,6 +324,68 @@ function renderGrid(list,empty,filt){
   <div class="act">${p.permalink?`<a href="${esc(p.permalink)}" target="_blank" rel="noopener"><button>Instagram pe dekho</button></a>`:`<button class="pri" data-id="${esc(p.id)}">${p.status==='draft'?'Dekho & approve':'Kholo'}</button>`}</div></div></div>`).join('')}</div>`;
 }
 const fmt=n=>n==null||isNaN(n)?'—':n>=1e7?+(n/1e7).toFixed(1)+' cr':n>=1e5?+(n/1e5).toFixed(1)+'L':n>=1000?(n/1000).toFixed(1)+'k':String(Math.round(n));
+// ---- reviewer verdict: both AI reviews + rules. Kapil ka final review iske baad hota hai. ----
+const TARGET={post:5,reel:3};
+const VD={pass:'✓ Agent: PASS',fix:'Sudhaar chahiye',wait:'Review baaki',no:'Mat daalo'};
+function verdict(p){
+ const rv=p.review||{},a=rv.agent||{},c=rv.claude,g=rv.gemini,why=[];
+ if(p.expires_at&&p.expires_at.slice(0,10)<todayKey())return {v:'no',why:['Date nikal gayi: '+p.expires_at.slice(0,10)]};
+ if(a.verdict==='REJECT')return {v:'no',why:a.why||['Reviewer agent ne reject kiya']};
+ const b=blockApprove(p);if(b)why.push(b);
+ (p.lint||[]).forEach(x=>why.push(x));
+ if(a.verdict==='FIX')why.push(...(a.why||['Reviewer agent ne sudhaar bataya']));
+ if(g&&g.risk)why.push('Gemini ka risk: '+g.risk);
+ for(const [n,r] of [['Claude',c],['Gemini',g]])if(r&&r.score<7.5)why.push(`${n} score ${Number(r.score).toFixed(1)} (7.5 chahiye)${(r.better||[])[0]?': '+r.better[0]:''}`);
+ if(why.length)return {v:'fix',why};
+ if(!g)return {v:'wait',why:['Gemini ka review abhi nahi hua']};
+ if(!c&&!a.verdict)return {v:'wait',why:['Claude ka review abhi nahi hua']};
+ return {v:'pass',why:[p.priority_why||p.viral||'Dono reviewers ne pass kiya']};
+}
+const vChip=v=>`<span class="vd ${v}">${VD[v]}</span>`;
+const avgScore=p=>{const l=['claude','gemini'].map(k=>p.review?.[k]?.score).filter(x=>x!=null);return l.length?l.reduce((a,b)=>a+Number(b),0)/l.length:0};
+function verdictBox(p){const d=verdict(p);return `<div class="box"><h3>Reviewer agent ka faisla ${vChip(d.v)}</h3><ul class="src">${d.why.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`}
+function renderToday(){
+ const R={hot:0,warm:1,old:2},L=posts.filter(p=>p.status==='draft').map(p=>({p,d:verdict(p)}))
+  .sort((a,b)=>(R[a.p.priority]??1)-(R[b.p.priority]??1)||avgScore(b.p)-avgScore(a.p));
+ const pass=L.filter(x=>x.d.v==='pass'),pr=pass.filter(x=>x.p.reel);
+ const opt=x=>`<button class="opt" data-open="${esc(x.p.id)}"><img loading="lazy" alt="" src="${raw(x.p.id,x.p.slides[0])}"><span>${vChip(x.d.v)} ${catChip(x.p.category)}${x.p.reel?' <span class="chip s-draft">🎬 Reel</span>':''} ${miniScore(x.p)}<b class="t">${esc(x.p.title)}</b>${x.d.v==='pass'?`<span class="small">${esc(x.d.why[0].slice(0,150))}</span>`:`<ul>${x.d.why.slice(0,3).map(w=>`<li>${esc(w)}</li>`).join('')}</ul>`}</span></button>`;
+ const sec=(t,sub,l)=>l.length?`<h2 class="sec">${t} (${l.length})</h2><p class="small" style="margin:0 0 10px">${sub}</p><div class="opts">${l.map(opt).join('')}</div>`:'';
+ $('#main').innerHTML=`<div class="stock"><div class="ms">${msRow('Posts ready',pass.length,TARGET.post)}</div><div class="ms">${msRow('Reels ready',pr.length,TARGET.reel)}</div></div>`
+ +(pass.length?'':'<div class="msg warn">Abhi koi draft dono reviews se pass nahi hai. Neeche dekho kya baaki hai.</div>')
+ +sec('Daalne layak reels','Video, thumbnail aur voiceover script taiyaar. Kholo, final check karo, post karo.',pr)
+ +sec('Daalne layak posts','Claude aur Gemini dono ne pass kiya. Final review aapka.',pass.filter(x=>!x.p.reel))
+ +sec('Thoda sudhaar chahiye','Kholo, sujhaav tick karo aur "badlav karwao" dabao.',L.filter(x=>x.d.v==='fix'))
+ +sec('Review baaki','Gemini apne aap roz subah review karta hai. Turant chahiye toh post kholke ⚡ dabao.',L.filter(x=>x.d.v==='wait'))
+ +sec('Mat daalo','Purane ya galat ho chuke drafts.',L.filter(x=>x.d.v==='no'));
+}
+const median=a=>{const s=a.filter(x=>x!=null&&!isNaN(x)).sort((x,y)=>x-y);return s.length?s[Math.floor(s.length/2)]:null};
+// Simple rules against this page's own median; Gemini ka sujhaav (stats/advice.json) iske upar aata hai.
+function ruleTips(m,all){
+ const k=(x,n)=>Number(x.metrics?.[n])||0,views=k(m,'views');
+ if(all.length<3)return ['Tulna ke liye kam se kam 3 posts ke numbers chahiye.'];
+ if(Date.now()-new Date(m.timestamp)<2*864e5)return ['Abhi 48 ghante nahi hue. Numbers aane do.'];
+ const mv=median(all.map(x=>k(x,'views'))),rate=n=>x=>k(x,'views')?k(x,n)/k(x,'views'):null,t=[];
+ if(mv&&views<mv*.7)t.push('Views page ke aam post se kam: cover hook chhota karo, rupaye wala number sabse bada rakho.');
+ if(m.platform==='ig'){const ms=median(all.map(rate('saved'))),sh=median(all.map(rate('shares')));
+  if(ms&&rate('saved')(m)<ms*.7)t.push('Saves kam: ek checklist ya calculator wali slide jodo.');
+  if(sh&&rate('shares')(m)<sh*.7)t.push('Shares kam: "kis dost ko bhejna hai" wali line aur ghar ki relatable example jodo.')}
+ const mc=median(all.map(rate('comments')));if(mc&&rate('comments')(m)<mc*.7)t.push('Comments kam: aakhir mein A/B/C wala ek sawaal pucho.');
+ if(!t.length)t.push(mv&&views>mv*1.3?'Ye chal raha hai: isi topic ka part 2 banao.':'Page ke average ke aas-paas.');return t}
+function renderInsights(){
+ const ig=((stats&&stats.media)||[]).map(m=>({...m,platform:'ig'})),vs=((ytA&&ytA.videos)||[]).map(m=>({...m,platform:'yt'}));
+ const card=(m,all)=>{const a=advice?.posts?.[m.id],n=(k,l)=>m.metrics?.[k]==null?'':`<span><b>${fmt(m.metrics[k])}</b>${l}</span>`;
+  return `<div class="ins"><div>${m.platform==='ig'?catChip(m.category)+(m.type==='VIDEO'?' <span class="chip s-draft">🎬 Reel</span>':''):`<span class="chip s-draft">${m.type==='SHORT'?'Short':'Video'}</span>`} <span class="small">${esc(nice(m.timestamp))}</span></div>
+  <b style="display:block;margin-top:6px"><a href="${esc(m.permalink)}" target="_blank" rel="noopener">${esc(m.title||'Post')}</a></b>
+  <div class="nums">${n('views','views')}${n('reach','reach')}${n('likes','likes')}${n('comments','comments')}${n('saved','saves')}${n('shares','shares')}</div>
+  <b class="small">Kaise behtar karein</b>${a?`${a.worked?`<p class="small" style="margin:4px 0">Kya chala: ${esc(a.worked)}</p>`:''}<ul>${a.fix.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>${a.next_hook?`<p class="small" style="margin:6px 0 0"><b>Agla hook:</b> ${esc(a.next_hook)}</p>`:''}`:`<ul>${ruleTips(m,all).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`}</div>`};
+ const setup=(t,x)=>`<div class="msg warn"><b>${t}</b><br>${x}</div>`,sortT=l=>[...l].sort((a,b)=>String(b.timestamp).localeCompare(String(a.timestamp)));
+ const last=(account?.history||[]).slice(-1)[0],sum=(l,k)=>l.reduce((a,m)=>a+(Number(m.metrics?.[k])||0),0);
+ $('#main').innerHTML=`<div class="kpis"><div class="kpi"><b>${last?fmt(last.followers):'—'}</b><span>Instagram followers</span></div><div class="kpi"><b>${stats?fmt(sum(ig,'views')):'—'}</b><span>Instagram views (last 50 posts)</span></div><div class="kpi"><b>${ytA&&ytA.subs!=null?fmt(ytA.subs):'—'}</b><span>YouTube subscribers</span></div><div class="kpi"><b>${ytA&&ytA.views!=null?fmt(ytA.views):'—'}</b><span>YouTube views</span></div></div>
+ ${advice?.pattern?`<div class="msg rec"><b>Agle hafte ke liye:</b> ${esc(advice.pattern)}</div>`:''}
+ <div class="two2"><div><h2 class="sec">Instagram</h2>${ig.length?sortT(ig).map(m=>card(m,ig)).join(''):stats?'<div class="msg">Instagram pe abhi koi post nahi mila.</div>':setup('Instagram abhi juda nahi hai.','GitHub repo mein IG_USER_ID aur IG_ACCESS_TOKEN daalo (SETUP.md, step 3-4). Uske baad numbers din mein 2 baar khud aayenge.')}</div>
+ <div><h2 class="sec">YouTube</h2>${vs.length?sortT(vs).map(m=>card(m,vs)).join(''):ytA?'<div class="msg">Channel juda hai, abhi koi video nahi.</div>':setup('YouTube abhi juda nahi hai.','GitHub repo mein YT_API_KEY daalo (SETUP.md, step 6). Free hai, 5 minute ka kaam.')}</div></div>
+ <p class="small">Jo post abhi daale nahi, unke sujhaav "Aaj kya daalun" tab mein hain.${stats?' Instagram data: '+esc(nice(stats.updated_at))+'.':''}${ytA?' YouTube data: '+esc(nice(ytA.updated_at))+'.':''}</p>`;
+}
 function renderStats(){
  if(!stats||!stats.media||!stats.media.length){$('#main').innerHTML='<div class="msg">Abhi data nahi hai. Setup ke baad "Update post stats" Action din mein 2 baar (8:47 aur 20:47) Instagram se views, likes, comments, saves aur shares laayega. Jo posts aapne app se khud daale, wo bhi isme aayenge.</div>';return}
  const M=stats.media,val=(m,k)=>Number(m.metrics?.[k])||0;
@@ -354,7 +432,7 @@ function renderGrowth(){
  const f=last?last.followers:null,d7=last&&wk?last.followers-wk.followers:null;
  const M=(stats&&stats.media)||[],val=(m,k)=>Number(m.metrics?.[k])||0;
  const withReach=M.filter(m=>val(m,'reach')>0),spr=withReach.length?withReach.reduce((a,m)=>a+val(m,'shares')/val(m,'reach'),0)/withReach.length*100:null;
- const y=yt||{};const feb=new Date()>=new Date('2027-02-01');
+ const y={...(yt||{}),...(ytA?{subs:ytA.subs??yt?.subs,uploads_90d:ytA.uploads_90d}:{})};const feb=new Date()>=new Date('2027-02-01');
  let chart='<div class="msg">Followers ka graph pehle din ke stats ke baad dikhega.</div>';
  if(H.length>1){const W=600,Hh=200,mn=Math.min(...H.map(h=>h.followers)),mx=Math.max(...H.map(h=>h.followers)),sp=Math.max(1,mx-mn);
   const pts=H.map((h,i)=>[20+i*(W-40)/(H.length-1),Hh-20-(h.followers-mn)/sp*(Hh-50)]);
@@ -442,6 +520,7 @@ function openPost(id){
   <div class="btns" style="margin-top:8px"><button id="bDl">⬇ Saari images download (${p.slides.length} + caption${p.reel?' + reel':''})</button>${navigator.canShare?'<button id="bShare">📱 Phone mein save / share</button>':''}</div><p class="small" id="dlMsg"></p>
   ${p.why?`<div class="box"><h3>Kyun banaya</h3><p>${esc(p.why)}</p></div>`:''}
   ${p.gap_check?`<div class="box"><h3>🔎 Gap check: competitors ne kya bataya</h3>${(p.gap_check.map||[]).length?`<table style="width:100%;font-size:14px;border-collapse:collapse">${p.gap_check.map.map(r=>`<tr><td style="padding:4px 6px;width:28px">${esc(r.status||'')}</td><td style="padding:4px 6px">${esc(r.option||'')}</td><td style="padding:4px 6px" class="small">${r.url?`<a href="${esc(r.url)}" target="_blank" rel="noopener">${esc(r.who||'source')}</a>`:esc(r.who||'')}</td></tr>`).join('')}</table>`:''}${p.gap_check.changed?`<p><b>Badla:</b> ${esc(p.gap_check.changed)}</p>`:''}</div>`:''}
+  ${p.status==='draft'?verdictBox(p):''}
   ${reviewBox(p)}
   ${p.viral?`<div class="box"><h3>Kyun chal sakta hai</h3><p>${esc(p.viral)}</p></div>`:''}
   ${(p.sources||[]).length?`<div class="box"><h3>Sources (${p.sources.length})</h3><ul class="src">${p.sources.map(x=>`<li>${x.url?`<a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.title||x.url)}</a>`:esc(x.title)}</li>`).join('')}</ul></div>`:'<div class="box"><h3>Sources</h3><p class="small">Is post ke saath source nahi jode gaye.</p></div>'}
@@ -514,8 +593,10 @@ function openPost(id){
  if($('#bSkip'))$('#bSkip').onclick=e=>act(e.target,()=>savePost(p,{status:'skipped',scheduled_at:null},'skipped'),'Skip kar diya.');
 }
 
-const GPROMPT=`You review Instagram carousel drafts for "Credit Ka Hisaab" (@creditkahisaab), a Hinglish
-(Hindi in Roman script + English) page on credit cards, CIBIL, loans and budgeting for ordinary Indians.
+const GPROMPT=`You review Instagram carousel drafts for "Every Saving Counts" (@everysavingcounts), a Hinglish
+(Hindi in Roman script + English) page that helps middle class Indian families save and manage money:
+card discounts, gold deals, reward points for trips, bills, CIBIL, loans and budgeting.
+Judge whether an ordinary family would relate to it and could really do it.
 Brand rules: every fact from a primary source (bank notice, RBI), illustrative numbers labelled "Example",
 no stock/MF advice, no loan-app promotion, never overclaim.
 
@@ -543,7 +624,7 @@ async function geminiNow(p,caption,say){
  const all=[...imgs.map(b=>Uint8Array.from(atob(b),c=>c.charCodeAt(0))),capBytes];
  const buf=new Uint8Array(all.reduce((a,x)=>a+x.length,0));let o=0;for(const x of all){buf.set(x,o);o+=x.length}
  const fp=[...new Uint8Array(await crypto.subtle.digest('SHA-1',buf))].map(b=>b.toString(16).padStart(2,'0')).join('').slice(0,16);
- const info=`Title: ${p.title}\nCategory: ${p.category}\nWhy we made it: ${p.why||''}\nSources: ${JSON.stringify(p.sources||[])}\n\nCaption:\n${caption}`;
+ const info=`Today's date: ${todayKey()} (dates up to this are real, not typos)\nTitle: ${p.title}\nCategory: ${p.category}\nWhy we made it: ${p.why||''}\nSources: ${JSON.stringify(p.sources||[])}\n\nCaption:\n${caption}`;
  say('Slides chhoti kar raha hoon…');
  const small=await Promise.all(imgs.map(async b=>{try{const bm=await createImageBitmap(new Blob([Uint8Array.from(atob(b),c=>c.charCodeAt(0))],{type:'image/jpeg'}));
   const s=Math.min(1,640/bm.width),cv=document.createElement('canvas');cv.width=Math.round(bm.width*s);cv.height=Math.round(bm.height*s);cv.getContext('2d').drawImage(bm,0,0,cv.width,cv.height);
