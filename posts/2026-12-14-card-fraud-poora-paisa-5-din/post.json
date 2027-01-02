@@ -120,25 +120,25 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 8.2,
+   "score": 8.5,
    "scores": {
     "hook": 8.5,
-    "clarity": 8.1,
-    "accuracy": 8.4,
-    "useful": 8.5,
-    "share": 8.2,
-    "design": 8.0
+    "clarity": 8.8,
+    "accuracy": 9.0,
+    "useful": 8.8,
+    "share": 8.5,
+    "design": 8.4
    },
-   "better_hook": "Card fraud hua? Galti nahi toh poora paisa wapas",
+   "better_hook": "Card fraud pe ₹25,000 nahi, poora paisa wapas milega!",
    "better": [
-    "Slide 1 par '1 Jan 2027 se' ko thoda aur highlight karo taaki log aaj ke fraud par yeh claim na dhoondhein.",
-    "Slide 2 ke bottom footnote ka font size bada karo, phone par padhna kaafi mushkil hai.",
-    "Slide 5 mein clear likho ki 1930 complaint acknowledgement number bank dispute form mein dalna zaroori hai."
+    "Slide 2 table mein ₹60,000 wale row ke aage 'Loss > ₹50k, rule out' bracket mein likho taaki footnote na padhna pade.",
+    "Slide 4 mein shadow reversal ka aasan matlab 'Temporary credit bina interest' headline ke neeche bold karo.",
+    "Slide 6 ke rule 2 mein net banking app se 'Card Freeze' karne ka direct step add karo."
    ],
-   "risk": "Rule 1 Jan 2027 se effective hai, agar user ne date miss ki toh woh aaj ke fraud par 5-din shadow reversal maang kar confuse ho sakta hai.",
+   "risk": "",
    "model": "gemini-3.8-flash",
-   "fp": "14c14727d063dbbd",
-   "reviewed_at": "2026-12-26T19:57+05:30"
+   "fp": "2d5edb2a590f2589",
+   "reviewed_at": "2027-01-02T13:09+05:30"
   }
  },
  "look": "bold",

@@ -99,6 +99,27 @@
     "Christmas pe reach kam ho sakti, date badal sakte"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 8.3,
+   "scores": {
+    "hook": 8.5,
+    "clarity": 8.2,
+    "accuracy": 8.5,
+    "useful": 8.6,
+    "share": 8.7,
+    "design": 8.0
+   },
+   "better_hook": "Dost ke loan par sign? ₹3.56L ka seedha jhatka",
+   "better": [
+    "Slide 6 mein 'SC 2026' ambiguous lag raha hai, seedha 'Contract Act Sec 133' likho ya case cite karo.",
+    "Slide 2 aur cover par ₹3.56 lakh ke saath 'Pending balance' explicitly likho taaki quick clarity mile.",
+    "Slide 7 mein 'co-guarantor maango' ke badle polite refusal script add karo, kyunki co-guarantor bank reject bhi kar sakta hai."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "6f95cd5073107d13",
+   "reviewed_at": "2027-01-02T13:21+05:30"
   }
  },
  "look": "bold",

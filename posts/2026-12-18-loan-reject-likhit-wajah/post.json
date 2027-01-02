@@ -91,6 +91,27 @@
     "Comment ka jawab haath se dena (TEMPLATE)"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 8.3,
+   "scores": {
+    "hook": 8.0,
+    "clarity": 8.8,
+    "accuracy": 8.7,
+    "useful": 8.9,
+    "share": 7.8,
+    "design": 8.0
+   },
+   "better_hook": "Loan reject hua? Bank ko likhit reason dena padega",
+   "better": [
+    "Cover slide pe 'WAJAH' ki jagah 'RBI RULE' likho taaki authority aur curiosity badhe.",
+    "Slide 5 email draft mein Nodal Officer / Grievance Cell ko mark karne ka pointer add karo.",
+    "Caption ka comment question thoda chhota karo taaki log bina soche turant comment karein."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "764da32649f0361f",
+   "reviewed_at": "2027-01-02T13:11+05:30"
   }
  },
  "look": "paper",

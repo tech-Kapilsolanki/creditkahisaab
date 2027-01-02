@@ -93,6 +93,27 @@
     "CTA option text chhota"
    ],
    "reviewed_at": "2026-12-11T00:11+05:30"
+  },
+  "gemini": {
+   "score": 8.6,
+   "scores": {
+    "hook": 8.8,
+    "clarity": 9.0,
+    "accuracy": 8.8,
+    "useful": 8.9,
+    "share": 8.4,
+    "design": 8.6
+   },
+   "better_hook": "₹500 kam pade, EMI pe ₹1,290 ka jhatka?",
+   "better": [
+    "Slide 3 footer mein likhe CIBIL impact ko thoda highlight karo kyunki score girna ₹1,290 se bhi bada nuksan hai.",
+    "Slide 5 mein ek line add karo ki bills ke liye zero-balance savings account sabse safe option hota hai.",
+    "Slide 8 ke poll options ko 2-line layout mein thoda clean spacing do taaki tap karne mein aasaani ho."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "6f4504c27295347a",
+   "reviewed_at": "2027-01-02T13:09+05:30"
   }
  },
  "look": "bold",

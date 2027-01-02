@@ -105,6 +105,27 @@
    ],
    "reviewed_at": "2026-12-01T23:45+05:30",
    "by": "Claude (slides + caption dekh ke)"
+  },
+  "gemini": {
+   "score": 8.7,
+   "scores": {
+    "hook": 8.8,
+    "clarity": 8.8,
+    "accuracy": 9.2,
+    "useful": 8.9,
+    "share": 8.5,
+    "design": 8.7
+   },
+   "better_hook": "CIBIL galti 30 din mein theek nahi? Roz ₹100 lo",
+   "better": [
+    "Slide 3 ke cross mark mein saaf likho ki account details na dene par compensation delay ho sakta hai.",
+    "Slide 2 mein clear karo ki aapko sirf ek jagah (bureau ya bank) dispute raise karna hota hai.",
+    "Caption mein CIBIL ke alawa baaki 3 bureaus (Experian, Equifax, CRIF) ka naam bhi emphasize karo taaki broad audience relate kare."
+   ],
+   "risk": "",
+   "model": "gemini-3.8-flash",
+   "fp": "aac4b89d8594cb59",
+   "reviewed_at": "2027-01-02T13:10+05:30"
   }
  },
  "priority": "warm",

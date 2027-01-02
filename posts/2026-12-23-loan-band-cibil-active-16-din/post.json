@@ -93,26 +93,25 @@
    "reviewed_at": "2026-12-11T00:11+05:30"
   },
   "gemini": {
-   "score": 6.8,
+   "score": 8.5,
    "scores": {
-    "hook": 7.2,
-    "clarity": 7.0,
-    "accuracy": 6.0,
-    "useful": 8.5,
-    "share": 7.8,
-    "design": 7.5
+    "hook": 8.2,
+    "clarity": 8.8,
+    "accuracy": 8.9,
+    "useful": 9.2,
+    "share": 8.3,
+    "design": 7.8
    },
-   "better_hook": "Loan closed par CIBIL mein Active? Ye email bhejo",
+   "better_hook": "Loan band hone par CIBIL update kitne din mein?",
    "better": [
-    "Slide 1 par bada '~16 din' mat likho kyunki 4-report rule 1 July 2026 se laagu hoga, abhi fortnightly reporting chal rahi hai.",
-    "Present vs future timeline clearly alag karo taaki aaj complaint karne wale log galat ummeed na baandhein.",
-    "Slide 5 wale email template ka font thoda bada karo taaki mobile screen par aasaani se padha ja sake.",
-    "Slide 6 mein ₹100 compensation ki main shart (bureau dispute + 30 din ka failure) saaf shabdon mein batao."
+    "Slide 5 ke email template ka font size thoda bada karo ya text 2 lines kam karo taaki mobile pe bina zoom kare padha jaye.",
+    "Caption mein double CTA mat rakho (A/B/C vs Likho TEMPLATE) — sirf ek clear action maango.",
+    "Slide 1 pe '~16 DIN' ke neeche 'RBI ka naya niyam' bold karke likho taaki number ka context turant samajh aaye."
    ],
-   "risk": "1 July 2026 ke future reporting rule ko current turnaround time (~16 din) ki tarah dikhana misleading hai aur customer ko bank se galat dispute date par jhagda karne par majboor karega.",
+   "risk": "",
    "model": "gemini-3.8-flash",
-   "fp": "5d0f27e7b19ed53e",
-   "reviewed_at": "2026-12-25T23:32+05:30"
+   "fp": "eedab79f013675ca",
+   "reviewed_at": "2027-01-02T13:09+05:30"
   }
  },
  "look": "paper",
